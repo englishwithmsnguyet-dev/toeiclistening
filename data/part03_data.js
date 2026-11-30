@@ -1538,7 +1538,8 @@ window.part03Data = [
           "<strong>M:</strong> Hey, Sunisa. <strong><span style=\"color: #FF0000;\">We&#x27;re about to leave to cater the event at Kimball Medical Foundation, but there aren&#x27;t enough cups</span></strong>. Do you know where I can find some?",
           "<strong>W:</strong> Oh no. I ordered some from our supplier two days ago, but they still haven&#x27;t delivered them. This isn&#x27;t the first time this has happened.",
           "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Well, we&#x27;re supposed to start setting up our tables at Kimball Medical by nine-thirty, so what do you suggest? </span></strong>I don&#x27;t have time to stop by a store on the way.",
-          "<strong>W:</strong> OK, I can help out. I&#x27;ll go buy more and bring them to you. Thanks. I&#x27;ll text you when we get there, so you know where to find us."
+          "<strong>W:</strong> OK, I can help out. I&#x27;ll go buy more and bring them to you.",
+          "<strong>M:</strong> Thanks. I&#x27;ll text you when we get there, so you know where to find us."
         ],
         "vietnamese_question": "Những người nói rất có thể làm việc ở đâu?",
         "vietnamese_choices": {
@@ -1551,7 +1552,8 @@ window.part03Data = [
           "M: Này Sunisa. Chúng ta sắp phải xuất phát để phục vụ tiệc cho sự kiện tại Quỹ Y tế Kimball, nhưng lại không đủ cốc. Cô có biết lấy thêm cốc ở đâu không?",
           "W: Ôi không. Tôi đã đặt mua thêm từ nhà cung cấp hai ngày trước nhưng họ vẫn chưa giao. Đây không phải là lần đầu tiên chuyện này xảy ra.",
           "M: Chúng ta phải bắt đầu bày bàn tiệc tại Kimball Medical lúc 9h30, vậy cô tính sao? Tôi không kịp ghé cửa hàng dọc đường đâu.",
-          "W: Được rồi, tôi sẽ hỗ trợ. Tôi sẽ đi mua thêm rồi mang đến cho mọi người. — Cảm ơn cô. Tôi sẽ nhắn tin cho cô khi chúng tôi đến nơi để cô biết chỗ tìm chúng tôi."
+          "W: Được rồi, tôi sẽ hỗ trợ. Tôi sẽ đi mua thêm rồi mang đến cho mọi người.",
+          "M: Cảm ơn cô. Tôi sẽ nhắn tin cho cô khi chúng tôi đến nơi để cô biết chỗ tìm chúng tôi."
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Tại công ty dịch vụ ăn uống tiệc</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"We're about to leave to cater the event at Kimball Medical Foundation, but there aren't enough cups.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chúng ta sắp xuất phát để phục vụ tiệc cho sự kiện tại Quỹ Y tế Kimball, nhưng lại không đủ cốc.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Động từ 'cater the event' (phục vụ tiệc ăn uống cho sự kiện) và việc chuẩn bị cốc chén, bày bàn tiệc cho thấy họ làm việc tại một công ty tiệc lưu động (At a catering company).</p>"
       },
