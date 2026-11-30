@@ -517,8 +517,8 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media8.mp3",
         "transcript": [
-          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Susan, thanks for watching us practice our presentation about this new marketing campaign</span></strong>.",
-          "<strong>W:</strong> Yes, we really appreciate it. Now that we&#x27;ve finished, do you have any comments? We&#x27;re showing it to our client next week, so your feedback will be really helpful."
+          "<strong>M1:</strong> <strong><span style=\"color: #FF0000;\">Susan, thanks for watching us practice our presentation about this new marketing campaign</span></strong>.",
+          "<strong>M2:</strong> Yes, we really appreciate it. Now that we&#x27;ve finished, do you have any comments? We&#x27;re showing it to our client next week, so your feedback will be really helpful."
         ],
         "vietnamese_question": "Hai người đang thảo luận về điều gì?",
         "vietnamese_choices": {
@@ -528,8 +528,8 @@ window.part03Data = [
           "D": "Một bài thuyết trình"
         },
         "vietnamese_transcript": [
-          "M: Susan, cảm ơn cô đã dành thời gian theo dõi chúng tôi luyện tập bài thuyết trình về chiến dịch tiếp thị mới này.",
-          "W: Vâng, chúng tôi rất trân trọng điều đó. Bây giờ chúng tôi đã tập xong rồi, cô có nhận xét gì không? Chúng tôi sẽ trình bày trước khách hàng vào tuần tới, nên phản hồi của cô sẽ rất hữu ích."
+          "M1: Susan, cảm ơn cô đã dành thời gian theo dõi chúng tôi luyện tập bài thuyết trình về chiến dịch tiếp thị mới này.",
+          "M2: Vâng, chúng tôi rất trân trọng điều đó. Bây giờ chúng tôi đã tập xong rồi, cô có nhận xét gì không? Chúng tôi sẽ trình bày trước khách hàng vào tuần tới, nên phản hồi của cô sẽ rất hữu ích."
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Một bài thuyết trình</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Susan, thanks for watching us practice our presentation about this new marketing campaign.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Susan, cảm ơn cô đã dành thời gian theo dõi chúng tôi luyện tập bài thuyết trình về chiến dịch tiếp thị mới này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông cảm ơn đồng nghiệp vì đã xem buổi tập dượt bài thuyết trình ('presentation') trước khi gặp khách hàng.</p>"
       },
