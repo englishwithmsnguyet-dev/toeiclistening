@@ -1673,9 +1673,10 @@ window.part03Data = [
         "transcript": [
           "<strong>W: </strong><strong><span style=\"color: #FF0000;\">Hi, Jorge, How&#x27;s preparation coming along for the new sculpture exhibit?</span></strong>",
           "<strong>M:</strong> Well, we&#x27;re a little bit behind actually... <strong><span style=\"color: #FF0000;\">the Museum of Plastic Arts is loaning us several sculptures, but the shipment&#x27;s been delayed</span></strong>.",
-          "<strong>W:</strong> Oh, no. Is there any way I can help? Well... the rest of the sculptures should be here this afternoon, and this is the list of things that still need to get done.",
-          "<strong>M:</strong> Hmm... how about you finish setting up the final pieces, and I&#x27;ll upload photographs of the completed displays to our Web site?",
-          "<strong>W</strong>: That&#x27;d be great - thanks!"
+          "<strong>W:</strong> Oh, no. Is there any way I can help?",
+          "<strong>M:</strong> Well... the rest of the sculptures should be here this afternoon, and this is the list of things that still need to get done.",
+          "<strong>W:</strong> Hmm... how about you finish setting up the final pieces, and I&#x27;ll upload photographs of the completed displays to our Web site?",
+          "<strong>M:</strong> That&#x27;d be great - thanks!"
         ],
         "vietnamese_question": "Cuộc trò chuyện rất có thể đang diễn ra ở đâu?",
         "vietnamese_choices": {
@@ -1687,9 +1688,10 @@ window.part03Data = [
         "vietnamese_transcript": [
           "W: Chào Jorge, công tác chuẩn bị cho buổi triển lãm điêu khắc mới đến đâu rồi?",
           "M: Thật ra chúng ta hơi bị chậm tiến độ... Bảo tàng Nghệ thuật Tạo hình đang cho chúng ta mượn vài bức tượng, nhưng chuyến hàng đang bị chậm trễ.",
-          "W: Ôi không, tôi có thể giúp gì không? Phần còn lại của các bức tượng sẽ đến vào chiều nay, và đây là danh sách những việc còn lại cần làm.",
-          "M: Hay là cô giúp hoàn thiện việc bố trí các tác phẩm cuối cùng, còn tôi sẽ tải ảnh khu trưng bày lên trang web nhé?",
-          "W: Tuyệt quá - cảm ơn anh!"
+          "W: Ôi không, tôi có thể giúp gì không?",
+          "M: Ừm... phần còn lại của các bức tượng sẽ đến vào chiều nay, và đây là danh sách những việc còn lại cần làm.",
+          "W: Hmm... hay là anh hoàn thiện việc bố trí các tác phẩm cuối cùng, còn tôi sẽ tải ảnh khu trưng bày lên trang web nhé?",
+          "M: Tuyệt quá - cảm ơn cô!"
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Tại viện bảo tàng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"sculpture exhibit... the Museum of Plastic Arts is loaning us several sculptures... completed displays\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"triển lãm điêu khắc... Bảo tàng Nghệ thuật Tạo hình cho mượn tượng... khu trưng bày\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Các từ khóa 'sculpture exhibit' (triển lãm điêu khắc), 'Museum' (bảo tàng), 'completed displays' (khu trưng bày) cho thấy sự việc diễn ra tại bảo tàng (At a museum).</p>"
       }
