@@ -1739,6 +1739,25 @@ document.addEventListener("DOMContentLoaded", () => {
                         loadSection(item.id, "trabai");
                     });
                     conceptsNavList.appendChild(trabaiSubItem);
+
+                    // Add indented CHÉP CHÍNH TẢ sub-item under each question type
+                    if (window.part03DictationData && window.part03DictationData[item.id] && window.part03DictationData[item.id].length > 0) {
+                        const dictationId = item.id + "_dictation";
+                        const dictationSubItem = document.createElement("div");
+                        dictationSubItem.className = "submenu-item group-item dictation-sub-item";
+                        dictationSubItem.setAttribute("data-id", dictationId);
+                        dictationSubItem.style.paddingLeft = "26px";
+                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: #2563eb;"></span><span class="submenu-text" style="color: #2563eb; font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${locked ? " 🔒" : ""}</span>`;
+                        dictationSubItem.addEventListener("click", (e) => {
+                            e.stopPropagation();
+                            if (isContentLocked(3, item.id)) {
+                                window.showPaywallModal(() => loadSection(item.id, "dictation"), "Phần Chép chính tả này hiện đang tạm khoá cho tài khoản của bạn. Vui lòng hoàn thành các bài học hiện tại hoặc liên hệ giáo viên để được mở thêm!");
+                                return;
+                            }
+                            loadSection(item.id, "dictation");
+                        });
+                        conceptsNavList.appendChild(dictationSubItem);
+                    }
                 });
             }
         });
@@ -2041,6 +2060,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 } else {
                     item.classList.remove("active");
                 }
+            } else if (requestedTab === "dictation") {
+                if (dataId === id + "_dictation") {
+                    item.classList.add("active");
+                } else {
+                    item.classList.remove("active");
+                }
             } else {
                 if (dataId === id) {
                     item.classList.add("active");
@@ -2138,9 +2163,14 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         }
 
+        const hasDictation = window.part03DictationData && window.part03DictationData[id] && window.part03DictationData[id].length > 0;
         const dictationTabBtn = document.getElementById("sec-btn-dictation");
         if (dictationTabBtn) {
-            dictationTabBtn.classList.remove("hidden");
+            if (hasDictation) {
+                dictationTabBtn.classList.remove("hidden");
+            } else {
+                dictationTabBtn.classList.add("hidden");
+            }
         }
 
         // Auto-switch to requestedTab or the first tab that has content
@@ -2188,18 +2218,15 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
 
-        // Sync active state in sidebar (highlighting question item vs its trabai sub-item)
+        // Sync active state in sidebar (highlighting question item vs its trabai / dictation sub-item)
         if (conceptsNavList) {
             const secId = state.part03ActiveSection;
             const mainItem = conceptsNavList.querySelector(`.submenu-item[data-id="${secId}"]`);
             const trabaiItem = conceptsNavList.querySelector(`.submenu-item[data-id="${secId}_trabai"]`);
-            if (tabName === "trabai") {
-                if (trabaiItem) trabaiItem.classList.add("active");
-                if (mainItem) mainItem.classList.remove("active");
-            } else {
-                if (mainItem) mainItem.classList.add("active");
-                if (trabaiItem) trabaiItem.classList.remove("active");
-            }
+            const dictationItem = conceptsNavList.querySelector(`.submenu-item[data-id="${secId}_dictation"]`);
+            if (mainItem) mainItem.classList.toggle("active", tabName !== "trabai" && tabName !== "dictation");
+            if (trabaiItem) trabaiItem.classList.toggle("active", tabName === "trabai");
+            if (dictationItem) dictationItem.classList.toggle("active", tabName === "dictation");
         }
         
         const section = state.part03Data.find(item => item.id === state.part03ActiveSection);
@@ -11187,37 +11214,38 @@ document.addEventListener("DOMContentLoaded", () => {
     window.renderDictationP3 = function(section) {
         if (!dictationContentAreaP3) return;
         const secId = section ? section.id : (state.part03ActiveSection || 'overview');
+
+        // 1. Prioritize pre-sliced original-audio dictation data (zero AI/TTS)
+        if (window.part03DictationData && Array.isArray(window.part03DictationData[secId]) && window.part03DictationData[secId].length > 0) {
+            renderDictationUI(dictationContentAreaP3, window.part03DictationData[secId], { part: 3, sectionId: secId });
+            return;
+        }
+
+        // 2. Safe fallback if a section has no pre-sliced dictation data yet
         let items = [];
         const sec = section || (state.part03Data ? state.part03Data.find(s => s.id === secId) : null);
         if (sec) {
             const pool = (sec.examples || []).concat(sec.practice || []);
             pool.forEach((item, i) => {
-                // Extract transcript lines if available
                 if (item.transcript) {
-                    const lines = item.transcript.split(/\n|<br\s*\/?>/i).map(l => cleanSentenceForSpeech(l)).filter(l => l.length > 3);
-                    lines.forEach((line, lIdx) => {
-                        items.push({
-                            id: items.length + 1,
-                            useTTS: true,
-                            singleAudio: false,
-                            sentence: line,
-                            vi: "",
-                            hint: line.split(" ").slice(0, 2).join(" "),
-                            source: `Bài ${i + 1} - Hội thoại câu ${lIdx + 1}`
-                        });
-                    });
-                }
-                const cleanQ = cleanSentenceForSpeech((item.question || "").replace(/^Question\s*\d+[\.\:]?\s*/i, ""));
-                const viQ = (item.vietnamese_question || "").replace(/<[^>]+>/g, "").trim();
-                if (cleanQ && cleanQ.length > 3) {
-                    items.push({
-                        id: items.length + 1,
-                        useTTS: true,
-                        singleAudio: false,
-                        sentence: cleanQ,
-                        vi: viQ,
-                        hint: cleanQ.split(" ").slice(0, 2).join(" "),
-                        source: `Bài ${i + 1} - Câu hỏi`
+                    const rawLines = Array.isArray(item.transcript)
+                        ? item.transcript
+                        : String(item.transcript).split(/\n|<br\s*\/?>/i);
+                    const viLines = Array.isArray(item.vietnamese_transcript) ? item.vietnamese_transcript : [];
+                    rawLines.forEach((rawLine, lIdx) => {
+                        const line = cleanSentenceForSpeech(rawLine);
+                        const viLine = (viLines[lIdx] || "").replace(/^[MW]\d?(?:\s*\([^)]+\))?\s*:\s*/i, "").trim();
+                        if (line.length > 3) {
+                            items.push({
+                                id: items.length + 1,
+                                useTTS: true,
+                                singleAudio: false,
+                                sentence: line,
+                                vi: viLine,
+                                hint: line.split(" ").slice(0, 2).join(" "),
+                                source: `Bài ${i + 1} - Hội thoại lượt ${lIdx + 1}`
+                            });
+                        }
                     });
                 }
             });

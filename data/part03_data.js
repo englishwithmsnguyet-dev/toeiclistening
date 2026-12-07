@@ -3795,8 +3795,7 @@ window.part03Data = [
         "audio": "part03/media68.mp3",
         "title": "Ví dụ 1",
         "transcript": [
-          "<strong>M</strong>: Hello. Welcome to Baldwin Fitness Club.",
-          "W: How can I help you?",
+          "<strong>W</strong>: Hello. Welcome to Baldwin Fitness Club. How can I help you?",
           "<strong>M</strong>: Hi. I have a question. I&#x27;m not a member here, but I&#x27;m interested in taking some dance classes, like jazz or hip-hop. <span style=\"color: #FF0000;\">Can I</span> take dance classes <span style=\"color: #FF0000;\">without</span> joining the club?",
           "<strong>W</strong>: Sure. Anyone can take our classes. But, if you plan to go to them regularly, it&#x27;s actually cheaper to get a membership instead of paying for each class."
         ],
@@ -3808,8 +3807,7 @@ window.part03Data = [
           "D": "Đăng ký thẻ hội viên"
         },
         "vietnamese_transcript": [
-          "M: Xin chào. Chào mừng quý khách đến với Câu lạc bộ Thể hình Baldwin.",
-          "W: Tôi có thể giúp gì cho quý khách?",
+          "W: Xin chào. Chào mừng quý khách đến với Câu lạc bộ Thể hình Baldwin. Tôi có thể giúp gì cho quý khách?",
           "M: Chào cô. Tôi có một câu hỏi. Tôi chưa phải là hội viên ở đây, nhưng tôi muốn tham gia một số lớp khiêu vũ như jazz hoặc hip-hop. Tôi có thể học khiêu vũ mà không cần gia nhập câu lạc bộ không?",
           "W: Chắc chắn rồi. Bất kỳ ai cũng có thể tham gia lớp học của chúng tôi. Nhưng nếu anh dự định đi học đều đặn, thì đăng ký thẻ hội viên thực ra sẽ rẻ hơn so với trả tiền từng buổi."
         ],
@@ -4658,7 +4656,7 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media87.mp3",
         "transcript": [
-          "<strong>M</strong>: Good afternoon, Vs. Dembo. I have some concerns-can I show you the report on our pasta production this week?",
+          "<strong>M</strong>: Good afternoon, Ms. Dembo. I have some concerns-can I show you the report on our pasta production this week?",
           "<strong>W</strong>: Sure. What&#x27;s the problem exactly?",
           "<strong>M</strong>: Well, according to page two of the report, the pasta-cutting machine in our production line was working at less than 50 percent capacity yesterday. We were not getting as much output as we usually do.",
           "<strong>W</strong>: I see. Let&#x27;s shut down that machine right away. <span style=\"color: #FF0000;\">And I’ll have a technician look at the motor and blade immediately</span>. We have to fill a large order of pasta this week-that machine must be working well so that we can produce the order on time."
@@ -4912,7 +4910,7 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media92.mp3",
         "transcript": [
-          "<strong>W</strong>: outing for the staff, we&#x27;d better get started. It&#x27;s only a few months away!",
+          "<strong>W</strong>: Hi, Ricardo. Thanks for meeting with me. Since we&#x27;re in charge of planning this year&#x27;s summer outing for the staff, we&#x27;d better get started. It&#x27;s only a few months away!",
           "<strong>M</strong>: Right. But <span style=\"color: #FF0000;\">we could just follow the plans from previous years. Everyone had a lot of fun on those hikes in the mountains</span>.",
           "<strong>W</strong>: That&#x27;s true, but, <span style=\"color: #FF0000;\">we&#x27;ve done that for three years in a row</span>.",
           "<strong>M</strong>: I see what you mean. So what were you thinking?"
@@ -4925,7 +4923,7 @@ window.part03Data = [
           "D": "Cô ấy không cần được chỉ đường đến địa điểm đó."
         },
         "vietnamese_transcript": [
-          "W: Chuyến dã ngoại của nhân viên công ty chỉ còn vài tháng nữa thôi, chúng ta nên bắt đầu lên kế hoạch đi là vừa!",
+          "W: Chào Ricardo. Cảm ơn anh đã gặp tôi. Vì chúng ta phụ trách lên kế hoạch chuyến dã ngoại mùa hè năm nay cho nhân viên, chúng ta nên bắt đầu thôi. Chỉ còn vài tháng nữa thôi!",
           "M: Đúng vậy. Chúng ta cứ theo kế hoạch các năm trước mà làm. Mọi người đều rất thích những chuyến đi bộ leo núi đó mà.",
           "W: Điều đó đúng, nhưng mà, chúng ta đã làm thế ba năm liên tiếp rồi đấy.",
           "M: Tôi hiểu ý cô rồi. Vậy cô đang nghĩ tới hoạt động gì?"
