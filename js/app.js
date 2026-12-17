@@ -1100,6 +1100,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function submitToGoogleForm(studentName, sectionTitle, typeLabel, score, total) {
+        if ((localStorage.getItem("studentClass") || "").toUpperCase() === "GV") return;
         const formUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfDHLX7j91RApmGiu7OT83fJ7r5outpA6-pDtrdDO_Us7x7WA/formResponse";
         const entryId = "entry.388968236";
         const reportValue = `[LISTENING] ${studentName} - ${sectionTitle} - ${typeLabel} - ${score}/${total}`;
@@ -1124,8 +1125,8 @@ document.addEventListener("DOMContentLoaded", () => {
         form.submit();
         
         setTimeout(() => {
-            document.body.removeChild(form);
-            document.body.removeChild(iframe);
+            if (form.parentNode) document.body.removeChild(form);
+            if (iframe.parentNode) document.body.removeChild(iframe);
         }, 1000);
     }
 
@@ -13474,10 +13475,226 @@ document.addEventListener("DOMContentLoaded", () => {
         studentNameInput.focus();
     });
 
+    // --- Listening Progress Backup (Export / Import) ---
+    function collectListeningBackup() {
+        const p1Vocab = {};
+        const p2Temp = {};
+        let p3Vocab = [];
+        try {
+            p3Vocab = JSON.parse(localStorage.getItem("p3_trabai_learned_ids") || "[]");
+            if (!Array.isArray(p3Vocab)) p3Vocab = [];
+        } catch (_) { p3Vocab = []; }
+
+        try {
+            for (let i = 0; i < localStorage.length; i++) {
+                const k = localStorage.key(i);
+                if (!k) continue;
+                if (k === "p1_trabai_learned_ids" || k.startsWith("p1_trabai_learned_ids_")) {
+                    try { p1Vocab[k] = JSON.parse(localStorage.getItem(k) || "[]"); } catch (_) {}
+                } else if (k.startsWith("p2_temp_answers_")) {
+                    try { p2Temp[k] = JSON.parse(localStorage.getItem(k) || "{}"); } catch (_) {}
+                }
+            }
+        } catch (_) {}
+
+        let flowerGarden = null;
+        try {
+            const rawG = localStorage.getItem("flower_garden_data_v1") || localStorage.getItem("flower_garden_toeic_v1");
+            if (rawG) flowerGarden = JSON.parse(rawG);
+        } catch (_) {}
+
+        return {
+            system: "TOEIC_LISTENING_MASTERCLASS",
+            version: "2026.1",
+            studentName: localStorage.getItem("studentName") || "HocVien",
+            studentClass: localStorage.getItem("studentClass") || "",
+            lastSaved: new Date().toISOString(),
+            answeredQuestions: Object.assign({}, state.answeredQuestions),
+            p1Vocab: p1Vocab,
+            p3Vocab: p3Vocab,
+            p2Temp: p2Temp,
+            flowerGarden: flowerGarden
+        };
+    }
+
+    function updateListeningBackupUI() {
+        const data = collectListeningBackup();
+        const ansCount = Object.keys(data.answeredQuestions || {}).length;
+        const pct = Math.min(100, Math.floor((ansCount / TOTAL_QUESTIONS_COUNT) * 100));
+        const vocabSet = new Set(data.p3Vocab || []);
+        Object.values(data.p1Vocab || {}).forEach(arr => {
+            if (Array.isArray(arr)) arr.forEach(id => vocabSet.add("p1:" + id));
+        });
+        const p2Count = Object.values(data.p2Temp || {}).filter(obj => obj && Object.keys(obj).length > 0).length;
+
+        const elName = document.getElementById("lsBackupStudentName");
+        const elPct = document.getElementById("lsStatAnswered");
+        const elSub = document.getElementById("lsStatAnsweredSub");
+        const elVocab = document.getElementById("lsStatVocab");
+        const elP2 = document.getElementById("lsStatP2Drafts");
+        if (elName) elName.textContent = localStorage.getItem("studentName") || "Học viên";
+        if (elPct) elPct.textContent = `${pct}%`;
+        if (elSub) elSub.textContent = `${ansCount}/${TOTAL_QUESTIONS_COUNT} câu đã làm`;
+        if (elVocab) elVocab.textContent = vocabSet.size;
+        if (elP2) elP2.textContent = p2Count;
+    }
+
+    function applyRestoredListeningBackup(parsed) {
+        if (!parsed || typeof parsed !== "object" || (!parsed.answeredQuestions && !parsed.p1Vocab && !parsed.p3Vocab && !parsed.p2Temp)) {
+            alert("⚠️ Dữ liệu sao lưu TOEIC Listening không hợp lệ!");
+            return;
+        }
+        const ansObj = parsed.answeredQuestions && typeof parsed.answeredQuestions === "object" ? parsed.answeredQuestions : {};
+        const ansCount = Object.keys(ansObj).length;
+        if (!confirm(`XÁC NHẬN KHÔI PHỤC TIẾN ĐỘ TOEIC LISTENING:\n\n• Học viên: ${parsed.studentName || "Học viên"}\n• Số câu lộ trình: ${ansCount} câu\n\nNạp dữ liệu này vào trình duyệt?`)) {
+            return;
+        }
+        state.answeredQuestions = Object.assign({}, ansObj);
+        try {
+            localStorage.setItem("toeic_answered_questions", JSON.stringify(state.answeredQuestions));
+            if (Array.isArray(parsed.p3Vocab)) {
+                localStorage.setItem("p3_trabai_learned_ids", JSON.stringify(parsed.p3Vocab));
+            }
+            if (parsed.p1Vocab && typeof parsed.p1Vocab === "object") {
+                Object.entries(parsed.p1Vocab).forEach(([k, v]) => {
+                    if (k === "p1_trabai_learned_ids" || k.startsWith("p1_trabai_learned_ids_")) {
+                        localStorage.setItem(k, JSON.stringify(v));
+                    }
+                });
+            }
+            if (parsed.p2Temp && typeof parsed.p2Temp === "object") {
+                Object.entries(parsed.p2Temp).forEach(([k, v]) => {
+                    if (k.startsWith("p2_temp_answers_")) {
+                        localStorage.setItem(k, JSON.stringify(v));
+                    }
+                });
+            }
+            if (parsed.flowerGarden) {
+                const rawG = JSON.stringify(parsed.flowerGarden);
+                localStorage.setItem("flower_garden_data_v1", rawG);
+                localStorage.setItem("flower_garden_toeic_v1", rawG);
+            }
+        } catch (e) {
+            console.warn("Restore listening backup error:", e);
+        }
+        updateRouteProgress();
+        updateListeningBackupUI();
+        alert("✅ Đã khôi phục tiến độ TOEIC Listening thành công!");
+    }
+
+    window.openListeningBackupModal = function() {
+        updateListeningBackupUI();
+        const ov = document.getElementById("listeningBackupOverlay");
+        if (ov) ov.style.display = "flex";
+    };
+
+    window.closeListeningBackupModal = function() {
+        const ov = document.getElementById("listeningBackupOverlay");
+        if (ov) ov.style.display = "none";
+    };
+
+    window.exportListeningProgressJSON = function() {
+        try {
+            const payload = collectListeningBackup();
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+            const slug = (payload.studentName || "HocVien").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-zA-Z0-9]/g, "_");
+            const now = new Date();
+            const p = (n) => String(n).padStart(2, "0");
+            const fileName = `TOEIC_Listening_TienDo_${slug}_${now.getFullYear()}${p(now.getMonth() + 1)}${p(now.getDate())}_${p(now.getHours())}${p(now.getMinutes())}.json`;
+            const a = document.createElement("a");
+            a.href = URL.createObjectURL(blob);
+            a.download = fileName;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(a.href);
+        } catch (e) {
+            alert("⚠️ Không thể tạo file sao lưu: " + e.message);
+        }
+    };
+
+    window.copyListeningProgressCode = function() {
+        try {
+            const payload = collectListeningBackup();
+            const code = "TOEIC_LISTENING_BACKUP::" + btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(code)
+                    .then(() => alert("📋 Đã sao chép mã sao lưu TOEIC Listening!"))
+                    .catch(() => prompt("Sao chép mã sao lưu này:", code));
+            } else {
+                prompt("Sao chép mã sao lưu này:", code);
+            }
+        } catch (e) {
+            alert("⚠️ Không thể tạo mã sao lưu: " + e.message);
+        }
+    };
+
+    window.toggleListeningPasteCode = function() {
+        const sec = document.getElementById("listeningPasteCodeSection");
+        if (!sec) return;
+        sec.style.display = sec.style.display === "none" ? "block" : "none";
+        if (sec.style.display === "block") {
+            const ta = document.getElementById("listeningProgressCodeTextarea");
+            if (ta) ta.focus();
+        }
+    };
+
+    window.handleListeningProgressFile = function(event) {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+            try {
+                applyRestoredListeningBackup(JSON.parse(e.target.result));
+                event.target.value = "";
+            } catch (_) {
+                alert("⚠️ File sao lưu không đúng định dạng JSON.");
+            }
+        };
+        reader.readAsText(file);
+    };
+
+    window.importListeningProgressFromCode = function() {
+        const ta = document.getElementById("listeningProgressCodeTextarea");
+        const raw = ta ? ta.value.trim() : "";
+        if (!raw) {
+            alert("Vui lòng dán mã sao lưu vào ô nhập!");
+            return;
+        }
+        try {
+            const jsonStr = raw.startsWith("TOEIC_LISTENING_BACKUP::")
+                ? decodeURIComponent(escape(atob(raw.slice("TOEIC_LISTENING_BACKUP::".length))))
+                : raw;
+            applyRestoredListeningBackup(JSON.parse(jsonStr));
+            ta.value = "";
+            window.toggleListeningPasteCode();
+        } catch (_) {
+            alert("⚠️ Mã sao lưu không hợp lệ!");
+        }
+    };
+
+    const lsBackupOv = document.getElementById("listeningBackupOverlay");
+    if (lsBackupOv) {
+        lsBackupOv.addEventListener("click", (e) => {
+            if (e.target === lsBackupOv) window.closeListeningBackupModal();
+        });
+    }
+
     if (resetProgressBtn) {
         resetProgressBtn.addEventListener("click", () => {
-            if (confirm("Bạn có chắc chắn muốn xóa toàn bộ lịch sử làm bài? Dữ liệu không thể khôi phục sau khi xóa.")) {
+            if (confirm("Bạn có chắc chắn muốn xóa toàn bộ lịch sử làm bài (lộ trình, từ vựng đã thuộc và bài đang làm dở)? Dữ liệu không thể khôi phục sau khi xóa.")) {
                 localStorage.removeItem("toeic_answered_questions");
+                localStorage.removeItem("p3_trabai_learned_ids");
+                try {
+                    const toRemove = [];
+                    for (let i = 0; i < localStorage.length; i++) {
+                        const k = localStorage.key(i);
+                        if (k && (k === "p1_trabai_learned_ids" || k.startsWith("p1_trabai_learned_ids_") || k.startsWith("p2_temp_answers_"))) {
+                            toRemove.push(k);
+                        }
+                    }
+                    toRemove.forEach(k => localStorage.removeItem(k));
+                } catch (_) {}
                 location.reload();
             }
         });

@@ -182,8 +182,12 @@
                     </div>
                 </div>
             </nav>
-            <div style="padding: 15px 20px; border-top: 1px solid var(--border); margin-top: auto;">
-                <button id="resetProgressBtn" style="width: 100%; padding: 8px; background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.2s;" onmouseover="this.style.background='rgba(239, 68, 68, 0.15)'" onmouseout="this.style.background='rgba(239, 68, 68, 0.1)'">
+            <div style="padding: 12px 18px 15px; border-top: 1px solid var(--border); margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
+                <button id="openBackupModalBtn" type="button" onclick="openListeningBackupModal()" style="width: 100%; padding: 9px 10px; background: rgba(99, 102, 241, 0.14); color: var(--text-main); border: 1px solid rgba(99, 102, 241, 0.35); border-radius: 8px; cursor: pointer; font-size: 0.84rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 7px; transition: all 0.2s;">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    <span>Sao lưu tiến độ</span>
+                </button>
+                <button id="resetProgressBtn" style="width: 100%; padding: 8px; background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); border-radius: 8px; cursor: pointer; font-size: 0.84rem; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.2s;" onmouseover="this.style.background='rgba(239, 68, 68, 0.15)'" onmouseout="this.style.background='rgba(239, 68, 68, 0.1)'">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
                     Xóa lịch sử làm bài
                 </button>
@@ -564,6 +568,69 @@
         </div>
     </div>
 
+    <!-- Listening Progress Backup Modal -->
+    <div id="listeningBackupOverlay" style="position: fixed; inset: 0; z-index: 9995; background: rgba(9, 8, 18, 0.78); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 16px; overflow-y: auto;">
+        <div style="width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; background: var(--bg-card, #111827); color: var(--text-main, #f8fafc); border: 1.5px solid var(--border, rgba(255,255,255,0.12)); border-radius: 18px; padding: 24px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); box-sizing: border-box;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 16px;">
+                <div>
+                    <div style="font-size: 1.12rem; font-weight: 800;">☁️ SAO LƯU &amp; PHỤC HỒI TIẾN ĐỘ — TOEIC LISTENING</div>
+                    <div style="font-size: 0.84rem; color: var(--text-muted); margin-top: 4px;">
+                        Học viên: <strong id="lsBackupStudentName" style="color: var(--color-cyan, #38bdf8);">Học viên</strong> • Tự động lưu trên trình duyệt
+                    </div>
+                </div>
+                <button type="button" onclick="closeListeningBackupModal()" aria-label="Đóng" style="background: transparent; border: 1px solid var(--border); color: var(--text-main); width: 32px; height: 32px; border-radius: 8px; font-size: 1.25rem; cursor: pointer;">&times;</button>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px;">
+                <div style="background: rgba(99, 102, 241, 0.1); border: 1px solid var(--border); border-radius: 12px; padding: 12px; text-align: center;">
+                    <div style="font-size: 0.72rem; font-weight: 800; color: var(--text-muted); text-transform: uppercase;">Lộ trình</div>
+                    <div id="lsStatAnswered" style="font-size: 1.45rem; font-weight: 900; color: var(--color-cyan, #38bdf8); margin: 4px 0 2px;">0%</div>
+                    <div id="lsStatAnsweredSub" style="font-size: 0.74rem; color: var(--text-muted);">0 câu đã làm</div>
+                </div>
+                <div style="background: rgba(16, 185, 129, 0.1); border: 1px solid var(--border); border-radius: 12px; padding: 12px; text-align: center;">
+                    <div style="font-size: 0.72rem; font-weight: 800; color: var(--text-muted); text-transform: uppercase;">Từ vựng đã thuộc</div>
+                    <div id="lsStatVocab" style="font-size: 1.45rem; font-weight: 900; color: #10b981; margin: 4px 0 2px;">0</div>
+                    <div style="font-size: 0.74rem; color: var(--text-muted);">Part 01 &amp; Part 03</div>
+                </div>
+                <div style="background: rgba(245, 158, 11, 0.1); border: 1px solid var(--border); border-radius: 12px; padding: 12px; text-align: center;">
+                    <div style="font-size: 0.72rem; font-weight: 800; color: var(--text-muted); text-transform: uppercase;">Bài Part 02 nháp</div>
+                    <div id="lsStatP2Drafts" style="font-size: 1.45rem; font-weight: 900; color: #f59e0b; margin: 4px 0 2px;">0</div>
+                    <div style="font-size: 0.74rem; color: var(--text-muted);">đề đang làm dở</div>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-bottom: 14px;">
+                <div style="border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px;">
+                    <div style="font-weight: 800; font-size: 0.88rem;">1. XUẤT &amp; SAO LƯU</div>
+                    <div style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.45;">Tải file <code>.json</code> hoặc sao chép mã để giữ lộ trình, từ vựng và Chậu hoa khi đổi thiết bị.</div>
+                    <button type="button" onclick="exportListeningProgressJSON()" style="padding: 9px 12px; border-radius: 9px; border: none; background: linear-gradient(135deg, #6366f1, #8b5cf6); color: #fff; font-weight: 700; font-size: 0.84rem; cursor: pointer;">⬇️ Tải file sao lưu (.JSON)</button>
+                    <button type="button" onclick="copyListeningProgressCode()" style="padding: 9px 12px; border-radius: 9px; border: 1px solid var(--border); background: transparent; color: var(--text-main); font-weight: 700; font-size: 0.84rem; cursor: pointer;">📋 Sao chép mã sao lưu</button>
+                </div>
+
+                <div style="border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px;">
+                    <div style="font-weight: 800; font-size: 0.88rem;">2. PHỤC HỒI TIẾN ĐỘ</div>
+                    <div style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.45;">Chọn file <code>.json</code> đã lưu hoặc dán mã sao lưu để khôi phục ngay trên trình duyệt.</div>
+                    <input type="file" id="listeningProgressFileInput" accept=".json,application/json" style="display: none;" onchange="handleListeningProgressFile(event)">
+                    <button type="button" onclick="document.getElementById('listeningProgressFileInput').click()" style="padding: 9px 12px; border-radius: 9px; border: none; background: #0284c7; color: #fff; font-weight: 700; font-size: 0.84rem; cursor: pointer;">📂 Chọn file .JSON để phục hồi</button>
+                    <button type="button" onclick="toggleListeningPasteCode()" style="padding: 9px 12px; border-radius: 9px; border: 1px solid var(--border); background: transparent; color: var(--text-main); font-weight: 700; font-size: 0.84rem; cursor: pointer;">📝 Dán mã sao lưu thủ công...</button>
+                </div>
+            </div>
+
+            <div id="listeningPasteCodeSection" style="display: none; border: 1px dashed var(--border); border-radius: 12px; padding: 12px; margin-bottom: 14px;">
+                <div style="font-size: 0.84rem; font-weight: 700; margin-bottom: 6px;">Dán chuỗi mã sao lưu vào đây:</div>
+                <textarea id="listeningProgressCodeTextarea" rows="3" placeholder="TOEIC_LISTENING_BACKUP::..." style="width: 100%; padding: 9px; border-radius: 8px; border: 1px solid var(--border); background: rgba(0,0,0,0.18); color: var(--text-main); font-size: 0.84rem; box-sizing: border-box;"></textarea>
+                <div style="display: flex; gap: 8px; justify-content: flex-end; margin-top: 8px;">
+                    <button type="button" onclick="toggleListeningPasteCode()" style="padding: 7px 14px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--text-main); font-weight: 600; cursor: pointer;">Hủy</button>
+                    <button type="button" onclick="importListeningProgressFromCode()" style="padding: 7px 14px; border-radius: 8px; border: none; background: #10b981; color: #fff; font-weight: 700; cursor: pointer;">Xác nhận phục hồi</button>
+                </div>
+            </div>
+
+            <div style="display: flex; justify-content: flex-end;">
+                <button type="button" onclick="closeListeningBackupModal()" style="padding: 8px 18px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--text-main); font-weight: 700; cursor: pointer;">Đóng</button>
+            </div>
+        </div>
+    </div>
+
     <!-- Student Name Entry Screen overlay -->
     <div id="nameEntryOverlay" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(9, 8, 18, 0.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); z-index: 9999; display: flex; align-items: center; justify-content: center; opacity: 1; transition: opacity 0.4s ease; padding: 16px; box-sizing: border-box;">
         <div class="glass-panel" style="max-width: 440px; width: 100%; padding: 34px 28px; background: rgba(255, 255, 255, 0.96); border-radius: 26px !important; border: 1.5px solid rgba(255, 255, 255, 0.6); box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35); text-align: center; box-sizing: border-box;">
@@ -646,7 +713,7 @@
     <script src="data/part03_trabai_data.js?v=1.0.1"></script>
     <script src="data/part03_dictation_data.js?v=1.0.0"></script>
     <script src="data/part04_data.js?v=2.1.0"></script>
-    <script src="js/app.js?v=1.2.8"></script>
+    <script src="js/app.js?v=1.2.9"></script>
     <!-- Flower Garden for TOEIC -->
     <script src="flower_definitions.js"></script>
     <script src="flower_garden.js"></script>
