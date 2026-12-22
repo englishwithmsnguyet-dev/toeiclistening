@@ -1,13 +1,13 @@
 window.part03Data = [
   {
     "id": "overview",
-    "title": "I. TỔNG QUAN PHẦN 03",
+    "title": "TỔNG QUAN PHẦN 03",
     "type": "overview",
     "theory": [
       {
         "slide_index": 2,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">I. </span></strong><strong><span style=\"color: #FF0000;\">TỔNG QUAN </span></strong>",
+          "<strong><span style=\"color: #FF0000;\">TỔNG QUAN PHẦN 03</span></strong>",
           "• Số lượng câu hỏi: <strong>39 câu </strong>(từ câu 32 đến câu 70).",
           "• Gồm <strong>13 đoạn hội thoại</strong>.",
           "• Mỗi đoạn hội thoại đi kèm <strong>03 câu hỏi</strong>.",
@@ -27,15 +27,73 @@ window.part03Data = [
     "vocabulary": []
   },
   {
+    "id": "tips",
+    "title": "Chiến thuật làm bài Listening Part 03",
+    "type": "tips",
+    "theory": [
+      {
+        "slide_index": 238,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">LƯU </span></strong><strong><span style=\"color: #FF0000;\">Ý</span></strong><strong><span style=\"color: #FF0000;\"> KHI LÀM BÀI NGHE PHẦN 03</span></strong>"
+        ]
+      },
+      {
+        "slide_index": 239,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">1. Tranh thủ đọc trước các câu hỏi và các câu trả lời cho sẵn ngay khi Phần 03 bắt đầu. </span></strong>",
+          "Khi Phần 03 bắt đầu, bạn sẽ được nghe phần hướng dẫn (directions). Trong khi máy đọc phần hướng dẫn, bạn nên đọc trước 03 câu hỏi (xác định từ khoá - key words) và 04 câu trả lời cho sẵn của mỗi câu. Việc đọc trước sẽ giúp bạn phần nào đoán được nội dung của bài đối thoại và việc này sẽ giúp bạn nghe tập trung hơn."
+        ]
+      },
+      {
+        "slide_index": 240,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">2. Xác định đối tượng trong cuộc hội thoại là rất quan trọng </span></strong>",
+          "Bạn nên chú ý đặc biệt đến đối tượng được hỏi là nam hay nữ. Khi xác định được vấn đề này, bạn sẽ nghe có trọng tâm hơn.",
+          "Nếu câu hỏi có từ &quot;the man&quot; thì bạn cần tập trung nhiều hơn vào lời thoại của người đàn ông. Ngược lại, nếu câu hỏi có từ &quot;the woman&quot; thì bạn cần tập trung nhiều hơn vào lời thoại của người phụ nữ.",
+          "Trong trường hợp câu hỏi không hỏi về những nhân vật đang nói chuyện, mà hỏi về một nhân vật thứ 3, thì bạn hãy chú ý rằng những thông tin được đề cập tới về nhân vật đó trong đoạn hội thoại đều là mấu chốt để tìm ra đáp án đúng của câu hỏi."
+        ]
+      },
+      {
+        "slide_index": 242,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">3. Câu đầu tiên của đoạn đối thoại là cực kỳ quan trọng. </span></strong>",
+          "Thông thường những câu đầu tiên của đoạn đối thoại đều nêu ý tổng quát rồi sau đó mới đi vào chi tiết, nên bạn cần phải tập trung nghe ngay từ đầu để có thể chọn đáp án chính xác cho những câu hỏi tổng quát (Overview Questions)."
+        ]
+      },
+      {
+        "slide_index": 243,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">4. Hãy cố gắng nghe hết đoạn đối thoại rồi mới chọn câu trả lời </span></strong>",
+          "Để tránh bỏ qua các chi tiết quan trọng dẫn đến chọn sai (nói cách khác là trả lời những câu hỏi chi tiết - Detail Questions), bạn cần tập trung nghe kỹ hết đoạn đối thoại rồi mới tiến hành chọn đáp án cho cả 03 câu hỏi. Có thể tham khảo và áp dụng quy tắc bàn tay trái."
+        ]
+      },
+      {
+        "slide_index": 244,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">5. Nên vừa nghe vừa giải quyết câu hỏi </span></strong>",
+          "Trong khi nghe đoạn đối thoại, cố gắng tập trung nhìn các từ khoá và chọn đáp án nhanh nhất có thể."
+        ]
+      },
+      {
+        "slide_index": 245,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">6. Đáp án đúng thường sử dụng Paraphrasing </span></strong>",
+          "&quot;Paraphrasing&quot; là việc diễn đạt ý nghĩa của một từ, một cụm từ bằng cách sử dụng một từ hoặc một cụm từ khác mà ý nghĩa vẫn không đổi nhằm hạn chế tối đa việc lặp từ. Ở Phần 03 và 04 của bài thi nghe, đáp án đúng thường rất hay sử dụng Paraphrasing."
+        ]
+      }
+    ],
+    "vocabulary": []
+  },
+  {
     "id": "dang_01_topic",
-    "title": "Dạng 1.I - Câu hỏi về Chủ đề bài nghe",
-    "parent_title": "DẠNG 01: CÂU HỎI TỔNG QUAN",
+    "title": "I.1 - Câu hỏi về Chủ đề bài nghe",
+    "parent_title": "I. CÂU HỎI BỐI CẢNH",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 4,
         "text": [
-          "<strong>1. CÂU HỎI VỀ CHỦ ĐỀ BÀI NGHE</strong>",
+          "<strong>I.1. CÂU HỎI VỀ CHỦ ĐỀ BÀI NGHE</strong>",
           "Đây là dạng câu hỏi yêu cầu <em><strong><span style=\"color: #00B0F0;\">xác định nội dung chính hoặc chủ đề </span></strong></em>mà những người nói đang thảo luận.",
           "<strong>Một số dạng câu hỏi thường gặp:</strong>",
           "• <em>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>?</em>",
@@ -62,8 +120,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a music festival – lễ hội âm nhạc</span></strong>",
+          "<strong>a music festival – lễ hội âm nhạc</strong>",
+          "",
           "<span style=\"color: #00B050;\">stage</span> /steɪdʒ/ (n): sân khấu",
           "<span style=\"color: #00B050;\">band</span> /bænd/ (n): ban nhạc",
           "<span style=\"color: #00B050;\">crowd</span> /kraʊd/ (n): đám đông",
@@ -83,8 +141,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a sporting event – sự kiện thể thao</span></strong>",
+          "<strong>a sporting event – sự kiện thể thao</strong>",
+          "",
           "<span style=\"color: #00B050;\">stadium</span> /ˈsteɪ.di.əm/ (n): sân vận động",
           "<span style=\"color: #00B050;\">team</span> /tiːm/ (n): đội",
           "<span style=\"color: #00B050;\">match</span> /mætʃ/ (n): trận đấu",
@@ -104,8 +162,8 @@ window.part03Data = [
       {
         "slide_index": 1003,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">an orientation session – buổi định hướng</span></strong>",
+          "<strong>an orientation session – buổi định hướng</strong>",
+          "",
           "<span style=\"color: #00B050;\">welcome</span> /ˈwel.kəm/ (n): lời chào mừng",
           "<span style=\"color: #00B050;\">new staff</span> /njuː stɑːf/ (n): nhân viên mới",
           "<span style=\"color: #00B050;\">schedule</span> /ˈʃed.juːl/ (n): lịch trình",
@@ -123,8 +181,8 @@ window.part03Data = [
       {
         "slide_index": 1004,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">an anniversary celebration – lễ kỷ niệm</span></strong>",
+          "<strong>an anniversary celebration – lễ kỷ niệm</strong>",
+          "",
           "<span style=\"color: #00B050;\">years</span> /jɪərz/ (n): số năm (kỷ niệm)",
           "<span style=\"color: #00B050;\">invite</span> /ɪnˈvaɪt/ (n): thư mời",
           "<span style=\"color: #00B050;\">speech</span> /spiːtʃ/ (n): bài phát biểu",
@@ -144,8 +202,8 @@ window.part03Data = [
       {
         "slide_index": 1005,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a community fundraiser – buổi gây quỹ cộng đồng</span></strong>",
+          "<strong>a community fundraiser – buổi gây quỹ cộng đồng</strong>",
+          "",
           "<span style=\"color: #00B050;\">donation</span> /dəʊˈneɪ.ʃən/ (n): sự quyên góp",
           "<span style=\"color: #00B050;\">raffle</span> /ˈræf.əl/ (n): bốc thăm trúng thưởng",
           "<span style=\"color: #00B050;\">cause</span> /kɔːz/ (n): mục đích từ thiện",
@@ -165,8 +223,8 @@ window.part03Data = [
       {
         "slide_index": 1006,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a press conference – cuộc họp báo</span></strong>",
+          "<strong>a press conference – cuộc họp báo</strong>",
+          "",
           "<span style=\"color: #00B050;\">media</span> /ˈmiː.di.ə/ (n): truyền thông",
           "<span style=\"color: #00B050;\">spokesperson</span> /ˈspəʊksˌpɜː.sən/ (n): người phát ngôn",
           "<span style=\"color: #00B050;\">announcement</span> /əˈnaʊns.mənt/ (n): thông báo",
@@ -184,8 +242,8 @@ window.part03Data = [
       {
         "slide_index": 1007,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a product demonstration – buổi trình diễn sản phẩm</span></strong>",
+          "<strong>a product demonstration – buổi trình diễn sản phẩm</strong>",
+          "",
           "<span style=\"color: #00B050;\">try out</span> /traɪ aʊt/ (v): thử nghiệm",
           "<span style=\"color: #00B050;\">feature</span> /ˈfiː.tʃər/ (n): tính năng",
           "<span style=\"color: #00B050;\">benefit</span> /ˈben.ɪ.fɪt/ (n): lợi ích",
@@ -205,8 +263,8 @@ window.part03Data = [
       {
         "slide_index": 1008,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a charity auction – buổi đấu giá từ thiện</span></strong>",
+          "<strong>a charity auction – buổi đấu giá từ thiện</strong>",
+          "",
           "<span style=\"color: #00B050;\">bid</span> /bɪd/ (v/n): đấu giá",
           "<span style=\"color: #00B050;\">item</span> /ˈaɪ.təm/ (n): món đồ",
           "<span style=\"color: #00B050;\">cause</span> /kɔːz/ (n): mục đích từ thiện",
@@ -226,8 +284,8 @@ window.part03Data = [
       {
         "slide_index": 1009,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">an employee training – buổi đào tạo nhân viên</span></strong>",
+          "<strong>an employee training – buổi đào tạo nhân viên</strong>",
+          "",
           "<span style=\"color: #00B050;\">instruction</span> /ɪnˈstrʌk.ʃən/ (n): hướng dẫn",
           "<span style=\"color: #00B050;\">safety</span> /ˈseɪf.ti/ (n): an toàn",
           "<span style=\"color: #00B050;\">skills</span> /skɪlz/ (n): kỹ năng",
@@ -245,8 +303,8 @@ window.part03Data = [
       {
         "slide_index": 1010,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a company outing – chuyến đi chơi của công ty</span></strong>",
+          "<strong>a company outing – chuyến đi chơi của công ty</strong>",
+          "",
           "<span style=\"color: #00B050;\">picnic</span> /ˈpɪk.nɪk/ (n): buổi dã ngoại",
           "<span style=\"color: #00B050;\">event</span> /ɪˈvent/ (n): sự kiện",
           "<span style=\"color: #00B050;\">bonding</span> /ˈbɒn.dɪŋ/ (n): sự gắn kết",
@@ -266,8 +324,8 @@ window.part03Data = [
       {
         "slide_index": 1011,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a school open house – ngày hội mở trường</span></strong>",
+          "<strong>a school open house – ngày hội mở trường</strong>",
+          "",
           "<span style=\"color: #00B050;\">tour</span> /tʊər/ (n): chuyến tham quan",
           "<span style=\"color: #00B050;\">parent</span> /ˈpeə.rənt/ (n): phụ huynh",
           "<span style=\"color: #00B050;\">classroom</span> /ˈklɑːs.ruːm/ (n): lớp học",
@@ -285,8 +343,8 @@ window.part03Data = [
       {
         "slide_index": 1012,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ CÁC SỰ KIỆN HAY XUẤT HIỆN</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a union meeting – cuộc họp công đoàn</span></strong>",
+          "<strong>a union meeting – cuộc họp công đoàn</strong>",
+          "",
           "<span style=\"color: #00B050;\">workers</span> /ˈwɜː.kərz/ (n): công nhân",
           "<span style=\"color: #00B050;\">vote</span> /vəʊt/ (v/n): bầu chọn",
           "<span style=\"color: #00B050;\">agreement</span> /əˈɡriː.mənt/ (n): thỏa thuận",
@@ -655,14 +713,14 @@ window.part03Data = [
   },
   {
     "id": "dang_01_location",
-    "title": "Dạng 1.II - Câu hỏi về Địa điểm",
-    "parent_title": "DẠNG 01: CÂU HỎI TỔNG QUAN",
+    "title": "I.2 - Câu hỏi về Địa điểm",
+    "parent_title": "I. CÂU HỎI BỐI CẢNH",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 31,
         "text": [
-          "<strong>2. CÂU HỎI VỀ ĐỊA ĐIỂM</strong>",
+          "<strong>I.2. CÂU HỎI VỀ ĐỊA ĐIỂM</strong>",
           "<strong>1. Nhận biết câu hỏi</strong>",
           "Dạng câu hỏi này yêu cầu <strong>xác định địa điểm diễn ra cuộc hội thoại hoặc nơi làm việc của các nhân vật</strong>. Hầu hết các câu hỏi đều bắt đầu bằng từ để hỏi &quot;<strong>Where</strong>&quot;.",
           "<strong>VÍ DỤ:</strong>",
@@ -686,8 +744,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a restaurant – tại nhà hàng</span></strong>",
+          "<strong>at a restaurant – tại nhà hàng</strong>",
+          "",
           "<span style=\"color: #00B050;\">menu</span> /ˈmen.juː/ (n): thực đơn",
           "<span style=\"color: #00B050;\">waiter</span> /ˈweɪ.tər/ (n): bồi bàn nam",
           "<span style=\"color: #00B050;\">customer</span> /ˈkʌs.tə.mər/ (n): khách hàng",
@@ -721,8 +779,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a hotel – tại khách sạn</span></strong>",
+          "<strong>at a hotel – tại khách sạn</strong>",
+          "",
           "<span style=\"color: #00B050;\">front desk / reception desk</span> /ˌfrʌnt ˈdesk/ / /rɪˈsep.ʃən desk/ (n): quầy lễ tân",
           "<span style=\"color: #00B050;\">room key</span> /ruːm kiː/ (n): chìa khóa phòng",
           "<span style=\"color: #00B050;\">room service</span> /ˈruːm ˌsɜː.vɪs/ (n): dịch vụ phục vụ phòng",
@@ -756,8 +814,8 @@ window.part03Data = [
       {
         "slide_index": 1003,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at the bank – tại ngân hàng</span></strong>",
+          "<strong>at the bank – tại ngân hàng</strong>",
+          "",
           "<span style=\"color: #00B050;\">cash</span> /kæʃ/ (n): tiền mặt",
           "<span style=\"color: #00B050;\">credit card</span> /ˈkred.ɪt kɑːd/ (n): thẻ tín dụng",
           "<span style=\"color: #00B050;\">interest</span> /ˈɪn.trəst/ (n): lãi suất",
@@ -791,8 +849,8 @@ window.part03Data = [
       {
         "slide_index": 1004,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at the post office – tại bưu điện</span></strong>",
+          "<strong>at the post office – tại bưu điện</strong>",
+          "",
           "<span style=\"color: #00B050;\">send</span> /send/ (v): gửi",
           "<span style=\"color: #00B050;\">by air</span> /baɪ eə(r)/ (adv phr): bằng đường hàng không",
           "<span style=\"color: #00B050;\">mailbox</span> /ˈmeɪl.bɒks/ (n): hộp thư",
@@ -828,8 +886,8 @@ window.part03Data = [
       {
         "slide_index": 1005,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a medical office – tại phòng khám</span></strong>",
+          "<strong>at a medical office – tại phòng khám</strong>",
+          "",
           "<span style=\"color: #00B050;\">doctor</span> /ˈdɒk.tər/ (n): bác sĩ",
           "<span style=\"color: #00B050;\">nurse</span> /nɜːs/ (n): y tá",
           "<span style=\"color: #00B050;\">patient</span> /ˈpeɪ.ʃənt/ (n): bệnh nhân",
@@ -863,8 +921,8 @@ window.part03Data = [
       {
         "slide_index": 1006,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at the airport – tại sân bay</span></strong>",
+          "<strong>at the airport – tại sân bay</strong>",
+          "",
           "<span style=\"color: #00B050;\">passport</span> /ˈpɑːs.pɔːt/ (n): hộ chiếu",
           "<span style=\"color: #00B050;\">boarding pass</span> /ˈbɔː.dɪŋ ˌpɑːs/ (n): thẻ lên máy bay",
           "<span style=\"color: #00B050;\">passenger</span> /ˈpæs.ən.dʒər/ (n): hành khách",
@@ -898,8 +956,8 @@ window.part03Data = [
       {
         "slide_index": 1007,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a shop/store – tại cửa hàng</span></strong>",
+          "<strong>at a shop/store – tại cửa hàng</strong>",
+          "",
           "<span style=\"color: #00B050;\">cashier</span> /kæʃˈɪər/ (n): thu ngân",
           "<span style=\"color: #00B050;\">salesperson</span> /ˈseɪlzˌpɜː.sən/ (n): nhân viên bán hàng",
           "<span style=\"color: #00B050;\">item</span> /aɪ.təm/ (n): món hàng",
@@ -935,8 +993,8 @@ window.part03Data = [
       {
         "slide_index": 1008,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a warehouse – tại nhà kho</span></strong>",
+          "<strong>at a warehouse – tại nhà kho</strong>",
+          "",
           "<span style=\"color: #00B050;\">shipment</span> /ˈʃɪp.mənt/ (n): lô hàng",
           "<span style=\"color: #00B050;\">package</span> /ˈpæk.ɪdʒ/ (n): kiện hàng",
           "<span style=\"color: #00B050;\">inventory</span> /ˈɪn.vən.tər.i/ (n): hàng tồn kho",
@@ -970,8 +1028,8 @@ window.part03Data = [
       {
         "slide_index": 1009,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at an office – tại văn phòng</span></strong>",
+          "<strong>at an office – tại văn phòng</strong>",
+          "",
           "<span style=\"color: #00B050;\">manager</span> /ˈmæn.ɪ.dʒər/ (n): quản lý",
           "<span style=\"color: #00B050;\">employee</span> /ɪmˈplɔɪ.iː/ (n): nhân viên",
           "<span style=\"color: #00B050;\">employer</span> /ɪmˈplɔɪ.ər/ (n): người tuyển dụng",
@@ -1007,8 +1065,8 @@ window.part03Data = [
       {
         "slide_index": 1010,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a theater – tại rạp/nhà hát</span></strong>",
+          "<strong>at a theater – tại rạp/nhà hát</strong>",
+          "",
           "<span style=\"color: #00B050;\">ticket</span> /ˈtɪk.ɪt/ (n): vé",
           "<span style=\"color: #00B050;\">seat</span> /siːt/ (n): chỗ ngồi",
           "<span style=\"color: #00B050;\">showtime</span> /ˈʃəʊ.taɪm/ (n): giờ chiếu",
@@ -1044,8 +1102,8 @@ window.part03Data = [
       {
         "slide_index": 1011,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a real estate agency – tại công ty bất động sản</span></strong>",
+          "<strong>at a real estate agency – tại công ty bất động sản</strong>",
+          "",
           "<span style=\"color: #00B050;\">apartment</span> /əˈpɑːt.mənt/ (n): căn hộ",
           "<span style=\"color: #00B050;\">home</span> /həʊm/ (n): nhà",
           "<span style=\"color: #00B050;\">rent</span> /rent/ (v): thuê",
@@ -1079,8 +1137,8 @@ window.part03Data = [
       {
         "slide_index": 1012,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">at a train/bus station – tại trạm xe lửa/xe buýt</span></strong>",
+          "<strong>at a train/bus station – tại trạm xe lửa/xe buýt</strong>",
+          "",
           "<span style=\"color: #00B050;\">ticket booth</span> /ˈtɪk.ɪt buːð/ (n): quầy bán vé",
           "<span style=\"color: #00B050;\">schedule</span> /ˈʃed.juːl/ (n): lịch trình",
           "<span style=\"color: #00B050;\">platform</span> /ˈplæt.fɔːm/ (n): sân ga",
@@ -1114,8 +1172,8 @@ window.part03Data = [
       {
         "slide_index": 1013,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">an advertising company – tại công ty quảng cáo</span></strong>",
+          "<strong>an advertising company – tại công ty quảng cáo</strong>",
+          "",
           "<span style=\"color: #00B050;\">campaign</span> /kæmˈpeɪn/ (n): chiến dịch",
           "<span style=\"color: #00B050;\">client</span> /ˈklaɪ.ənt/ (n): khách hàng (dịch vụ)",
           "<span style=\"color: #00B050;\">marketing</span> /ˈmɑː.kɪ.tɪŋ/ (n): tiếp thị",
@@ -1135,8 +1193,8 @@ window.part03Data = [
       {
         "slide_index": 1014,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a factory – tại nhà máy</span></strong>",
+          "<strong>a factory – tại nhà máy</strong>",
+          "",
           "<span style=\"color: #00B050;\">machinery</span> /məˈʃiː.nər.i/ (n): máy móc",
           "<span style=\"color: #00B050;\">production</span> /prəˈdʌk.ʃən/ (n): sản xuất",
           "<span style=\"color: #00B050;\">assembly line</span> /əˈsem.bli ˌlaɪn/ (n): dây chuyền lắp ráp",
@@ -1154,8 +1212,8 @@ window.part03Data = [
       {
         "slide_index": 1015,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a newspaper / press office – tại tòa soạn báo/văn phòng báo chí</span></strong>",
+          "<strong>a newspaper / press office – tại tòa soạn báo/văn phòng báo chí</strong>",
+          "",
           "<span style=\"color: #00B050;\">reporter</span> /rɪˈpɔː.tər/ (n): phóng viên",
           "<span style=\"color: #00B050;\">article</span> /ˈɑː.tɪ.kəl/ (n): bài báo",
           "<span style=\"color: #00B050;\">deadline</span> /ˈded.laɪn/ (n): hạn chót",
@@ -1175,8 +1233,8 @@ window.part03Data = [
       {
         "slide_index": 1016,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a customer service center – tại trung tâm dịch vụ khách hàng</span></strong>",
+          "<strong>a customer service center – tại trung tâm dịch vụ khách hàng</strong>",
+          "",
           "<span style=\"color: #00B050;\">complaint</span> /kəmˈpleɪnt/ (n): lời phàn nàn",
           "<span style=\"color: #00B050;\">inquiry</span> /ɪnˈkwaɪə.ri/ (n): yêu cầu thông tin",
           "<span style=\"color: #00B050;\">hotline</span> /ˈhɒt.laɪn/ (n): đường dây nóng",
@@ -1196,8 +1254,8 @@ window.part03Data = [
       {
         "slide_index": 1017,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a car dealership – tại đại lý ô tô</span></strong>",
+          "<strong>a car dealership – tại đại lý ô tô</strong>",
+          "",
           "<span style=\"color: #00B050;\">test drive</span> /ˈtest ˌdraɪv/ (n): lái thử",
           "<span style=\"color: #00B050;\">showroom</span> /ˈʃəʊ.ruːm/ (n): phòng trưng bày xe",
           "<span style=\"color: #00B050;\">vehicle</span> /ˈvɪə.kəl/ (n): phương tiện",
@@ -1215,8 +1273,8 @@ window.part03Data = [
       {
         "slide_index": 1018,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a fitness center / gym – tại phòng tập thể hình</span></strong>",
+          "<strong>a fitness center / gym – tại phòng tập thể hình</strong>",
+          "",
           "<span style=\"color: #00B050;\">workout</span> /ˈwɜː.kaʊt/ (n): buổi tập luyện",
           "<span style=\"color: #00B050;\">trainer</span> /ˈtreɪ.nər/ (n): huấn luyện viên",
           "<span style=\"color: #00B050;\">membership</span> /ˈmem.bə.ʃɪp/ (n): thẻ hội viên",
@@ -1234,8 +1292,8 @@ window.part03Data = [
       {
         "slide_index": 1019,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a university campus – tại khuôn viên trường đại học</span></strong>",
+          "<strong>a university campus – tại khuôn viên trường đại học</strong>",
+          "",
           "<span style=\"color: #00B050;\">lecture</span> /ˈlek.tʃər/ (n): bài giảng",
           "<span style=\"color: #00B050;\">student ID</span> /ˌstjuː.dənt aɪˈdiː/ (n): thẻ sinh viên",
           "<span style=\"color: #00B050;\">dorm</span> /dɔːm/ (n): ký túc xá",
@@ -1255,8 +1313,8 @@ window.part03Data = [
       {
         "slide_index": 1020,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a grocery store – tại cửa hàng tạp hoá</span></strong>",
+          "<strong>a grocery store – tại cửa hàng tạp hoá</strong>",
+          "",
           "<span style=\"color: #00B050;\">aisle</span> /aɪl/ (n): lối đi giữa các kệ",
           "<span style=\"color: #00B050;\">cart</span> /kɑːt/ (n): xe đẩy hàng",
           "<span style=\"color: #00B050;\">checkout</span> /ˈtʃek.aʊt/ (n): quầy thanh toán",
@@ -1276,8 +1334,8 @@ window.part03Data = [
       {
         "slide_index": 1021,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a delivery hub – tại trung tâm phân phối hàng hóa</span></strong>",
+          "<strong>a delivery hub – tại trung tâm phân phối hàng hóa</strong>",
+          "",
           "<span style=\"color: #00B050;\">parcel</span> /ˈpɑː.səl/ (n): bưu kiện",
           "<span style=\"color: #00B050;\">dispatch</span> /dɪˈspætʃ/ (n): sự gửi hàng",
           "<span style=\"color: #00B050;\">logistics</span> /ləˈdʒɪs.tɪks/ (n): hậu cần",
@@ -1297,8 +1355,8 @@ window.part03Data = [
       {
         "slide_index": 1022,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG LIÊN QUAN ĐẾN ĐỊA ĐIỂM</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">a market – tại chợ</span></strong>",
+          "<strong>a market – tại chợ</strong>",
+          "",
           "<span style=\"color: #00B050;\">vendor</span> /ˈven.dər/ (n): người bán hàng",
           "<span style=\"color: #00B050;\">stall</span> /stɔːl/ (n): sạp hàng",
           "<span style=\"color: #00B050;\">bargain</span> /ˈbɑː.ɡɪn/ (n): món hời, giá hời",
@@ -1699,14 +1757,14 @@ window.part03Data = [
   },
   {
     "id": "dang_01_identity",
-    "title": "Dạng 1.III - Câu hỏi về Nghề nghiệp",
-    "parent_title": "DẠNG 01: CÂU HỎI TỔNG QUAN",
+    "title": "I.3 - Câu hỏi về Nghề nghiệp",
+    "parent_title": "I. CÂU HỎI BỐI CẢNH",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 72,
         "text": [
-          "<strong>3. CÂU HỎI VỀ NGHỀ NGHIỆP </strong>",
+          "<strong>I.3. CÂU HỎI VỀ NGHỀ NGHIỆP</strong>",
           "<strong>3.1. Nhận dạng câu hỏi</strong>",
           "Đây là dạng câu hỏi yêu cầu <strong>xác định nghề nghiệp, công việc, chức vụ hoặc vai trò </strong>của một hoặc nhiều người nói trong đoạn hội thoại. <strong>Các câu hỏi thường gặp bao gồm</strong>:",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> are <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the speakers</strong>?</em>",
@@ -1731,8 +1789,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC GIÁO DỤC</span></strong>",
+          "<strong>LĨNH VỰC GIÁO DỤC</strong>",
+          "",
           "<span style=\"color: #00B050;\">teacher</span> /ˈtiː.tʃər/ (n): giáo viên",
           "<span style=\"color: #00B050;\">professor</span> /prəˈfes.ər/ (n): giáo sư",
           "<span style=\"color: #00B050;\">tutor</span> /ˈtʃuː.tər/ (n): gia sư",
@@ -1762,8 +1820,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC KHOA HỌC – NGHIÊN CỨU</span></strong>",
+          "<strong>LĨNH VỰC KHOA HỌC – NGHIÊN CỨU</strong>",
+          "",
           "<span style=\"color: #00B050;\">scientist</span> /ˈsaɪən.tɪst/ (n): nhà khoa học",
           "<span style=\"color: #00B050;\">researcher</span> /rɪˈsɜː.tʃər/ (n): nhà nghiên cứu",
           "<span style=\"color: #00B050;\">lab technician</span> /læb tekˈnɪʃ.ən/ (n): kỹ thuật viên phòng thí nghiệm",
@@ -1789,8 +1847,8 @@ window.part03Data = [
       {
         "slide_index": 1003,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC Y TẾ</span></strong>",
+          "<strong>LĨNH VỰC Y TẾ</strong>",
+          "",
           "<span style=\"color: #00B050;\">doctor</span> /ˈdɒk.tər/ (n): bác sĩ",
           "<span style=\"color: #00B050;\">nurse</span> /nɜːs/ (n): y tá",
           "<span style=\"color: #00B050;\">surgeon</span> /ˈsɜː.dʒən/ (n): bác sĩ phẫu thuật",
@@ -1824,8 +1882,8 @@ window.part03Data = [
       {
         "slide_index": 1004,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC KINH DOANH – HÀNH CHÍNH</span></strong>",
+          "<strong>LĨNH VỰC KINH DOANH – HÀNH CHÍNH</strong>",
+          "",
           "<span style=\"color: #00B050;\">manager</span> /ˈmæn.ɪ.dʒər/ (n): quản lý",
           "<span style=\"color: #00B050;\">accountant</span> /əˈkaʊn.tənt/ (n): kế toán",
           "<span style=\"color: #00B050;\">supervisor</span> /ˈsuː.pə.vaɪ.zər/ (n): giám sát viên",
@@ -1859,8 +1917,8 @@ window.part03Data = [
       {
         "slide_index": 1005,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC DỊCH VỤ – BÁN HÀNG</span></strong>",
+          "<strong>LĨNH VỰC DỊCH VỤ – BÁN HÀNG</strong>",
+          "",
           "<span style=\"color: #00B050;\">cashier</span> /kæʃˈɪər/ (n): thu ngân",
           "<span style=\"color: #00B050;\">store clerk</span> /stɔː klɑːk/ (n): nhân viên bán hàng (trong cửa hàng)",
           "<span style=\"color: #00B050;\">store owner</span> /stɔːr ˈəʊ.nər/ (n): chủ cửa hàng",
@@ -1894,8 +1952,8 @@ window.part03Data = [
       {
         "slide_index": 1006,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC CÔNG NGHỆ – TRUYỀN THÔNG</span></strong>",
+          "<strong>LĨNH VỰC CÔNG NGHỆ – TRUYỀN THÔNG</strong>",
+          "",
           "<span style=\"color: #00B050;\">technician</span> /tekˈnɪʃ.ən/ (n): kỹ thuật viên",
           "<span style=\"color: #00B050;\">programmer</span> /ˈprəʊ.ɡræm.ər/ (n): lập trình viên",
           "<span style=\"color: #00B050;\">IT specialist</span> /ˌaɪˈtiː ˈspeʃ.əl.ɪst/ (n): chuyên viên công nghệ thông tin",
@@ -1929,8 +1987,8 @@ window.part03Data = [
       {
         "slide_index": 1007,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC XÂY DỰNG – GIAO THÔNG</span></strong>",
+          "<strong>LĨNH VỰC XÂY DỰNG – GIAO THÔNG</strong>",
+          "",
           "<span style=\"color: #00B050;\">architect</span> /ˈɑː.kɪ.tekt/ (n): kiến trúc sư",
           "<span style=\"color: #00B050;\">civil engineer</span> /ˈsɪv.əl ˌen.dʒɪˈnɪər/ (n): kỹ sư xây dựng dân dụng",
           "<span style=\"color: #00B050;\">construction worker</span> /kənˈstrʌk.ʃən ˌwɜː.kər/ (n): công nhân xây dựng",
@@ -1984,8 +2042,8 @@ window.part03Data = [
       {
         "slide_index": 1008,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC NGHỆ THUẬT – GIẢI TRÍ</span></strong>",
+          "<strong>LĨNH VỰC NGHỆ THUẬT – GIẢI TRÍ</strong>",
+          "",
           "<span style=\"color: #00B050;\">artist</span> /ˈɑː.tɪst/ (n): họa sĩ / nghệ sĩ",
           "<span style=\"color: #00B050;\">actor</span> /ˈæk.tər/ (n): nam diễn viên",
           "<span style=\"color: #00B050;\">actress</span> /ˈæk.trəs/ (n): nữ diễn viên",
@@ -2015,8 +2073,8 @@ window.part03Data = [
       {
         "slide_index": 1009,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC LUẬT – CHÍNH PHỦ</span></strong>",
+          "<strong>LĨNH VỰC LUẬT – CHÍNH PHỦ</strong>",
+          "",
           "<span style=\"color: #00B050;\">lawyer</span> /ˈlɔɪ.ər/ (n): luật sư",
           "<span style=\"color: #00B050;\">judge</span> /dʒʌdʒ/ (n): thẩm phán",
           "<span style=\"color: #00B050;\">police officer</span> /pəˈliːs ˌɒf.ɪ.sər/ (n): cảnh sát",
@@ -2050,8 +2108,8 @@ window.part03Data = [
       {
         "slide_index": 1010,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC THỦ CÔNG – KỸ THUẬT</span></strong>",
+          "<strong>LĨNH VỰC THỦ CÔNG – KỸ THUẬT</strong>",
+          "",
           "<span style=\"color: #00B050;\">carpenter</span> /ˈkɑː.pɪn.tər/ (n): thợ mộc",
           "<span style=\"color: #00B050;\">blacksmith</span> /ˈblæk.smɪθ/ (n): thợ rèn",
           "<span style=\"color: #00B050;\">tailor</span> /ˈteɪ.lər/ (n): thợ may",
@@ -2073,8 +2131,8 @@ window.part03Data = [
       {
         "slide_index": 1011,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">LĨNH VỰC LOGISTICS – KHO VẬN</span></strong>",
+          "<strong>LĨNH VỰC LOGISTICS – KHO VẬN</strong>",
+          "",
           "<span style=\"color: #00B050;\">warehouse worker</span> /ˈweə.haʊs ˌwɜː.kər/ (n): công nhân kho",
           "<span style=\"color: #00B050;\">packer</span> /ˈpæk.ər/ (n): người đóng gói hàng",
           "<span style=\"color: #00B050;\">forklift operator</span> /ˈfɔː.klɪft ˈɒp.ər.eɪ.tər/ (n): người lái xe nâng",
@@ -2096,8 +2154,8 @@ window.part03Data = [
       {
         "slide_index": 1012,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NGHỀ NGHIỆP/CHỨC VỤ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">MỘT SỐ NGHỀ NGHIỆP KHÁC</span></strong>",
+          "<strong>MỘT SỐ NGHỀ NGHIỆP KHÁC</strong>",
+          "",
           "<span style=\"color: #00B050;\">tour guide</span> /tʊər ɡaɪd/ (n): hướng dẫn viên du lịch",
           "<span style=\"color: #00B050;\">travel agent</span> /ˈtræv.əl ˌeɪ.dʒənt/ (n): đại lý du lịch",
           "<span style=\"color: #00B050;\">flight attendant</span> /ˈflaɪt əˌten.dənt/ (n): tiếp viên hàng không",
@@ -2495,14 +2553,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_problem",
-    "title": "Dạng 2.I - Câu hỏi về Vấn đề / Nguyên nhân",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT",
+    "title": "II.1 - Câu hỏi về Vấn đề / Nguyên nhân",
+    "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 104,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">4. CÂU HỎI VẤN ĐỀ</span></strong>",
+          "<strong><span style=\"color: #FF0000;\">II.1. CÂU HỎI VỀ VẤN ĐỀ / NGUYÊN NHÂN</span></strong>",
           "<strong><span style=\"color: #00B0F0;\">Một số câu hỏi về vấn đề thường gặp </span></strong>",
           "• <em>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong>?</em>",
           "• <em>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man / the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?</em>",
@@ -2530,8 +2588,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ VẤN ĐỀ VÀ SỰ CỐ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Sự cố thiết bị & kỹ thuật (Equipment & Technical Failures)</span></strong>",
+          "<strong>Sự cố thiết bị & kỹ thuật (Equipment & Technical Failures)</strong>",
+          "",
           "<span style=\"color: #00B050;\">malfunction</span> /ˈmæl.fʌŋk.ʃən/ (n): sự cố, trục trặc máy móc",
           "<span style=\"color: #00B050;\">out of order</span> /ˌaʊt əv ˈɔː.dər/ (adj): bị hỏng (máy móc)",
           "<span style=\"color: #00B050;\">break down</span> /breɪk daʊn/ (v): bị hỏng hóc, ngừng hoạt động",
@@ -2557,8 +2615,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ VẤN ĐỀ VÀ SỰ CỐ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Sự cố vận chuyển & giao hàng (Shipping & Delivery Issues)</span></strong>",
+          "<strong>Sự cố vận chuyển & giao hàng (Shipping & Delivery Issues)</strong>",
+          "",
           "<span style=\"color: #00B050;\">damaged shipment</span> /ˈdæm.ɪdʒd ˈʃɪp.mənt/ (n): kiện hàng bị hư hỏng",
           "<span style=\"color: #00B050;\">delayed delivery</span> /dɪˈleɪd dɪˈlɪv.ər.i/ (n): việc giao hàng bị chậm trễ",
           "<span style=\"color: #00B050;\">missing item</span> /ˈmɪs.ɪŋ ˈaɪ.təm/ (n): món hàng bị thiếu/thất lạc",
@@ -2584,8 +2642,8 @@ window.part03Data = [
       {
         "slide_index": 1003,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ VẤN ĐỀ VÀ SỰ CỐ</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Xung đột lịch trình & chi phí (Scheduling & Budget Issues)</span></strong>",
+          "<strong>Xung đột lịch trình & chi phí (Scheduling & Budget Issues)</strong>",
+          "",
           "<span style=\"color: #00B050;\">scheduling conflict</span> /ˈʃedʒ.uːl.ɪŋ ˈkɒn.flɪkt/ (n): sự trùng lặp, xung đột lịch",
           "<span style=\"color: #00B050;\">double-booked</span> /ˈdʌb.əl bʊkt/ (adj): bị đặt trùng lặp chỗ hai lần",
           "<span style=\"color: #00B050;\">behind schedule</span> /bɪˈhaɪnd ˈʃedʒ.uːl/ (adj): bị chậm hơn so với tiến độ",
@@ -3001,14 +3059,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_why",
-    "title": "Dạng 2.II - Câu hỏi Why",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT",
+    "title": "II.2 - Câu hỏi Lý do / Mục đích (Why)",
+    "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 133,
         "text": [
-          "<strong>5. CÂU HỎI LÝ DO / NGUYÊN NHÂN (WHY QUESTIONS)</strong>",
+          "<strong>II.2. CÂU HỎI LÝ DO / NGUYÊN NHÂN (WHY QUESTIONS)</strong>",
           "<strong>Một số câu hỏi \"Why\" thường gặp:</strong>",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">unavailable</strong> / <strong class=\"question-keyword\" style=\"color: #00B0F0;\">surprised</strong> / <strong class=\"question-keyword\" style=\"color: #00B0F0;\">disappointed</strong>?</em>",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">calling</strong>?</em>",
@@ -3040,8 +3098,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ LÝ DO VÀ MỤC ĐÍCH</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Mục đích liên lạc & gọi điện (Reasons for Calling/Contacting)</span></strong>",
+          "<strong>Mục đích liên lạc & gọi điện (Reasons for Calling/Contacting)</strong>",
+          "",
           "<span style=\"color: #00B050;\">inquire about</span> /ɪnˈkwaɪər əˈbaʊt/ (v): hỏi về, tìm hiểu thông tin",
           "<span style=\"color: #00B050;\">confirm a reservation</span> /kənˈfɜːm ə ˌrez.əˈveɪ.ʃən/ (v): xác nhận đặt chỗ/phòng",
           "<span style=\"color: #00B050;\">file a complaint</span> /faɪl ə kəmˈpleɪnt/ (v): nộp đơn khiếu nại, phản ánh",
@@ -3067,8 +3125,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ LÝ DO VÀ MỤC ĐÍCH</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Lý do vắng mặt & thay đổi kế hoạch (Reasons for Absence & Changes)</span></strong>",
+          "<strong>Lý do vắng mặt & thay đổi kế hoạch (Reasons for Absence & Changes)</strong>",
+          "",
           "<span style=\"color: #00B050;\">attend a conference</span> /əˈtend ə ˈkɒn.fər.əns/ (v): tham dự hội nghị",
           "<span style=\"color: #00B050;\">be tied up</span> /biː taɪd ʌp/ (adj): bận rộn nhiều việc, bị kẹt lịch",
           "<span style=\"color: #00B050;\">prior engagement</span> /ˈpraɪ.ər ɪnˈɡeɪdʒ.mənt/ (n): cuộc hẹn/công việc bận từ trước",
@@ -3458,15 +3516,493 @@ window.part03Data = [
     ]
   },
   {
+    "id": "dang_02_what_say",
+    "title": "II.3 - Câu hỏi Thông tin đề cập",
+    "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
+    "type": "subsection",
+    "theory": [
+      {
+        "slide_index": 187,
+        "text": [
+          "<strong>II.3. CÂU HỎI 'WHAT DOES THE MAN / THE WOMAN SAY...?'</strong>",
+          "<strong>Một số câu hỏi \"What does the man / the woman say ...?\" thường gặp:</strong>",
+          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">he will do</strong>?</em>",
+          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">he needs to purchase</strong>?</em>",
+          "• <em>What does the woman say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">she would prefer to do</strong>?</em>",
+          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">will take place in 2 weeks</strong>?</em>",
+          "<strong>Chiến thuật làm bài:</strong>",
+          "• <em>Tập trung nghe giọng nam hoặc giọng nữ tuỳ theo yêu cầu câu hỏi.</em>",
+          "• <em>Xác định các từ khoá trước khi nghe: tên riêng, địa điểm, ngày tháng, động từ chính.</em>"
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "slide_index": 1001,
+        "text": [
+          "<strong>Đặc tính sản phẩm & công nghệ (Product Features & Technology)</strong>",
+          "",
+          "<span style=\"color: #00B050;\">user-friendly</span> /ˌjuː.zəˈfrend.li/ (adj): dễ sử dụng, thân thiện người dùng",
+          "<span style=\"color: #00B050;\">compatible with</span> /kəmˈpæt.ə.bəl wɪð/ (adj): tương thích với thiết bị/phần mềm",
+          "<span style=\"color: #00B050;\">energy-efficient</span> /ˌen.ə.dʒi.ɪˈfɪʃ.ənt/ (adj): tiết kiệm năng lượng, tiết kiệm điện",
+          "<span style=\"color: #00B050;\">state-of-the-art</span> /ˌsteɪt.əv.ðiːˈɑːt/ (adj): tối tân, hiện đại nhất",
+          "<span style=\"color: #00B050;\">upgraded version</span> /ʌpˈɡreɪ.dɪd ˈvɜː.ʃən/ (n): phiên bản nâng cấp mới",
+          "<span style=\"color: #00B050;\">warranty period</span> /ˈwɒr.ən.ti ˌpɪə.ri.əd/ (n): thời hạn bảo hành",
+          "<span style=\"color: #00B050;\">durable</span> /ˈdʒʊə.rə.bəl/ (adj): bền đẹp, dùng được lâu dài",
+          "<span style=\"color: #00B050;\">cost-effective</span> /ˌkɒst.ɪˈfek.tɪv/ (adj): hiệu quả về chi phí, kinh tế"
+        ],
+        "vietnamese_text": [
+          "TỪ VỰNG VỀ THÔNG TIN ĐƯỢC ĐỀ CẬP",
+          "• Đặc tính sản phẩm & công nghệ (Product Features & Technology)",
+          "dễ sử dụng, thân thiện người dùng /ˌjuː.zəˈfrend.li/ (adj)",
+          "tương thích với thiết bị/phần mềm /kəmˈpæt.ə.bəl wɪð/ (adj)",
+          "tiết kiệm năng lượng, tiết kiệm điện /ˌen.ə.dʒi.ɪˈfɪʃ.ənt/ (adj)",
+          "tối tân, hiện đại nhất /ˌsteɪt.əv.ðiːˈɑːt/ (adj)",
+          "phiên bản nâng cấp mới /ʌpˈɡreɪ.dɪd ˈvɜː.ʃən/ (n)",
+          "thời hạn bảo hành /ˈwɒr.ən.ti ˌpɪə.ri.əd/ (n)",
+          "bền đẹp, dùng được lâu dài /ˈdʒʊə.rə.bəl/ (adj)",
+          "hiệu quả về chi phí, kinh tế /ˌkɒst.ɪˈfek.tɪv/ (adj)"
+        ]
+      },
+      {
+        "slide_index": 1002,
+        "text": [
+          "<strong>Chính sách & Kết quả kinh doanh (Policies & Business Results)</strong>",
+          "",
+          "<span style=\"color: #00B050;\">flexible hours</span> /ˈflek.sə.bəl ˈaʊəz/ (n): giờ làm việc linh hoạt",
+          "<span style=\"color: #00B050;\">reimbursement</span> /ˌriː.ɪmˈbɜːs.mənt/ (n): sự bồi hoàn, hoàn trả chi phí",
+          "<span style=\"color: #00B050;\">mandatory attendance</span> /ˈmæn.də.tər.i əˈten.dəns/ (n): sự tham dự bắt buộc",
+          "<span style=\"color: #00B050;\">sales target</span> /ˈseɪlz ˌtɑː.ɡɪt/ (n): chỉ tiêu doanh số",
+          "<span style=\"color: #00B050;\">customer feedback</span> /ˈkʌs.tə.mər ˈfiːd.bæk/ (n): phản hồi của khách hàng",
+          "<span style=\"color: #00B050;\">market share</span> /ˈmɑː.kɪt ʃeər/ (n): thị phần trên thị trường",
+          "<span style=\"color: #00B050;\">breakthrough</span> /ˈbreɪk.θruː/ (n): bước đột phá quan trọng",
+          "<span style=\"color: #00B050;\">positive review</span> /ˈpɒz.ə.tɪv rɪˈvjuː/ (n): lời đánh giá, nhận xét tích cực"
+        ],
+        "vietnamese_text": [
+          "TỪ VỰNG VỀ THÔNG TIN ĐƯỢC ĐỀ CẬP",
+          "• Chính sách & Kết quả kinh doanh (Policies & Business Results)",
+          "giờ làm việc linh hoạt /ˈflek.sə.bəl ˈaʊəz/ (n)",
+          "sự bồi hoàn, hoàn trả chi phí /ˌriː.ɪmˈbɜːs.mənt/ (n)",
+          "sự tham dự bắt buộc /ˈmæn.də.tər.i əˈten.dəns/ (n)",
+          "chỉ tiêu doanh số /ˈseɪlz ˌtɑː.ɡɪt/ (n)",
+          "phản hồi của khách hàng /ˈkʌs.tə.mər ˈfiːd.bæk/ (n)",
+          "thị phần trên thị trường /ˈmɑː.kɪt ʃeər/ (n)",
+          "bước đột phá quan trọng /ˈbreɪk.θruː/ (n)",
+          "lời đánh giá, nhận xét tích cực /ˈpɒz.ə.tɪv rɪˈvjuː/ (n)"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "slide_index": 188,
+        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say will happen soon</strong>?",
+        "choices": {
+          "A": "Some patients will be transferred to another doctor.",
+          "B": "Some employees will join a medical practice.",
+          "C": "A list will be available electronically.",
+          "D": "A doctor will begin a medical procedure."
+        },
+        "answer": "C",
+        "audio": "part03/media73.mp3",
+        "title": "Ví dụ 1",
+        "transcript": [
+          "<strong>M</strong>: Mary? I&#x27;m working on the bill for one of Dr. Singh&#x27;s patients, and I keep getting an error message for the code I&#x27;m using.",
+          "<strong>W</strong>: Oh! The billing codes recently changed. You must be referring to the old list.",
+          "<strong>M</strong>: Do you have the updated one?",
+          "<strong>W</strong>: Yes, right here. Which procedure is it?",
+          "<strong>M</strong>: A blood test.",
+          "<strong>W</strong>: All right... Here&#x27;s the code you should use.",
+          "<strong>M</strong>: Thanks! Could I get a copy of that list?",
+          "<strong>W</strong>: Sure. But I heard they&#x27;ll be <span style=\"color: #FF0000;\">adding</span> the codes to our billing software <span style=\"color: #FF0000;\">soon</span>, so we won&#x27;t need to deal with paper lists anymore."
+        ],
+        "vietnamese_question": "Người phụ nữ nói điều gì sẽ sớm xảy ra?",
+        "vietnamese_choices": {
+          "A": "Một số bệnh nhân sẽ được chuyển sang bác sĩ khác.",
+          "B": "Một số nhân viên sẽ gia nhập phòng khám.",
+          "C": "Một danh sách sẽ có sẵn dưới dạng điện tử.",
+          "D": "Một bác sĩ sẽ bắt đầu một thủ thuật y tế."
+        },
+        "vietnamese_transcript": [
+          "M: Mary này? Tôi đang xuất hóa đơn cho một trong những bệnh nhân của Bác sĩ Singh, và tôi liên tục nhận được thông báo lỗi cho mã mà tôi đang dùng.",
+          "W: Ồ! Mã thanh toán gần đây đã thay đổi rồi. Chắc anh đang xem danh sách cũ.",
+          "M: Cô có danh sách cập nhật mới không?",
+          "W: Có, ngay đây này. Đó là thủ thuật nào vậy?",
+          "M: Xét nghiệm máu.",
+          "W: Được rồi... Đây là mã anh nên dùng.",
+          "M: Cảm ơn cô! Tôi có thể xin một bản sao của danh sách đó không?",
+          "W: Chắc chắn rồi. Nhưng tôi nghe nói họ sẽ sớm thêm các mã này vào phần mềm thanh toán của chúng ta, vì vậy chúng ta sẽ không cần phải dùng danh sách giấy nữa."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Một danh sách sẽ có sẵn dưới dạng điện tử</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"adding the codes to our billing software soon, so we won't need to deal with paper lists anymore\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"sớm thêm các mã vào phần mềm thanh toán, vì vậy chúng ta sẽ không cần phải dùng danh sách giấy nữa\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Danh sách mã thanh toán sẽ được cập nhật trực tiếp vào phần mềm máy tính (\"billing software\") để không phải dùng giấy nữa, tức là danh sách sẽ có dạng điện tử (available electronically).</p>"
+      },
+      {
+        "slide_index": 190,
+        "question": "<strong>Example 02</strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say they will need to do</strong>?",
+        "choices": {
+          "A": "Rent storage space",
+          "B": "Increase production",
+          "C": "Organize a fashion show",
+          "D": "Update some equipment"
+        },
+        "answer": "B",
+        "audio": "part03/media74.mp3",
+        "title": "Ví dụ 2",
+        "transcript": [
+          "<strong>W</strong>: Pedro, there&#x27;s a lot of interest in our new line of women&#x27;s dresses planned for the spring. It looks like there will be a lot of <span style=\"color: #FF0000;\">demand</span>, so we&#x27;d better <span style=\"color: #FF0000;\">increase</span> production to be sure we have a supply of all garment sizes.",
+          "<strong>M</strong>: In that case, I suggest we let the human resources department know that we&#x27;ll need more workers."
+        ],
+        "vietnamese_question": "Người phụ nữ nói họ sẽ cần phải làm gì?",
+        "vietnamese_choices": {
+          "A": "Thuê không gian kho lưu trữ",
+          "B": "Tăng sản lượng sản xuất",
+          "C": "Tổ chức một buổi trình diễn thời trang",
+          "D": "Cập nhật một số thiết bị"
+        },
+        "vietnamese_transcript": [
+          "W: Pedro, có rất nhiều người quan tâm đến dòng váy nữ mới của chúng ta dự kiến ra mắt vào mùa xuân. Có vẻ như nhu cầu sẽ rất lớn, vì vậy chúng ta nên tăng cường sản xuất để đảm bảo có đủ nguồn cung cho tất cả các kích cỡ trang phục.",
+          "M: Trong trường hợp đó, tôi đề nghị chúng ta báo cho phòng nhân sự biết rằng chúng ta sẽ cần thêm công nhân."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Tăng sản lượng sản xuất</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"It looks like there will be a lot of demand, so we'd better increase production\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Có vẻ như sẽ có rất nhiều nhu cầu, vì vậy chúng ta nên tăng cường sản xuất\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ chỉ rõ hành động cần làm: \"we'd better increase production\" (chúng ta nên tăng sản lượng sản xuất) để đáp ứng nhu cầu cao của thị trường.</p>"
+      }
+    ],
+    "practice": [
+      {
+        "slide_index": 193,
+        "question": "<strong>1. What does the man say he <strong class=\"question-keyword\" style=\"color: #00B0F0;\">would prefer to do</strong>? </strong>",
+        "choices": {
+          "A": "Complete a task at a later time",
+          "B": "Ask for a meal to be delivered",
+          "C": "Speak with a manager",
+          "D": "Conduct some background research"
+        },
+        "answer": "A",
+        "audio": "part03/media75.mp3",
+        "transcript": [
+          "<strong>M</strong>: Ms. Batra, how does the stage look to you? Is the piano in the right place?",
+          "<strong>W</strong>: The stage arrangement is fine. But can we make sure that there&#x27;ll be enough background lighting? I want all the members of my band to be visible.",
+          "<strong>M</strong>: Of course. But I&#x27;d rather do it when the rest of your band is here so I can be sure the lighting is right.",
+          "<strong>W</strong>: OK. <span style=\"color: #FF0000;\">I&#x27;m meeting them for lunch and then we&#x27;re coming back here to rehearse together this afternoon</span>. We&#x27;ll see you then."
+        ],
+        "vietnamese_question": "Người đàn ông nói anh ấy muốn làm gì hơn?",
+        "vietnamese_choices": {
+          "A": "Hoàn thành công việc vào một lúc khác",
+          "B": "Yêu cầu giao một bữa ăn",
+          "C": "Nói chuyện với một người quản lý",
+          "D": "Tiến hành một số nghiên cứu bối cảnh"
+        },
+        "vietnamese_transcript": [
+          "M: Cô Batra, sân khấu trông ổn chưa cô? Cây đàn piano đặt đúng chỗ chưa?",
+          "W: Bố trí sân khấu ổn rồi. Nhưng liệu chúng ta có thể đảm bảo đủ ánh sáng nền không? Tôi muốn tất cả thành viên trong ban nhạc đều nhìn rõ được.",
+          "M: Tất nhiên rồi. Nhưng tôi muốn làm việc đó khi các thành viên còn lại của ban nhạc có mặt ở đây hơn, để tôi chắc chắn ánh sáng đã chuẩn.",
+          "W: Được thôi. Tôi sẽ đi ăn trưa với họ rồi chiều nay tất cả sẽ quay lại đây tập dượt. Hẹn gặp lại anh lúc đó nhé."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Hoàn thành công việc vào một lúc khác</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"But I'd rather do it when the rest of your band is here so I can be sure the lighting is right.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Nhưng tôi muốn chỉnh đèn khi các thành viên còn lại có mặt ở đây hơn để chắc chắn ánh sáng chuẩn.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông dùng cấu trúc 'I'd rather do it when...' (Tôi thích làm việc đó khi mọi người đến đủ vào buổi chiều hơn), tức là hoàn thành nhiệm vụ vào thời điểm sau đó (Complete a task at a later time).</p>"
+      },
+      {
+        "slide_index": 195,
+        "question": "<strong>2. What does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
+        "choices": {
+          "A": "An inconvenient location",
+          "B": "A missed deadline",
+          "C": "A parking fee",
+          "D": "A canceled flight"
+        },
+        "answer": "C",
+        "audio": "part03/media76.mp3",
+        "transcript": [
+          "<strong>M</strong>: Mina, I was thinking about our travel plans for the industry conference we&#x27;re going to in Boston. It&#x27;s only two weeks away.",
+          "<strong>W</strong>: Well, the three of us are all taking the same flight, so maybe we could ride together from the office to the airport. <span style=\"color: #FF0000;\">But, we&#x27;ll be gone for several days, so the cost of parking would really add up</span>."
+        ],
+        "vietnamese_question": "Người phụ nữ nói cô ấy lo ngại về điều gì?",
+        "vietnamese_choices": {
+          "A": "Địa điểm không thuận tiện",
+          "B": "Bỏ lỡ một thời hạn công việc",
+          "C": "Phí đỗ xe",
+          "D": "Một chuyến bay bị hủy"
+        },
+        "vietnamese_transcript": [
+          "M: Mina, tôi đang nghĩ về kế hoạch đi dự hội nghị ngành ở Boston của chúng ta. Chỉ còn hai tuần nữa thôi.",
+          "W: Cả ba chúng ta đều đi chung một chuyến bay, nên có thể cùng đi xe từ văn phòng ra sân bay. Nhưng chúng ta sẽ đi công tác vài ngày, nên tiền gửi xe ở sân bay sẽ đội lên rất nhiều đấy."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Phí đỗ xe</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"But, we'll be gone for several days, so the cost of parking would really add up.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Nhưng chúng ta đi vài ngày nên chi phí đỗ xe sẽ thực sự tốn kém đấy.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ bày tỏ mối lo: 'the cost of parking would really add up' (chi phí gửi xe sẽ tăng cao), tương ứng với 'A parking fee'.</p>"
+      },
+      {
+        "slide_index": 197,
+        "question": "<strong>3. What does the woman say is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">planned for Friday</strong>? </strong>",
+        "choices": {
+          "A": "A product launch",
+          "B": "An inspection",
+          "C": "A cooking class",
+          "D": "An interview"
+        },
+        "answer": "B",
+        "audio": "part03/media77.mp3",
+        "transcript": [
+          "<strong>M</strong>: Hi, Ms. Chen. I&#x27;m calling from Industry Ovens Incorporated. I apologize, but the oven you had ordered was accidentally left off of this morning&#x27;s delivery schedule. We caught the oversight after the trucks had departed on their routes.",
+          "<strong>W</strong>: This is not good news. <span style=\"color: #FF0000;\">Two days from now, on Friday, my bakery&#x27;s going to be visited by a safety inspector</span>. The new oven must be installed in time."
+        ],
+        "vietnamese_question": "Người phụ nữ nói điều gì đã được lên kế hoạch vào thứ Sáu?",
+        "vietnamese_choices": {
+          "A": "Lễ ra mắt sản phẩm",
+          "B": "Một đợt thanh tra an toàn",
+          "C": "Một lớp học nấu ăn",
+          "D": "Một buổi phỏng vấn"
+        },
+        "vietnamese_transcript": [
+          "M: Chào cô Chen. Tôi gọi từ Công ty Lò nướng Công nghiệp. Tôi xin lỗi nhưng chiếc lò nướng cô đặt mua đã vô tình bị sót khỏi lịch giao hàng sáng nay.",
+          "W: Tin này không hay chút nào. Hai ngày nữa, tức là vào thứ Sáu, tiệm bánh của tôi sẽ có một thanh tra an toàn đến kiểm tra. Lò nướng mới bắt buộc phải được lắp đặt kịp thời."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một đợt thanh tra an toàn</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Two days from now, on Friday, my bakery's going to be visited by a safety inspector.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hai ngày nữa, vào thứ Sáu, tiệm bánh của tôi sẽ được một thanh tra viên an toàn đến kiểm tra.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ nói rõ: 'on Friday, my bakery's going to be visited by a safety inspector', tương ứng với một cuộc kiểm tra/thanh tra (An inspection).</p>"
+      }
+    ]
+  },
+  {
+    "id": "dang_02_what_according",
+    "title": "II.4 - Câu hỏi 'According to...'",
+    "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
+    "type": "subsection",
+    "theory": [
+      {
+        "slide_index": 199,
+        "text": [
+          "<strong><span style=\"color: #FF0000;\">II.4. CÂU HỎI &quot;ACCORDING TO ...&quot;</span></strong>",
+          "• <strong><span style=\"color: #00B0F0;\"> Một số câu hỏi dạng &quot;According to ...&quot; thường gặp: </span></strong>",
+          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">will happen</strong> in December?</em>",
+          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">is taking place</strong> next week?</em>",
+          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">complaint</strong> has been made about some employees?</em>"
+        ]
+      },
+      {
+        "slide_index": 200,
+        "text": [
+          "• <strong><span style=\"color: #00B0F0;\">Cách thức làm bài</span></strong>",
+          "o Tập trung vào giọng nam hoặc nữ tuỳ theo câu hỏi.",
+          "o Xác định từ khoá trước khi nghe: tên riêng, địa điểm, ngày tháng, động từ chính."
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "slide_index": 1001,
+        "text": [
+          "<strong>Tiến độ, mốc thời gian & sự kiện (Timelines, Milestones & Events)</strong>",
+          "",
+          "<span style=\"color: #00B050;\">deadline</span> /ˈded.laɪn/ (n): hạn chót, thời hạn hoàn thành",
+          "<span style=\"color: #00B050;\">milestone</span> /ˈmaɪl.stəʊn/ (n): cột mốc quan trọng của dự án",
+          "<span style=\"color: #00B050;\">ahead of schedule</span> /əˈhed əv ˈʃedʒ.uːl/ (adj): vượt trước tiến độ kế hoạch",
+          "<span style=\"color: #00B050;\">completion date</span> /kəmˈpliː.ʃən deɪt/ (n): ngày hoàn thành dự kiến",
+          "<span style=\"color: #00B050;\">target launch</span> /ˈtɑː.ɡɪt lɔːntʃ/ (n): thời điểm dự kiến ra mắt",
+          "<span style=\"color: #00B050;\">inspection</span> /ɪnˈspek.ʃən/ (n): đợt kiểm tra, nghiệm thu",
+          "<span style=\"color: #00B050;\">annual banquet</span> /ˈæn.ju.əl ˈbæŋ.kwɪt/ (n): tiệc chiêu đãi thường niên",
+          "<span style=\"color: #00B050;\">orientation session</span> /ˌɔː.ri.enˈteɪ.ʃən ˈseʃ.ən/ (n): buổi định hướng, giới thiệu"
+        ],
+        "vietnamese_text": [
+          "TỪ VỰNG THEO THÔNG TIN NGƯỜI NÓI (ACCORDING TO)",
+          "• Tiến độ, mốc thời gian & sự kiện (Timelines, Milestones & Events)",
+          "hạn chót, thời hạn hoàn thành /ˈded.laɪn/ (n)",
+          "cột mốc quan trọng của dự án /ˈmaɪl.stəʊn/ (n)",
+          "vượt trước tiến độ kế hoạch /əˈhed əv ˈʃedʒ.uːl/ (adj)",
+          "ngày hoàn thành dự kiến /kəmˈpliː.ʃən deɪt/ (n)",
+          "thời điểm dự kiến ra mắt /ˈtɑː.ɡɪt lɔːntʃ/ (n)",
+          "đợt kiểm tra, nghiệm thu /ɪnˈspek.ʃən/ (n)",
+          "tiệc chiêu đãi thường niên /ˈæn.ju.əl ˈbæŋ.kwɪt/ (n)",
+          "buổi định hướng, giới thiệu /ˌɔː.ri.enˈteɪ.ʃən ˈseʃ.ən/ (n)"
+        ]
+      },
+      {
+        "slide_index": 1002,
+        "text": [
+          "<strong>Điều kiện, quy định & tiêu chuẩn (Conditions & Qualifications)</strong>",
+          "",
+          "<span style=\"color: #00B050;\">prerequisite</span> /ˌpriːˈrek.wɪ.zɪt/ (n): điều kiện tiên quyết cần có",
+          "<span style=\"color: #00B050;\">qualification</span> /ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/ (n): bằng cấp, năng lực đạt chuẩn",
+          "<span style=\"color: #00B050;\">proof of purchase</span> /pruːf əv ˈpɜː.tʃəs/ (n): hóa đơn, bằng chứng mua hàng",
+          "<span style=\"color: #00B050;\">valid ID</span> /ˈvæl.ɪd aɪˈdiː/ (n): giấy tờ tùy thân còn hiệu lực",
+          "<span style=\"color: #00B050;\">terms of the contract</span> /tɜːmz əv ðə ˈkɒn.trækt/ (n): các điều khoản trong hợp đồng",
+          "<span style=\"color: #00B050;\">parking permit</span> /ˈpɑː.kɪŋ ˈpɜː.mɪt/ (n): giấy phép đỗ xe",
+          "<span style=\"color: #00B050;\">safety guideline</span> /ˈseɪf.ti ˈɡaɪd.laɪn/ (n): hướng dẫn an toàn lao động",
+          "<span style=\"color: #00B050;\">minimum order</span> /ˈmɪn.ɪ.məm ˈɔː.dər/ (n): số lượng đặt hàng tối thiểu"
+        ],
+        "vietnamese_text": [
+          "TỪ VỰNG THEO THÔNG TIN NGƯỜI NÓI (ACCORDING TO)",
+          "• Điều kiện, quy định & tiêu chuẩn (Conditions & Qualifications)",
+          "điều kiện tiên quyết cần có /ˌpriːˈrek.wɪ.zɪt/ (n)",
+          "bằng cấp, năng lực đạt chuẩn /ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/ (n)",
+          "hóa đơn, bằng chứng mua hàng /pruːf əv ˈpɜː.tʃəs/ (n)",
+          "giấy tờ tùy thân còn hiệu lực /ˈvæl.ɪd aɪˈdiː/ (n)",
+          "các điều khoản trong hợp đồng /tɜːmz əv ðə ˈkɒn.trækt/ (n)",
+          "giấy phép đỗ xe /ˈpɑː.kɪŋ ˈpɜː.mɪt/ (n)",
+          "hướng dẫn an toàn lao động /ˈseɪf.ti ˈɡaɪd.laɪn/ (n)",
+          "số lượng đặt hàng tối thiểu /ˈmɪn.ɪ.məm ˈɔː.dər/ (n)"
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "slide_index": 201,
+        "question": "<strong>Example 01 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what has <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently changed</strong>?",
+        "choices": {
+          "A": "Office hours",
+          "B": "Job requirements",
+          "C": "A computer system",
+          "D": "A company policy"
+        },
+        "answer": "D",
+        "audio": "part03/media78.mp3",
+        "title": "Ví dụ 1",
+        "transcript": [
+          "<strong>M</strong>: Thanks for calling Riverside Auto Repair, How can I help you?",
+          "<strong>W</strong>: Hi. I got my car <span style=\"color: #FF0000;\">repaired</span> last week and used your shuttle service to get a ride back to my office. Can you tell me why there&#x27;s a <span style=\"color: #FF0000;\">service charge </span>on my invoice for using the shuttle? I&#x27;ve never had to pay that before.",
+          "<strong>M</strong>: Yes, unfortunately the <span style=\"color: #FF0000;\">cost </span>of auto fuel has <span style=\"color: #FF0000;\">risen</span> quite a bit, so the company now requires us to charge for the shuttle.",
+          "W: Well, I wasn&#x27;t expecting that."
+        ],
+        "vietnamese_question": "Theo người đàn ông, điều gì gần đây đã thay đổi?",
+        "vietnamese_choices": {
+          "A": "Giờ làm việc văn phòng",
+          "B": "Yêu cầu công việc",
+          "C": "Hệ thống máy tính",
+          "D": "Chính sách của công ty"
+        },
+        "vietnamese_transcript": [
+          "M: Cảm ơn quý khách đã gọi đến Tiệm sửa xe Riverside, tôi có thể giúp gì cho quý khách?",
+          "W: Chào anh. Tôi có sửa xe tuần trước và đã đi xe đưa đón về văn phòng. Anh có thể giải thích tại sao trên hóa đơn lại có phí đi xe đưa đón không? Trước đây tôi chưa từng phải trả phí đó.",
+          "M: Vâng, thật không may là chi phí nhiên liệu ô tô đã tăng khá nhiều, vì vậy công ty hiện yêu cầu chúng tôi phải thu phí cho chuyến xe đưa đón.",
+          "W: Chà, tôi không lường trước được điều đó."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chính sách của công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"the cost of auto fuel has risen quite a bit, so the company now requires us to charge for the shuttle\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"giá xăng dầu tăng cao nên công ty hiện yêu cầu chúng tôi phải thu tiền xe đưa đón\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông cho biết công ty đã ra quy định mới bắt buộc nhân viên phải thu phí dịch vụ xe đưa đón khách do giá xăng tăng (\"company now requires us\"), phản ánh sự thay đổi trong chính sách công ty (A company policy).</p>"
+      },
+      {
+        "slide_index": 203,
+        "question": "<strong>Example 02 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently happened</strong> in her department?",
+        "choices": {
+          "A": "A corporate policy was updated.",
+          "B": "A supply order was mishandled.",
+          "C": "Client contracts were renewed.",
+          "D": "New employees were hired."
+        },
+        "answer": "D",
+        "audio": "part03/media79.mp3",
+        "title": "Ví dụ 2",
+        "transcript": [
+          "<strong>W</strong>: Hi Paul, I know we were planning to work at the trade show together next week, but something has come up. Do you think you could find someone else to go in my place?",
+          "<strong>M</strong>: Sure, that can probably be arranged. Can I ask why you&#x27;re unable to go?",
+          "<strong>W</strong>: My department <span style=\"color: #FF0000;\">recently</span> hired several new people, and I want to be here to <span style=\"color: #FF0000;\">make sure </span>that their training goes smoothly."
+        ],
+        "vietnamese_question": "Theo người phụ nữ, điều gì gần đây đã xảy ra trong phòng ban của cô ấy?",
+        "vietnamese_choices": {
+          "A": "Một chính sách công ty đã được cập nhật.",
+          "B": "Một đơn đặt hàng vật tư bị xử lý sai.",
+          "C": "Các hợp đồng của khách hàng đã được gia hạn.",
+          "D": "Nhân viên mới đã được tuyển dụng."
+        },
+        "vietnamese_transcript": [
+          "W: Chào Paul, tôi biết chúng ta đã lên kế hoạch cùng làm việc tại hội chợ triển lãm thương mại vào tuần tới, nhưng có việc đột xuất xảy ra. Anh có nghĩ mình có thể tìm người khác đi thay tôi không?",
+          "M: Được chứ, chắc là có thể sắp xếp được. Tôi có thể hỏi lý do tại sao cô không đi được không?",
+          "W: Phòng ban của tôi gần đây vừa tuyển thêm một số nhân viên mới, và tôi muốn ở lại đây để đảm bảo việc đào tạo họ diễn ra suôn sẻ."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nhân viên mới đã được tuyển dụng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"My department recently hired several new people\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Phòng ban của tôi gần đây đã tuyển thêm vài nhân viên mới\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ cho biết phòng ban cô ấy gần đây đã tuyển dụng nhiều người mới (\"hired several new people\"), nên cô cần ở lại đào tạo họ (New employees were hired).</p>"
+      }
+    ],
+    "practice": [
+      {
+        "slide_index": 206,
+        "question": "<strong>1. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">happened last week</strong>? </strong>",
+        "choices": {
+          "A": "An office door would not lock.",
+          "B": "A sink was installed incorrectly.",
+          "C": "An elevator stopped working.",
+          "D": "A document was lost."
+        },
+        "answer": "C",
+        "audio": "part03/media80.mp3",
+        "transcript": [
+          "<strong>M</strong>: Hi, Siba. Do you need help taking those files up to our office? It looks like you have your hands full.",
+          "<strong>W</strong>: If you don&#x27;t mind, that&#x27;d be great. <span style=\"color: #FF0000;\">The elevator is still out of order, so we&#x27;ll have to use the stairs</span>.",
+          "M: But that <span style=\"color: #FF0000;\">broke</span> last week-the maintenance crew should have repaired that by now."
+        ],
+        "vietnamese_question": "Theo người đàn ông, điều gì đã xảy ra vào tuần trước?",
+        "vietnamese_choices": {
+          "A": "Một cánh cửa văn phòng không khóa được.",
+          "B": "Một bồn rửa được lắp đặt không đúng cách.",
+          "C": "Một thang máy đã ngừng hoạt động.",
+          "D": "Một tài liệu đã bị thất lạc."
+        },
+        "vietnamese_transcript": [
+          "M: Chào Siba. Cô có cần tôi giúp mang đống tài liệu kia lên văn phòng không? Trông tay cô xách đầy đồ rồi kìa.",
+          "W: Nếu anh không phiền thì tốt quá. Thang máy vẫn đang hỏng nên chúng ta phải đi cầu thang bộ thôi.",
+          "M: Nhưng thang máy đó đã bị hỏng từ tuần trước rồi cơ mà - đội bảo trì đáng lẽ phải sửa xong rồi chứ."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Một thang máy đã ngừng hoạt động.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"The elevator is still out of order... But that broke last week-the maintenance crew should have repaired that by now.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Thang máy vẫn đang hỏng... Nhưng cái đó đã hỏng từ tuần trước rồi - đội bảo trì đáng lẽ phải sửa xong chứ.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông xác nhận: 'that broke last week' (thang máy bị hỏng/ngừng hoạt động từ tuần trước), tương ứng với 'An elevator stopped working'.</p>"
+      },
+      {
+        "slide_index": 208,
+        "question": "<strong>2. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">caused the problem</strong>? </strong>",
+        "choices": {
+          "A": "Poor maintenance",
+          "B": "Weather conditions",
+          "C": "Low-quality products",
+          "D": "Inexperienced workers"
+        },
+        "answer": "B",
+        "audio": "part03/media81.mp3",
+        "transcript": [
+          "<strong>W</strong>: Thanks for this follow-up visit, Mr. Kessler. Your team did a nice job installing the parking area for my office building. It&#x27;s smooth and even. However, as you can see, behind the building, the work was never finished. Only a few of the white stripes that mark the individual parking spots have been painted.",
+          "<strong>M</strong>: Hmm.…Yes, I see. <span style=\"color: #FF0000;\">My team was supposed to paint that final section on Tuesday, but all the rain last week put us behind schedule</span>.",
+          "<strong>W</strong>: I hope you&#x27;ll be able to take care of this soon."
+        ],
+        "vietnamese_question": "Theo người đàn ông, nguyên nhân nào gây ra vấn đề?",
+        "vietnamese_choices": {
+          "A": "Bảo trì kém",
+          "B": "Điều kiện thời tiết",
+          "C": "Sản phẩm chất lượng thấp",
+          "D": "Công nhân thiếu kinh nghiệm"
+        },
+        "vietnamese_transcript": [
+          "W: Cảm ơn ông Kessler đã đến kiểm tra. Đội của ông đã thi công bãi đỗ xe văn phòng rất tốt, mặt bằng nhẵn và phẳng đều. Tuy nhiên phía sau tòa nhà thì công việc chưa xong, mới chỉ kẻ được vài vạch trắng phân chia chỗ đỗ xe.",
+          "M: Ừm... Đúng vậy, tôi thấy rồi. Đội của tôi đáng lẽ sơn nốt phần cuối đó vào thứ Ba, nhưng toàn bộ đợt mưa vào tuần trước đã khiến chúng tôi bị chậm tiến độ.",
+          "W: Tôi hy vọng ông sẽ sớm giải quyết xong việc này."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Điều kiện thời tiết</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"My team was supposed to paint that final section on Tuesday, but all the rain last week put us behind schedule.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Đội của tôi đáng lẽ sơn xong hôm thứ Ba, nhưng những trận mưa tuần trước làm chậm tiến độ.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông nêu rõ nguyên nhân là do mưa lớn tuần trước ('all the rain last week'), thuộc về điều kiện thời tiết (Weather conditions).</p>"
+      },
+      {
+        "slide_index": 210,
+        "question": "<strong>3. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">taking place next week</strong>? </strong>",
+        "choices": {
+          "A": "A career fair",
+          "B": "A retirement celebration",
+          "C": "A promotional event",
+          "D": "An anniversary party"
+        },
+        "answer": "B",
+        "audio": "part03/media82.mp3",
+        "transcript": [
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi Richard, I just saw the catering order for Satoshi Kato&#x27;s retirement party next week</span>.",
+          "<strong>M</strong>: Yeah, the restaurant said they&#x27;d deliver the food around 11:45. That should give us plenty of time to set up for lunch."
+        ],
+        "vietnamese_question": "Theo người phụ nữ, sự kiện gì sẽ diễn ra vào tuần tới?",
+        "vietnamese_choices": {
+          "A": "Một hội chợ việc làm",
+          "B": "Một buổi lễ mừng nghỉ hưu",
+          "C": "Một sự kiện quảng bá khuyến mãi",
+          "D": "Một bữa tiệc kỷ niệm ngày thành lập"
+        },
+        "vietnamese_transcript": [
+          "W: Chào Richard, tôi vừa thấy đơn đặt tiệc phục vụ cho bữa tiệc nghỉ hưu của Satoshi Kato vào tuần tới.",
+          "M: Ừ, nhà hàng bảo họ sẽ giao đồ ăn vào khoảng 11h45. Thời gian đó đủ để chúng ta bày tiệc trưa."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một buổi lễ mừng nghỉ hưu</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi Richard, I just saw the catering order for Satoshi Kato's retirement party next week.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Richard, tôi vừa thấy đơn đặt tiệc cho tiệc về hưu của Satoshi Kato vào tuần tới.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ nhắc đến 'Satoshi Kato's retirement party next week', tương ứng với lễ mừng nghỉ hưu (A retirement celebration).</p>"
+      }
+    ]
+  },
+  {
     "id": "dang_02_what_request",
-    "title": "Dạng 2.III.1 - Câu hỏi Yêu cầu",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT - CÂU HỎI WHAT",
+    "title": "III.1 - Câu hỏi Yêu cầu",
+    "parent_title": "III. CHỨC NĂNG GIAO TIẾP",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 161,
         "text": [
-          "<strong>6. CÂU HỎI YÊU CẦU</strong>",
+          "<strong>III.1. CÂU HỎI YÊU CẦU</strong>",
           "<strong>Một số câu hỏi thường gặp về nội dung yêu cầu:</strong>",
           "• <em>What does the woman / the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">request</strong>?</em>",
           "• <em>What does the woman / the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">inquire about</strong>?</em>",
@@ -3492,8 +4028,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NỘI DUNG YÊU CẦU (REQUEST)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Yêu cầu giấy tờ & thủ tục (Documents & Administrative Requests)</span></strong>",
+          "<strong>Yêu cầu giấy tờ & thủ tục (Documents & Administrative Requests)</strong>",
+          "",
           "<span style=\"color: #00B050;\">fill out a form</span> /fɪl aʊt ə fɔːm/ (v): điền vào mẫu đơn",
           "<span style=\"color: #00B050;\">submit an invoice</span> /səbˈmɪt ən ˈɪn.vɔɪs/ (v): nộp hóa đơn thanh toán",
           "<span style=\"color: #00B050;\">provide a reference</span> /prəˈvaɪd ə ˈref.ər.əns/ (v): cung cấp người tham chiếu",
@@ -3519,8 +4055,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ NỘI DUNG YÊU CẦU (REQUEST)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Yêu cầu hỗ trợ & phối hợp (Assistance & Cooperation Requests)</span></strong>",
+          "<strong>Yêu cầu hỗ trợ & phối hợp (Assistance & Cooperation Requests)</strong>",
+          "",
           "<span style=\"color: #00B050;\">give a hand</span> /ɡɪv ə hænd/ (v): giúp một tay, hỗ trợ",
           "<span style=\"color: #00B050;\">cover a shift</span> /ˈkʌv.ər ə ʃɪft/ (v): trực ca thay cho đồng nghiệp",
           "<span style=\"color: #00B050;\">show someone around</span> /ʃəʊ ˈsʌm.wʌn əˈraʊnd/ (v): dẫn ai đi tham quan công ty",
@@ -3699,14 +4235,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_suggest",
-    "title": "Dạng 2.III.2 - Câu hỏi Gợi ý",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT - CÂU HỎI WHAT",
+    "title": "III.2 - Câu hỏi Gợi ý / Đề xuất",
+    "parent_title": "III. CHỨC NĂNG GIAO TIẾP",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 174,
         "text": [
-          "<strong>7. CÂU HỎI GỢI Ý</strong>",
+          "<strong>III.2. CÂU HỎI GỢI Ý / ĐỀ XUẤT</strong>",
           "<strong>Một số câu hỏi gợi ý thường gặp:</strong>",
           "• <em>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest the man do</strong>?</em>",
           "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">offer to do</strong>?</em>",
@@ -3729,8 +4265,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ GỢI Ý VÀ ĐỀ XUẤT (SUGGEST / OFFER)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Đề xuất phương án & giải pháp (Proposing Alternatives & Solutions)</span></strong>",
+          "<strong>Đề xuất phương án & giải pháp (Proposing Alternatives & Solutions)</strong>",
+          "",
           "<span style=\"color: #00B050;\">opt for</span> /ɒpt fɔːr/ (v): lựa chọn phương án nào đó",
           "<span style=\"color: #00B050;\">reschedule an appointment</span> /ˌriːˈʃedʒ.uːl ən əˈpɔɪnt.mənt/ (v): đổi lại lịch hẹn",
           "<span style=\"color: #00B050;\">hire a consultant</span> /ˈhaɪər ə kənˈsʌl.tənt/ (v): thuê chuyên gia tư vấn",
@@ -3756,8 +4292,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ GỢI Ý VÀ ĐỀ XUẤT (SUGGEST / OFFER)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Đề nghị hỗ trợ chủ động (Offering Helpful Assistance)</span></strong>",
+          "<strong>Đề nghị hỗ trợ chủ động (Offering Helpful Assistance)</strong>",
+          "",
           "<span style=\"color: #00B050;\">give someone a lift</span> /ɡɪv ˈsʌm.wʌn ə lɪft/ (v): cho ai đó đi nhờ xe",
           "<span style=\"color: #00B050;\">look into the matter</span> /lʊk ˈɪn.tuː ðə ˈmæt.ər/ (v): xem xét, tìm hiểu vấn đề",
           "<span style=\"color: #00B050;\">take care of</span> /teɪk keər əv/ (v): chịu trách nhiệm lo liệu/giải quyết",
@@ -3951,493 +4487,15 @@ window.part03Data = [
     ]
   },
   {
-    "id": "dang_02_what_say",
-    "title": "Dạng 2.III.3 - Câu hỏi 'What does the man/woman say?'",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT - CÂU HỎI WHAT",
-    "type": "subsection",
-    "theory": [
-      {
-        "slide_index": 187,
-        "text": [
-          "<strong>3. CÂU HỎI 'WHAT DOES THE MAN / THE WOMAN SAY...?'</strong>",
-          "<strong>Một số câu hỏi \"What does the man / the woman say ...?\" thường gặp:</strong>",
-          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">he will do</strong>?</em>",
-          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">he needs to purchase</strong>?</em>",
-          "• <em>What does the woman say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">she would prefer to do</strong>?</em>",
-          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">will take place in 2 weeks</strong>?</em>",
-          "<strong>Chiến thuật làm bài:</strong>",
-          "• <em>Tập trung nghe giọng nam hoặc giọng nữ tuỳ theo yêu cầu câu hỏi.</em>",
-          "• <em>Xác định các từ khoá trước khi nghe: tên riêng, địa điểm, ngày tháng, động từ chính.</em>"
-        ]
-      }
-    ],
-    "vocabulary": [
-      {
-        "slide_index": 1001,
-        "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ THÔNG TIN ĐƯỢC ĐỀ CẬP</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Đặc tính sản phẩm & công nghệ (Product Features & Technology)</span></strong>",
-          "<span style=\"color: #00B050;\">user-friendly</span> /ˌjuː.zəˈfrend.li/ (adj): dễ sử dụng, thân thiện người dùng",
-          "<span style=\"color: #00B050;\">compatible with</span> /kəmˈpæt.ə.bəl wɪð/ (adj): tương thích với thiết bị/phần mềm",
-          "<span style=\"color: #00B050;\">energy-efficient</span> /ˌen.ə.dʒi.ɪˈfɪʃ.ənt/ (adj): tiết kiệm năng lượng, tiết kiệm điện",
-          "<span style=\"color: #00B050;\">state-of-the-art</span> /ˌsteɪt.əv.ðiːˈɑːt/ (adj): tối tân, hiện đại nhất",
-          "<span style=\"color: #00B050;\">upgraded version</span> /ʌpˈɡreɪ.dɪd ˈvɜː.ʃən/ (n): phiên bản nâng cấp mới",
-          "<span style=\"color: #00B050;\">warranty period</span> /ˈwɒr.ən.ti ˌpɪə.ri.əd/ (n): thời hạn bảo hành",
-          "<span style=\"color: #00B050;\">durable</span> /ˈdʒʊə.rə.bəl/ (adj): bền đẹp, dùng được lâu dài",
-          "<span style=\"color: #00B050;\">cost-effective</span> /ˌkɒst.ɪˈfek.tɪv/ (adj): hiệu quả về chi phí, kinh tế"
-        ],
-        "vietnamese_text": [
-          "TỪ VỰNG VỀ THÔNG TIN ĐƯỢC ĐỀ CẬP",
-          "• Đặc tính sản phẩm & công nghệ (Product Features & Technology)",
-          "dễ sử dụng, thân thiện người dùng /ˌjuː.zəˈfrend.li/ (adj)",
-          "tương thích với thiết bị/phần mềm /kəmˈpæt.ə.bəl wɪð/ (adj)",
-          "tiết kiệm năng lượng, tiết kiệm điện /ˌen.ə.dʒi.ɪˈfɪʃ.ənt/ (adj)",
-          "tối tân, hiện đại nhất /ˌsteɪt.əv.ðiːˈɑːt/ (adj)",
-          "phiên bản nâng cấp mới /ʌpˈɡreɪ.dɪd ˈvɜː.ʃən/ (n)",
-          "thời hạn bảo hành /ˈwɒr.ən.ti ˌpɪə.ri.əd/ (n)",
-          "bền đẹp, dùng được lâu dài /ˈdʒʊə.rə.bəl/ (adj)",
-          "hiệu quả về chi phí, kinh tế /ˌkɒst.ɪˈfek.tɪv/ (adj)"
-        ]
-      },
-      {
-        "slide_index": 1002,
-        "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ THÔNG TIN ĐƯỢC ĐỀ CẬP</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Chính sách & Kết quả kinh doanh (Policies & Business Results)</span></strong>",
-          "<span style=\"color: #00B050;\">flexible hours</span> /ˈflek.sə.bəl ˈaʊəz/ (n): giờ làm việc linh hoạt",
-          "<span style=\"color: #00B050;\">reimbursement</span> /ˌriː.ɪmˈbɜːs.mənt/ (n): sự bồi hoàn, hoàn trả chi phí",
-          "<span style=\"color: #00B050;\">mandatory attendance</span> /ˈmæn.də.tər.i əˈten.dəns/ (n): sự tham dự bắt buộc",
-          "<span style=\"color: #00B050;\">sales target</span> /ˈseɪlz ˌtɑː.ɡɪt/ (n): chỉ tiêu doanh số",
-          "<span style=\"color: #00B050;\">customer feedback</span> /ˈkʌs.tə.mər ˈfiːd.bæk/ (n): phản hồi của khách hàng",
-          "<span style=\"color: #00B050;\">market share</span> /ˈmɑː.kɪt ʃeər/ (n): thị phần trên thị trường",
-          "<span style=\"color: #00B050;\">breakthrough</span> /ˈbreɪk.θruː/ (n): bước đột phá quan trọng",
-          "<span style=\"color: #00B050;\">positive review</span> /ˈpɒz.ə.tɪv rɪˈvjuː/ (n): lời đánh giá, nhận xét tích cực"
-        ],
-        "vietnamese_text": [
-          "TỪ VỰNG VỀ THÔNG TIN ĐƯỢC ĐỀ CẬP",
-          "• Chính sách & Kết quả kinh doanh (Policies & Business Results)",
-          "giờ làm việc linh hoạt /ˈflek.sə.bəl ˈaʊəz/ (n)",
-          "sự bồi hoàn, hoàn trả chi phí /ˌriː.ɪmˈbɜːs.mənt/ (n)",
-          "sự tham dự bắt buộc /ˈmæn.də.tər.i əˈten.dəns/ (n)",
-          "chỉ tiêu doanh số /ˈseɪlz ˌtɑː.ɡɪt/ (n)",
-          "phản hồi của khách hàng /ˈkʌs.tə.mər ˈfiːd.bæk/ (n)",
-          "thị phần trên thị trường /ˈmɑː.kɪt ʃeər/ (n)",
-          "bước đột phá quan trọng /ˈbreɪk.θruː/ (n)",
-          "lời đánh giá, nhận xét tích cực /ˈpɒz.ə.tɪv rɪˈvjuː/ (n)"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "slide_index": 188,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say will happen soon</strong>?",
-        "choices": {
-          "A": "Some patients will be transferred to another doctor.",
-          "B": "Some employees will join a medical practice.",
-          "C": "A list will be available electronically.",
-          "D": "A doctor will begin a medical procedure."
-        },
-        "answer": "C",
-        "audio": "part03/media73.mp3",
-        "title": "Ví dụ 1",
-        "transcript": [
-          "<strong>M</strong>: Mary? I&#x27;m working on the bill for one of Dr. Singh&#x27;s patients, and I keep getting an error message for the code I&#x27;m using.",
-          "<strong>W</strong>: Oh! The billing codes recently changed. You must be referring to the old list.",
-          "<strong>M</strong>: Do you have the updated one?",
-          "<strong>W</strong>: Yes, right here. Which procedure is it?",
-          "<strong>M</strong>: A blood test.",
-          "<strong>W</strong>: All right... Here&#x27;s the code you should use.",
-          "<strong>M</strong>: Thanks! Could I get a copy of that list?",
-          "<strong>W</strong>: Sure. But I heard they&#x27;ll be <span style=\"color: #FF0000;\">adding</span> the codes to our billing software <span style=\"color: #FF0000;\">soon</span>, so we won&#x27;t need to deal with paper lists anymore."
-        ],
-        "vietnamese_question": "Người phụ nữ nói điều gì sẽ sớm xảy ra?",
-        "vietnamese_choices": {
-          "A": "Một số bệnh nhân sẽ được chuyển sang bác sĩ khác.",
-          "B": "Một số nhân viên sẽ gia nhập phòng khám.",
-          "C": "Một danh sách sẽ có sẵn dưới dạng điện tử.",
-          "D": "Một bác sĩ sẽ bắt đầu một thủ thuật y tế."
-        },
-        "vietnamese_transcript": [
-          "M: Mary này? Tôi đang xuất hóa đơn cho một trong những bệnh nhân của Bác sĩ Singh, và tôi liên tục nhận được thông báo lỗi cho mã mà tôi đang dùng.",
-          "W: Ồ! Mã thanh toán gần đây đã thay đổi rồi. Chắc anh đang xem danh sách cũ.",
-          "M: Cô có danh sách cập nhật mới không?",
-          "W: Có, ngay đây này. Đó là thủ thuật nào vậy?",
-          "M: Xét nghiệm máu.",
-          "W: Được rồi... Đây là mã anh nên dùng.",
-          "M: Cảm ơn cô! Tôi có thể xin một bản sao của danh sách đó không?",
-          "W: Chắc chắn rồi. Nhưng tôi nghe nói họ sẽ sớm thêm các mã này vào phần mềm thanh toán của chúng ta, vì vậy chúng ta sẽ không cần phải dùng danh sách giấy nữa."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Một danh sách sẽ có sẵn dưới dạng điện tử</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"adding the codes to our billing software soon, so we won't need to deal with paper lists anymore\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"sớm thêm các mã vào phần mềm thanh toán, vì vậy chúng ta sẽ không cần phải dùng danh sách giấy nữa\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Danh sách mã thanh toán sẽ được cập nhật trực tiếp vào phần mềm máy tính (\"billing software\") để không phải dùng giấy nữa, tức là danh sách sẽ có dạng điện tử (available electronically).</p>"
-      },
-      {
-        "slide_index": 190,
-        "question": "<strong>Example 02</strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say they will need to do</strong>?",
-        "choices": {
-          "A": "Rent storage space",
-          "B": "Increase production",
-          "C": "Organize a fashion show",
-          "D": "Update some equipment"
-        },
-        "answer": "B",
-        "audio": "part03/media74.mp3",
-        "title": "Ví dụ 2",
-        "transcript": [
-          "<strong>W</strong>: Pedro, there&#x27;s a lot of interest in our new line of women&#x27;s dresses planned for the spring. It looks like there will be a lot of <span style=\"color: #FF0000;\">demand</span>, so we&#x27;d better <span style=\"color: #FF0000;\">increase</span> production to be sure we have a supply of all garment sizes.",
-          "<strong>M</strong>: In that case, I suggest we let the human resources department know that we&#x27;ll need more workers."
-        ],
-        "vietnamese_question": "Người phụ nữ nói họ sẽ cần phải làm gì?",
-        "vietnamese_choices": {
-          "A": "Thuê không gian kho lưu trữ",
-          "B": "Tăng sản lượng sản xuất",
-          "C": "Tổ chức một buổi trình diễn thời trang",
-          "D": "Cập nhật một số thiết bị"
-        },
-        "vietnamese_transcript": [
-          "W: Pedro, có rất nhiều người quan tâm đến dòng váy nữ mới của chúng ta dự kiến ra mắt vào mùa xuân. Có vẻ như nhu cầu sẽ rất lớn, vì vậy chúng ta nên tăng cường sản xuất để đảm bảo có đủ nguồn cung cho tất cả các kích cỡ trang phục.",
-          "M: Trong trường hợp đó, tôi đề nghị chúng ta báo cho phòng nhân sự biết rằng chúng ta sẽ cần thêm công nhân."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Tăng sản lượng sản xuất</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"It looks like there will be a lot of demand, so we'd better increase production\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Có vẻ như sẽ có rất nhiều nhu cầu, vì vậy chúng ta nên tăng cường sản xuất\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ chỉ rõ hành động cần làm: \"we'd better increase production\" (chúng ta nên tăng sản lượng sản xuất) để đáp ứng nhu cầu cao của thị trường.</p>"
-      }
-    ],
-    "practice": [
-      {
-        "slide_index": 193,
-        "question": "<strong>1. What does the man say he <strong class=\"question-keyword\" style=\"color: #00B0F0;\">would prefer to do</strong>? </strong>",
-        "choices": {
-          "A": "Complete a task at a later time",
-          "B": "Ask for a meal to be delivered",
-          "C": "Speak with a manager",
-          "D": "Conduct some background research"
-        },
-        "answer": "A",
-        "audio": "part03/media75.mp3",
-        "transcript": [
-          "<strong>M</strong>: Ms. Batra, how does the stage look to you? Is the piano in the right place?",
-          "<strong>W</strong>: The stage arrangement is fine. But can we make sure that there&#x27;ll be enough background lighting? I want all the members of my band to be visible.",
-          "<strong>M</strong>: Of course. But I&#x27;d rather do it when the rest of your band is here so I can be sure the lighting is right.",
-          "<strong>W</strong>: OK. <span style=\"color: #FF0000;\">I&#x27;m meeting them for lunch and then we&#x27;re coming back here to rehearse together this afternoon</span>. We&#x27;ll see you then."
-        ],
-        "vietnamese_question": "Người đàn ông nói anh ấy muốn làm gì hơn?",
-        "vietnamese_choices": {
-          "A": "Hoàn thành công việc vào một lúc khác",
-          "B": "Yêu cầu giao một bữa ăn",
-          "C": "Nói chuyện với một người quản lý",
-          "D": "Tiến hành một số nghiên cứu bối cảnh"
-        },
-        "vietnamese_transcript": [
-          "M: Cô Batra, sân khấu trông ổn chưa cô? Cây đàn piano đặt đúng chỗ chưa?",
-          "W: Bố trí sân khấu ổn rồi. Nhưng liệu chúng ta có thể đảm bảo đủ ánh sáng nền không? Tôi muốn tất cả thành viên trong ban nhạc đều nhìn rõ được.",
-          "M: Tất nhiên rồi. Nhưng tôi muốn làm việc đó khi các thành viên còn lại của ban nhạc có mặt ở đây hơn, để tôi chắc chắn ánh sáng đã chuẩn.",
-          "W: Được thôi. Tôi sẽ đi ăn trưa với họ rồi chiều nay tất cả sẽ quay lại đây tập dượt. Hẹn gặp lại anh lúc đó nhé."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Hoàn thành công việc vào một lúc khác</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"But I'd rather do it when the rest of your band is here so I can be sure the lighting is right.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Nhưng tôi muốn chỉnh đèn khi các thành viên còn lại có mặt ở đây hơn để chắc chắn ánh sáng chuẩn.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông dùng cấu trúc 'I'd rather do it when...' (Tôi thích làm việc đó khi mọi người đến đủ vào buổi chiều hơn), tức là hoàn thành nhiệm vụ vào thời điểm sau đó (Complete a task at a later time).</p>"
-      },
-      {
-        "slide_index": 195,
-        "question": "<strong>2. What does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
-        "choices": {
-          "A": "An inconvenient location",
-          "B": "A missed deadline",
-          "C": "A parking fee",
-          "D": "A canceled flight"
-        },
-        "answer": "C",
-        "audio": "part03/media76.mp3",
-        "transcript": [
-          "<strong>M</strong>: Mina, I was thinking about our travel plans for the industry conference we&#x27;re going to in Boston. It&#x27;s only two weeks away.",
-          "<strong>W</strong>: Well, the three of us are all taking the same flight, so maybe we could ride together from the office to the airport. <span style=\"color: #FF0000;\">But, we&#x27;ll be gone for several days, so the cost of parking would really add up</span>."
-        ],
-        "vietnamese_question": "Người phụ nữ nói cô ấy lo ngại về điều gì?",
-        "vietnamese_choices": {
-          "A": "Địa điểm không thuận tiện",
-          "B": "Bỏ lỡ một thời hạn công việc",
-          "C": "Phí đỗ xe",
-          "D": "Một chuyến bay bị hủy"
-        },
-        "vietnamese_transcript": [
-          "M: Mina, tôi đang nghĩ về kế hoạch đi dự hội nghị ngành ở Boston của chúng ta. Chỉ còn hai tuần nữa thôi.",
-          "W: Cả ba chúng ta đều đi chung một chuyến bay, nên có thể cùng đi xe từ văn phòng ra sân bay. Nhưng chúng ta sẽ đi công tác vài ngày, nên tiền gửi xe ở sân bay sẽ đội lên rất nhiều đấy."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Phí đỗ xe</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"But, we'll be gone for several days, so the cost of parking would really add up.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Nhưng chúng ta đi vài ngày nên chi phí đỗ xe sẽ thực sự tốn kém đấy.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ bày tỏ mối lo: 'the cost of parking would really add up' (chi phí gửi xe sẽ tăng cao), tương ứng với 'A parking fee'.</p>"
-      },
-      {
-        "slide_index": 197,
-        "question": "<strong>3. What does the woman say is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">planned for Friday</strong>? </strong>",
-        "choices": {
-          "A": "A product launch",
-          "B": "An inspection",
-          "C": "A cooking class",
-          "D": "An interview"
-        },
-        "answer": "B",
-        "audio": "part03/media77.mp3",
-        "transcript": [
-          "<strong>M</strong>: Hi, Ms. Chen. I&#x27;m calling from Industry Ovens Incorporated. I apologize, but the oven you had ordered was accidentally left off of this morning&#x27;s delivery schedule. We caught the oversight after the trucks had departed on their routes.",
-          "<strong>W</strong>: This is not good news. <span style=\"color: #FF0000;\">Two days from now, on Friday, my bakery&#x27;s going to be visited by a safety inspector</span>. The new oven must be installed in time."
-        ],
-        "vietnamese_question": "Người phụ nữ nói điều gì đã được lên kế hoạch vào thứ Sáu?",
-        "vietnamese_choices": {
-          "A": "Lễ ra mắt sản phẩm",
-          "B": "Một đợt thanh tra an toàn",
-          "C": "Một lớp học nấu ăn",
-          "D": "Một buổi phỏng vấn"
-        },
-        "vietnamese_transcript": [
-          "M: Chào cô Chen. Tôi gọi từ Công ty Lò nướng Công nghiệp. Tôi xin lỗi nhưng chiếc lò nướng cô đặt mua đã vô tình bị sót khỏi lịch giao hàng sáng nay.",
-          "W: Tin này không hay chút nào. Hai ngày nữa, tức là vào thứ Sáu, tiệm bánh của tôi sẽ có một thanh tra an toàn đến kiểm tra. Lò nướng mới bắt buộc phải được lắp đặt kịp thời."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một đợt thanh tra an toàn</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Two days from now, on Friday, my bakery's going to be visited by a safety inspector.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hai ngày nữa, vào thứ Sáu, tiệm bánh của tôi sẽ được một thanh tra viên an toàn đến kiểm tra.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ nói rõ: 'on Friday, my bakery's going to be visited by a safety inspector', tương ứng với một cuộc kiểm tra/thanh tra (An inspection).</p>"
-      }
-    ]
-  },
-  {
-    "id": "dang_02_what_according",
-    "title": "Dạng 2.III.4 - Câu hỏi 'According to...'",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT - CÂU HỎI WHAT",
-    "type": "subsection",
-    "theory": [
-      {
-        "slide_index": 199,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">4. CÂU HỎI &quot;ACCORDING TO ... &quot;</span></strong>",
-          "• <strong><span style=\"color: #00B0F0;\"> Một số câu hỏi dạng &quot;According to ...&quot; thường gặp: </span></strong>",
-          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">will happen</strong> in December?</em>",
-          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">is taking place</strong> next week?</em>",
-          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">complaint</strong> has been made about some employees?</em>"
-        ]
-      },
-      {
-        "slide_index": 200,
-        "text": [
-          "• <strong><span style=\"color: #00B0F0;\">Cách thức làm bài</span></strong>",
-          "o Tập trung vào giọng nam hoặc nữ tuỳ theo câu hỏi.",
-          "o Xác định từ khoá trước khi nghe: tên riêng, địa điểm, ngày tháng, động từ chính."
-        ]
-      }
-    ],
-    "vocabulary": [
-      {
-        "slide_index": 1001,
-        "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG THEO THÔNG TIN NGƯỜI NÓI (ACCORDING TO)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Tiến độ, mốc thời gian & sự kiện (Timelines, Milestones & Events)</span></strong>",
-          "<span style=\"color: #00B050;\">deadline</span> /ˈded.laɪn/ (n): hạn chót, thời hạn hoàn thành",
-          "<span style=\"color: #00B050;\">milestone</span> /ˈmaɪl.stəʊn/ (n): cột mốc quan trọng của dự án",
-          "<span style=\"color: #00B050;\">ahead of schedule</span> /əˈhed əv ˈʃedʒ.uːl/ (adj): vượt trước tiến độ kế hoạch",
-          "<span style=\"color: #00B050;\">completion date</span> /kəmˈpliː.ʃən deɪt/ (n): ngày hoàn thành dự kiến",
-          "<span style=\"color: #00B050;\">target launch</span> /ˈtɑː.ɡɪt lɔːntʃ/ (n): thời điểm dự kiến ra mắt",
-          "<span style=\"color: #00B050;\">inspection</span> /ɪnˈspek.ʃən/ (n): đợt kiểm tra, nghiệm thu",
-          "<span style=\"color: #00B050;\">annual banquet</span> /ˈæn.ju.əl ˈbæŋ.kwɪt/ (n): tiệc chiêu đãi thường niên",
-          "<span style=\"color: #00B050;\">orientation session</span> /ˌɔː.ri.enˈteɪ.ʃən ˈseʃ.ən/ (n): buổi định hướng, giới thiệu"
-        ],
-        "vietnamese_text": [
-          "TỪ VỰNG THEO THÔNG TIN NGƯỜI NÓI (ACCORDING TO)",
-          "• Tiến độ, mốc thời gian & sự kiện (Timelines, Milestones & Events)",
-          "hạn chót, thời hạn hoàn thành /ˈded.laɪn/ (n)",
-          "cột mốc quan trọng của dự án /ˈmaɪl.stəʊn/ (n)",
-          "vượt trước tiến độ kế hoạch /əˈhed əv ˈʃedʒ.uːl/ (adj)",
-          "ngày hoàn thành dự kiến /kəmˈpliː.ʃən deɪt/ (n)",
-          "thời điểm dự kiến ra mắt /ˈtɑː.ɡɪt lɔːntʃ/ (n)",
-          "đợt kiểm tra, nghiệm thu /ɪnˈspek.ʃən/ (n)",
-          "tiệc chiêu đãi thường niên /ˈæn.ju.əl ˈbæŋ.kwɪt/ (n)",
-          "buổi định hướng, giới thiệu /ˌɔː.ri.enˈteɪ.ʃən ˈseʃ.ən/ (n)"
-        ]
-      },
-      {
-        "slide_index": 1002,
-        "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG THEO THÔNG TIN NGƯỜI NÓI (ACCORDING TO)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Điều kiện, quy định & tiêu chuẩn (Conditions & Qualifications)</span></strong>",
-          "<span style=\"color: #00B050;\">prerequisite</span> /ˌpriːˈrek.wɪ.zɪt/ (n): điều kiện tiên quyết cần có",
-          "<span style=\"color: #00B050;\">qualification</span> /ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/ (n): bằng cấp, năng lực đạt chuẩn",
-          "<span style=\"color: #00B050;\">proof of purchase</span> /pruːf əv ˈpɜː.tʃəs/ (n): hóa đơn, bằng chứng mua hàng",
-          "<span style=\"color: #00B050;\">valid ID</span> /ˈvæl.ɪd aɪˈdiː/ (n): giấy tờ tùy thân còn hiệu lực",
-          "<span style=\"color: #00B050;\">terms of the contract</span> /tɜːmz əv ðə ˈkɒn.trækt/ (n): các điều khoản trong hợp đồng",
-          "<span style=\"color: #00B050;\">parking permit</span> /ˈpɑː.kɪŋ ˈpɜː.mɪt/ (n): giấy phép đỗ xe",
-          "<span style=\"color: #00B050;\">safety guideline</span> /ˈseɪf.ti ˈɡaɪd.laɪn/ (n): hướng dẫn an toàn lao động",
-          "<span style=\"color: #00B050;\">minimum order</span> /ˈmɪn.ɪ.məm ˈɔː.dər/ (n): số lượng đặt hàng tối thiểu"
-        ],
-        "vietnamese_text": [
-          "TỪ VỰNG THEO THÔNG TIN NGƯỜI NÓI (ACCORDING TO)",
-          "• Điều kiện, quy định & tiêu chuẩn (Conditions & Qualifications)",
-          "điều kiện tiên quyết cần có /ˌpriːˈrek.wɪ.zɪt/ (n)",
-          "bằng cấp, năng lực đạt chuẩn /ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/ (n)",
-          "hóa đơn, bằng chứng mua hàng /pruːf əv ˈpɜː.tʃəs/ (n)",
-          "giấy tờ tùy thân còn hiệu lực /ˈvæl.ɪd aɪˈdiː/ (n)",
-          "các điều khoản trong hợp đồng /tɜːmz əv ðə ˈkɒn.trækt/ (n)",
-          "giấy phép đỗ xe /ˈpɑː.kɪŋ ˈpɜː.mɪt/ (n)",
-          "hướng dẫn an toàn lao động /ˈseɪf.ti ˈɡaɪd.laɪn/ (n)",
-          "số lượng đặt hàng tối thiểu /ˈmɪn.ɪ.məm ˈɔː.dər/ (n)"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "slide_index": 201,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what has <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently changed</strong>?",
-        "choices": {
-          "A": "Office hours",
-          "B": "Job requirements",
-          "C": "A computer system",
-          "D": "A company policy"
-        },
-        "answer": "D",
-        "audio": "part03/media78.mp3",
-        "title": "Ví dụ 1",
-        "transcript": [
-          "<strong>M</strong>: Thanks for calling Riverside Auto Repair, How can I help you?",
-          "<strong>W</strong>: Hi. I got my car <span style=\"color: #FF0000;\">repaired</span> last week and used your shuttle service to get a ride back to my office. Can you tell me why there&#x27;s a <span style=\"color: #FF0000;\">service charge </span>on my invoice for using the shuttle? I&#x27;ve never had to pay that before.",
-          "<strong>M</strong>: Yes, unfortunately the <span style=\"color: #FF0000;\">cost </span>of auto fuel has <span style=\"color: #FF0000;\">risen</span> quite a bit, so the company now requires us to charge for the shuttle.",
-          "W: Well, I wasn&#x27;t expecting that."
-        ],
-        "vietnamese_question": "Theo người đàn ông, điều gì gần đây đã thay đổi?",
-        "vietnamese_choices": {
-          "A": "Giờ làm việc văn phòng",
-          "B": "Yêu cầu công việc",
-          "C": "Hệ thống máy tính",
-          "D": "Chính sách của công ty"
-        },
-        "vietnamese_transcript": [
-          "M: Cảm ơn quý khách đã gọi đến Tiệm sửa xe Riverside, tôi có thể giúp gì cho quý khách?",
-          "W: Chào anh. Tôi có sửa xe tuần trước và đã đi xe đưa đón về văn phòng. Anh có thể giải thích tại sao trên hóa đơn lại có phí đi xe đưa đón không? Trước đây tôi chưa từng phải trả phí đó.",
-          "M: Vâng, thật không may là chi phí nhiên liệu ô tô đã tăng khá nhiều, vì vậy công ty hiện yêu cầu chúng tôi phải thu phí cho chuyến xe đưa đón.",
-          "W: Chà, tôi không lường trước được điều đó."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chính sách của công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"the cost of auto fuel has risen quite a bit, so the company now requires us to charge for the shuttle\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"giá xăng dầu tăng cao nên công ty hiện yêu cầu chúng tôi phải thu tiền xe đưa đón\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông cho biết công ty đã ra quy định mới bắt buộc nhân viên phải thu phí dịch vụ xe đưa đón khách do giá xăng tăng (\"company now requires us\"), phản ánh sự thay đổi trong chính sách công ty (A company policy).</p>"
-      },
-      {
-        "slide_index": 203,
-        "question": "<strong>Example 02 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently happened</strong> in her department?",
-        "choices": {
-          "A": "A corporate policy was updated.",
-          "B": "A supply order was mishandled.",
-          "C": "Client contracts were renewed.",
-          "D": "New employees were hired."
-        },
-        "answer": "D",
-        "audio": "part03/media79.mp3",
-        "title": "Ví dụ 2",
-        "transcript": [
-          "<strong>W</strong>: Hi Paul, I know we were planning to work at the trade show together next week, but something has come up. Do you think you could find someone else to go in my place?",
-          "<strong>M</strong>: Sure, that can probably be arranged. Can I ask why you&#x27;re unable to go?",
-          "<strong>W</strong>: My department <span style=\"color: #FF0000;\">recently</span> hired several new people, and I want to be here to <span style=\"color: #FF0000;\">make sure </span>that their training goes smoothly."
-        ],
-        "vietnamese_question": "Theo người phụ nữ, điều gì gần đây đã xảy ra trong phòng ban của cô ấy?",
-        "vietnamese_choices": {
-          "A": "Một chính sách công ty đã được cập nhật.",
-          "B": "Một đơn đặt hàng vật tư bị xử lý sai.",
-          "C": "Các hợp đồng của khách hàng đã được gia hạn.",
-          "D": "Nhân viên mới đã được tuyển dụng."
-        },
-        "vietnamese_transcript": [
-          "W: Chào Paul, tôi biết chúng ta đã lên kế hoạch cùng làm việc tại hội chợ triển lãm thương mại vào tuần tới, nhưng có việc đột xuất xảy ra. Anh có nghĩ mình có thể tìm người khác đi thay tôi không?",
-          "M: Được chứ, chắc là có thể sắp xếp được. Tôi có thể hỏi lý do tại sao cô không đi được không?",
-          "W: Phòng ban của tôi gần đây vừa tuyển thêm một số nhân viên mới, và tôi muốn ở lại đây để đảm bảo việc đào tạo họ diễn ra suôn sẻ."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nhân viên mới đã được tuyển dụng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"My department recently hired several new people\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Phòng ban của tôi gần đây đã tuyển thêm vài nhân viên mới\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ cho biết phòng ban cô ấy gần đây đã tuyển dụng nhiều người mới (\"hired several new people\"), nên cô cần ở lại đào tạo họ (New employees were hired).</p>"
-      }
-    ],
-    "practice": [
-      {
-        "slide_index": 206,
-        "question": "<strong>1. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">happened last week</strong>? </strong>",
-        "choices": {
-          "A": "An office door would not lock.",
-          "B": "A sink was installed incorrectly.",
-          "C": "An elevator stopped working.",
-          "D": "A document was lost."
-        },
-        "answer": "C",
-        "audio": "part03/media80.mp3",
-        "transcript": [
-          "<strong>M</strong>: Hi, Siba. Do you need help taking those files up to our office? It looks like you have your hands full.",
-          "<strong>W</strong>: If you don&#x27;t mind, that&#x27;d be great. <span style=\"color: #FF0000;\">The elevator is still out of order, so we&#x27;ll have to use the stairs</span>.",
-          "M: But that <span style=\"color: #FF0000;\">broke</span> last week-the maintenance crew should have repaired that by now."
-        ],
-        "vietnamese_question": "Theo người đàn ông, điều gì đã xảy ra vào tuần trước?",
-        "vietnamese_choices": {
-          "A": "Một cánh cửa văn phòng không khóa được.",
-          "B": "Một bồn rửa được lắp đặt không đúng cách.",
-          "C": "Một thang máy đã ngừng hoạt động.",
-          "D": "Một tài liệu đã bị thất lạc."
-        },
-        "vietnamese_transcript": [
-          "M: Chào Siba. Cô có cần tôi giúp mang đống tài liệu kia lên văn phòng không? Trông tay cô xách đầy đồ rồi kìa.",
-          "W: Nếu anh không phiền thì tốt quá. Thang máy vẫn đang hỏng nên chúng ta phải đi cầu thang bộ thôi.",
-          "M: Nhưng thang máy đó đã bị hỏng từ tuần trước rồi cơ mà - đội bảo trì đáng lẽ phải sửa xong rồi chứ."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Một thang máy đã ngừng hoạt động.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"The elevator is still out of order... But that broke last week-the maintenance crew should have repaired that by now.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Thang máy vẫn đang hỏng... Nhưng cái đó đã hỏng từ tuần trước rồi - đội bảo trì đáng lẽ phải sửa xong chứ.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông xác nhận: 'that broke last week' (thang máy bị hỏng/ngừng hoạt động từ tuần trước), tương ứng với 'An elevator stopped working'.</p>"
-      },
-      {
-        "slide_index": 208,
-        "question": "<strong>2. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">caused the problem</strong>? </strong>",
-        "choices": {
-          "A": "Poor maintenance",
-          "B": "Weather conditions",
-          "C": "Low-quality products",
-          "D": "Inexperienced workers"
-        },
-        "answer": "B",
-        "audio": "part03/media81.mp3",
-        "transcript": [
-          "<strong>W</strong>: Thanks for this follow-up visit, Mr. Kessler. Your team did a nice job installing the parking area for my office building. It&#x27;s smooth and even. However, as you can see, behind the building, the work was never finished. Only a few of the white stripes that mark the individual parking spots have been painted.",
-          "<strong>M</strong>: Hmm.…Yes, I see. <span style=\"color: #FF0000;\">My team was supposed to paint that final section on Tuesday, but all the rain last week put us behind schedule</span>.",
-          "<strong>W</strong>: I hope you&#x27;ll be able to take care of this soon."
-        ],
-        "vietnamese_question": "Theo người đàn ông, nguyên nhân nào gây ra vấn đề?",
-        "vietnamese_choices": {
-          "A": "Bảo trì kém",
-          "B": "Điều kiện thời tiết",
-          "C": "Sản phẩm chất lượng thấp",
-          "D": "Công nhân thiếu kinh nghiệm"
-        },
-        "vietnamese_transcript": [
-          "W: Cảm ơn ông Kessler đã đến kiểm tra. Đội của ông đã thi công bãi đỗ xe văn phòng rất tốt, mặt bằng nhẵn và phẳng đều. Tuy nhiên phía sau tòa nhà thì công việc chưa xong, mới chỉ kẻ được vài vạch trắng phân chia chỗ đỗ xe.",
-          "M: Ừm... Đúng vậy, tôi thấy rồi. Đội của tôi đáng lẽ sơn nốt phần cuối đó vào thứ Ba, nhưng toàn bộ đợt mưa vào tuần trước đã khiến chúng tôi bị chậm tiến độ.",
-          "W: Tôi hy vọng ông sẽ sớm giải quyết xong việc này."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Điều kiện thời tiết</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"My team was supposed to paint that final section on Tuesday, but all the rain last week put us behind schedule.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Đội của tôi đáng lẽ sơn xong hôm thứ Ba, nhưng những trận mưa tuần trước làm chậm tiến độ.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông nêu rõ nguyên nhân là do mưa lớn tuần trước ('all the rain last week'), thuộc về điều kiện thời tiết (Weather conditions).</p>"
-      },
-      {
-        "slide_index": 210,
-        "question": "<strong>3. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">taking place next week</strong>? </strong>",
-        "choices": {
-          "A": "A career fair",
-          "B": "A retirement celebration",
-          "C": "A promotional event",
-          "D": "An anniversary party"
-        },
-        "answer": "B",
-        "audio": "part03/media82.mp3",
-        "transcript": [
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi Richard, I just saw the catering order for Satoshi Kato&#x27;s retirement party next week</span>.",
-          "<strong>M</strong>: Yeah, the restaurant said they&#x27;d deliver the food around 11:45. That should give us plenty of time to set up for lunch."
-        ],
-        "vietnamese_question": "Theo người phụ nữ, sự kiện gì sẽ diễn ra vào tuần tới?",
-        "vietnamese_choices": {
-          "A": "Một hội chợ việc làm",
-          "B": "Một buổi lễ mừng nghỉ hưu",
-          "C": "Một sự kiện quảng bá khuyến mãi",
-          "D": "Một bữa tiệc kỷ niệm ngày thành lập"
-        },
-        "vietnamese_transcript": [
-          "W: Chào Richard, tôi vừa thấy đơn đặt tiệc phục vụ cho bữa tiệc nghỉ hưu của Satoshi Kato vào tuần tới.",
-          "M: Ừ, nhà hàng bảo họ sẽ giao đồ ăn vào khoảng 11h45. Thời gian đó đủ để chúng ta bày tiệc trưa."
-        ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một buổi lễ mừng nghỉ hưu</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi Richard, I just saw the catering order for Satoshi Kato's retirement party next week.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Richard, tôi vừa thấy đơn đặt tiệc cho tiệc về hưu của Satoshi Kato vào tuần tới.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ nhắc đến 'Satoshi Kato's retirement party next week', tương ứng với lễ mừng nghỉ hưu (A retirement celebration).</p>"
-      }
-    ]
-  },
-  {
     "id": "dang_02_what_do_next",
-    "title": "Dạng 2.III.5 - Câu hỏi 'Do next...'",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT - CÂU HỎI WHAT",
+    "title": "IV.1 - Câu hỏi Hành động tiếp theo",
+    "parent_title": "IV. CÂU HỎI SUY LUẬN",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 212,
         "text": [
-          "<strong>5. CÂU HỎI \"DO NEXT”</strong>",
+          "<strong>IV.1. CÂU HỎI \"DO NEXT\" (HÀNH ĐỘNG TIẾP THEO)</strong>",
           "<strong>Một số câu hỏi dạng \"do next\" thường gặp:</strong>",
           "• <em>What will the man / the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">most likely do next</strong>?</em>",
           "• <em>What will the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">probably do next</strong>?</em>",
@@ -4457,8 +4515,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ HÀNH ĐỘNG TIẾP THEO (DO NEXT)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Hành động tiến hành ngay (Immediate Follow-up Tasks)</span></strong>",
+          "<strong>Hành động tiến hành ngay (Immediate Follow-up Tasks)</strong>",
+          "",
           "<span style=\"color: #00B050;\">consult a supervisor</span> /kənˈsʌlt ə ˈsuː.pə.vaɪ.zər/ (v): tham vấn ý kiến cấp trên",
           "<span style=\"color: #00B050;\">check the inventory</span> /tʃek ðiː ˈɪn.vən.tər.i/ (v): kiểm tra hàng tồn kho",
           "<span style=\"color: #00B050;\">draft a proposal</span> /drɑːft ə prəˈpəʊ.zəl/ (v): soạn thảo bản đề xuất",
@@ -4484,8 +4542,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ HÀNH ĐỘNG TIẾP THEO (DO NEXT)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Hành động phối hợp & điều chỉnh (Coordination & Revisions)</span></strong>",
+          "<strong>Hành động phối hợp & điều chỉnh (Coordination & Revisions)</strong>",
+          "",
           "<span style=\"color: #00B050;\">set up a meeting</span> /set ʌp ə ˈmiː.tɪŋ/ (v): sắp xếp, lên lịch cuộc họp",
           "<span style=\"color: #00B050;\">gather feedback</span> /ˈɡæð.ər ˈfiːd.bæk/ (v): thu thập phản hồi, nhận xét",
           "<span style=\"color: #00B050;\">send out invitations</span> /send aʊt ˌɪn.vɪˈteɪ.ʃənz/ (v): gửi đi các thư mời",
@@ -4680,14 +4738,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_imply",
-    "title": "Dạng 2.III.6 - Câu hỏi Ngụ ý",
-    "parent_title": "DẠNG 02: CÂU HỎI VỀ THÔNG TIN CHI TIẾT - CÂU HỎI WHAT",
+    "title": "IV.2 - Câu hỏi Ngụ ý",
+    "parent_title": "IV. CÂU HỎI SUY LUẬN",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 225,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">6. CÂU HỎI VỀ NGỤ Ý TRONG NGỮ CẢNH </span></strong>",
+          "<strong><span style=\"color: #FF0000;\">IV.2. CÂU HỎI VỀ NGỤ Ý TRONG NGỮ CẢNH</span></strong>",
           "Câu hỏi này hỏi về ngụ ý của người nói trong ngữ cảnh của cuộc hội thoại.",
           "• <strong><span style=\"color: #00B0F0;\">Một số câu hỏi về ngụ ý của người nói</span></strong>",
           "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when he says</strong> &quot; ... &quot;?</em>",
@@ -4709,8 +4767,8 @@ window.part03Data = [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ HÀM Ý VÀ NGỤ Ý (IMPLIED MEANINGS)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Thành ngữ & cách diễn đạt giao tiếp (Conversational Idioms & Expressions)</span></strong>",
+          "<strong>Thành ngữ & cách diễn đạt giao tiếp (Conversational Idioms & Expressions)</strong>",
+          "",
           "<span style=\"color: #00B050;\">tight schedule</span> /taɪt ˈʃedʒ.uːl/ (n): lịch trình rất bận rộn/khít khao",
           "<span style=\"color: #00B050;\">on short notice</span> /ɒn ʃɔːt ˈnəʊ.tɪs/ (phrase): báo quá gấp, trong thời gian ngắn",
           "<span style=\"color: #00B050;\">under the weather</span> /ˈʌn.dər ðə ˈweð.ər/ (adj): mệt mỏi, không khỏe trong người",
@@ -4736,8 +4794,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG VỀ HÀM Ý VÀ NGỤ Ý (IMPLIED MEANINGS)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Từ chỉ thái độ & cảm xúc người nói (Speaker's Attitude & Emotion)</span></strong>",
+          "<strong>Từ chỉ thái độ & cảm xúc người nói (Speaker's Attitude & Emotion)</strong>",
+          "",
           "<span style=\"color: #00B050;\">hesitant</span> /ˈhez.ɪ.tənt/ (adj): ngập ngừng, lưỡng lự",
           "<span style=\"color: #00B050;\">reluctant</span> /rɪˈlʌk.tənt/ (adj): miễn cưỡng, không sẵn lòng",
           "<span style=\"color: #00B050;\">enthusiastic</span> /ɪnˌθjuː.ziˈæs.tɪk/ (adj): hăng hái, nhiệt tình",
@@ -4934,16 +4992,37 @@ window.part03Data = [
   },
   {
     "id": "dang_visual_questions",
-    "title": "V. KẾT HỢP HÌNH ẢNH - Luyện tập",
-    "parent_title": "CÂU HỎI KẾT HỢP HÌNH ẢNH",
+    "title": "V.1 - Kết hợp hình ảnh (Luyện tập)",
+    "parent_title": "V. KẾT HỢP HÌNH ẢNH",
     "type": "subsection",
-    "theory": [],
+    "theory": [
+      {
+        "slide_index": 325,
+        "text": [
+          "<strong>V.1. CÂU HỎI KẾT HỢP HÌNH ẢNH (GRAPHICS)</strong>",
+          "Đây là dạng câu hỏi yêu cầu kết hợp <strong>thông tin nghe được trong đoạn hội thoại</strong> với <strong>hình ảnh đi kèm</strong> (biểu đồ, lịch trình, bản đồ, sơ đồ ghế ngồi, hóa đơn, bảng giá, danh mục sản phẩm...).",
+          "<strong>Một số câu hỏi thường gặp:</strong>",
+          "• <em>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Which</strong> seat / item / month...?</em>",
+          "• <em>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> will the speakers go / meet?</em>",
+          "• <em>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the ticket / order...?</em>"
+        ]
+      },
+      {
+        "slide_index": 326,
+        "text": [
+          "<strong>Chiến thuật làm bài:</strong>",
+          "• <strong>Bước 1 — Đọc nhanh hình ảnh trước khi nghe:</strong> Xác định loại hình (bảng giá, bản đồ, sơ đồ...) và chú ý tên cột, đơn vị, số liệu nổi bật.",
+          "• <strong>Bước 2 — Xem đáp án có thông tin gì:</strong> Nếu đáp án là số tiền/giờ/tên cột thì khi nghe cần tìm <em>thông tin đối chiếu</em> (ví dụ nghe tên sản phẩm để tra ra giá trên bảng).",
+          "• <strong>Bước 3 — Đối chiếu chính xác, tránh bẫy:</strong> Đáp án đúng thường <em>không đọc thẳng</em> trên audio mà suy ra từ mối liên hệ giữa lời thoại và hình ảnh."
+        ]
+      }
+    ],
     "vocabulary": [
       {
         "slide_index": 1001,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG CHO DẠNG CÂU HỎI KẾT HỢP HÌNH ẢNH (GRAPHICS)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Các loại bảng biểu & sơ đồ thường gặp (Types of Graphics)</span></strong>",
+          "<strong>Các loại bảng biểu & sơ đồ thường gặp (Types of Graphics)</strong>",
+          "",
           "<span style=\"color: #00B050;\">floor plan</span> /ˈflɔː ˌplæn/ (n): sơ đồ mặt bằng các phòng",
           "<span style=\"color: #00B050;\">seating chart</span> /ˈsiː.tɪŋ ˌtʃɑːt/ (n): sơ đồ vị trí chỗ ngồi",
           "<span style=\"color: #00B050;\">price list</span> /ˈpraɪs ˌlɪst/ (n): bảng báo giá sản phẩm/dịch vụ",
@@ -4969,8 +5048,8 @@ window.part03Data = [
       {
         "slide_index": 1002,
         "text": [
-          "<strong><span style=\"color: #00B0F0;\">TỪ VỰNG CHO DẠNG CÂU HỎI KẾT HỢP HÌNH ẢNH (GRAPHICS)</span></strong>",
-          "• <strong><span style=\"color: #FF0000;\">Từ vựng định vị & so sánh số liệu (Locations & Data Comparison)</span></strong>",
+          "<strong>Từ vựng định vị & so sánh số liệu (Locations & Data Comparison)</strong>",
+          "",
           "<span style=\"color: #00B050;\">adjacent to</span> /əˈdʒeɪ.sənt tuː/ (prep): nằm liền kề, sát ngay bên cạnh",
           "<span style=\"color: #00B050;\">across from</span> /əˈkrɒs frɒm/ (prep): ở đối diện với",
           "<span style=\"color: #00B050;\">intersection</span> /ˌɪn.təˈsek.ʃən/ (n): ngã tư, điểm giao cắt đường",
@@ -4998,7 +5077,7 @@ window.part03Data = [
     "practice": [
       {
         "slide_index": 327,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01 </span></strong><br><strong><span>Question 02.</span></strong><span> Look at the graphic. Which month do the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">agree to discuss</strong>?</span>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01 </span></strong><br><span> Look at the graphic. Which month do the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">agree to discuss</strong>?</span>",
         "choices": {
           "A": "March",
           "B": "April",
@@ -5033,7 +5112,7 @@ window.part03Data = [
       },
       {
         "slide_index": 336,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02 </span></strong><br><strong>Question 03. </strong>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> will the speakers probably <strong class=\"question-keyword\" style=\"color: #00B0F0;\">have lunch</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> will the speakers probably <strong class=\"question-keyword\" style=\"color: #00B0F0;\">have lunch</strong>?</span>",
         "choices": {
           "A": "At Nico&#x27;s Italian Trattoria",
           "B": "At Kim&#x27;s Korean Grill",
@@ -5068,7 +5147,7 @@ window.part03Data = [
       },
       {
         "slide_index": 436,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03 </span></strong><br><strong><span>Question 03. </span></strong><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Which seat</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">request</strong>?</span>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Which seat</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">request</strong>?</span>",
         "choices": {
           "A": "26D",
           "B": "26F",
@@ -5107,7 +5186,7 @@ window.part03Data = [
       },
       {
         "slide_index": 441,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04 </span></strong><br><strong><span>Question 02. </span></strong><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">going</strong>?</span>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">going</strong>?</span>",
         "choices": {
           "A": "To Los Angeles",
           "B": "To San Antonio",
@@ -5138,7 +5217,7 @@ window.part03Data = [
       },
       {
         "slide_index": 455,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05 </span></strong><br><strong>Question 03</strong>. Look at the graphic. What model does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recommend</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05 </span></strong><br><span>Look at the graphic. What model does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recommend</strong>?</span>",
         "choices": {
           "A": "F-12",
           "B": "A-66",
@@ -5173,7 +5252,7 @@ window.part03Data = [
       },
       {
         "slide_index": 481,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06 </span></strong><br><strong><span>Question 02. </span></strong><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Which item</strong> does the man want to <strong class=\"question-keyword\" style=\"color: #00B0F0;\">return</strong>?</span>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Which item</strong> does the man want to <strong class=\"question-keyword\" style=\"color: #00B0F0;\">return</strong>?</span>",
         "choices": {
           "A": "The jacket",
           "B": "The sweater",
@@ -5212,7 +5291,7 @@ window.part03Data = [
       },
       {
         "slide_index": 490,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 07 </span></strong><br><strong><span>Question 03. </span></strong><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> will the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">go next</strong>?</span>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 07 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> will the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">go next</strong>?</span>",
         "choices": {
           "A": "To Building 1",
           "B": "To Building 2",
@@ -5249,7 +5328,7 @@ window.part03Data = [
       },
       {
         "slide_index": 540,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08 </span></strong><br><strong><span>Question 02. </span></strong><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman&#x27;s ticket <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discounted</strong>?</span>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman&#x27;s ticket <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discounted</strong>?</span>",
         "choices": {
           "A": "It is a Monday.",
           "B": "It is after 5 P.M.",
@@ -5287,65 +5366,6 @@ window.part03Data = [
         "graphic": "data/graphics/Slide540.png"
       }
     ]
-  },
-  {
-    "id": "tips",
-    "title": "Lưu ý khi làm bài Listening Part 03",
-    "type": "tips",
-    "theory": [
-      {
-        "slide_index": 238,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">LƯU </span></strong><strong><span style=\"color: #FF0000;\">Ý</span></strong><strong><span style=\"color: #FF0000;\"> KHI LÀM BÀI NGHE PHẦN 03</span></strong>"
-        ]
-      },
-      {
-        "slide_index": 239,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">1. Tranh thủ đọc trước các câu hỏi và các câu trả lời cho sẵn ngay khi Phần 03 bắt đầu. </span></strong>",
-          "Khi Phần 03 bắt đầu, bạn sẽ được nghe phần hướng dẫn (directions). Trong khi máy đọc phần hướng dẫn, bạn nên đọc trước 03 câu hỏi (xác định từ khoá - key words) và 04 câu trả lời cho sẵn của mỗi câu. Việc đọc trước sẽ giúp bạn phần nào đoán được nội dung của bài đối thoại và việc này sẽ giúp bạn nghe tập trung hơn."
-        ]
-      },
-      {
-        "slide_index": 240,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">2. Xác định đối tượng trong cuộc hội thoại là rất quan trọng </span></strong>",
-          "Bạn nên chú ý đặc biệt đến đối tượng được hỏi là nam hay nữ. Khi xác định được vấn đề này, bạn sẽ nghe có trọng tâm hơn.",
-          "Nếu câu hỏi có từ &quot;the man&quot; thì bạn cần tập trung nhiều hơn vào lời thoại của người đàn ông. Ngược lại, nếu câu hỏi có từ &quot;the woman&quot; thì bạn cần tập trung nhiều hơn vào lời thoại của người phụ nữ."
-        ]
-      },
-      {
-        "slide_index": 241,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">2. Xác định đối tượng trong cuộc hội thoại là rất quan trọng </span></strong>",
-          "Trong trường hợp câu hỏi không hỏi về những nhân vật đang nói chuyện, mà hỏi về một nhân vật thứ 3, thì bạn hãy chú ý rằng những thông tin được đề cập tới về nhân vật đó trong đoạn hội thọia đều là mấu chốt để tìm ra đáp án đúng của câu hỏi."
-        ]
-      },
-      {
-        "slide_index": 242,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">3. Câu đầu tiên của đoạn đối thoại là cực kỳ quan trọng. </span></strong>",
-          "Thông thường những câu đầu tiên của đoạn đối thoại đều nêu ý tổng quát rồi sau đó mới đi vào chi tiết, nên bạn cần phải tập trung nghe ngay từ đầu để có thể chọn đáp án chính xác cho những câu hỏi tổng quát (Overview Questions)."
-        ]
-      },
-      {
-        "slide_index": 243,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">4. Hãy cố gắng nghe hết đoạn đối thoại rồi mới chọn câu trả lời </span></strong>",
-          "Để tránh bỏ qua các chi tiết quan trọng dẫn đến chọn sai (nói cách khác là trả lời những câu hỏi chi tiết - Detail Questions), bạn cần tập trung nghe kỹ hết đoạn đối thoại rồi mới tiến hành chọn đáp án cho cả 03 câu hỏi. Có thể tham khảo và áp dụng quy tắc bàn tay trái."
-        ]
-      },
-      {
-        "slide_index": 244,
-        "text": [
-          "<strong><span style=\"color: #FF0000;\">5. Nên vừa nghe vừa giải quyết câu hỏi </span></strong>",
-          "Trong khi nghe đoạn đối thoại, cố gắng tập trung nhìn các từ khoá và chọn đáp án nhanh nhất có thể.",
-          "<strong><span style=\"color: #FF0000;\">6. Đáp án đúng thường sử dụng Paraphrasing </span></strong>",
-          "&quot;Paraphrasing&quot; là việc điễn đạt ý nghĩa của một từ, một cụm từ bằng cách sử dụng một từ hoặc một cụm từ khác mà ý nghĩa vẫn không đổi nhằm hạn chế tối đa việc lặp từ. Ở Phần 03 và 04 của bài thi nghe, đáp án đúng thường rất hay sử dụng Paraphrasing."
-        ]
-      }
-    ],
-    "vocabulary": []
   },
   {
     "id": "ets_test_01",
