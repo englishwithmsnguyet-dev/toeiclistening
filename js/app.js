@@ -1751,40 +1751,6 @@ document.addEventListener("DOMContentLoaded", () => {
                     });
                     conceptsNavList.appendChild(submenuItem);
 
-                    // Add indented TRẢ BÀI TỪ VỰNG sub-item under each question type
-                    const trabaiSubItem = document.createElement("div");
-                    trabaiSubItem.className = "submenu-item group-item trabai-sub-item";
-                    trabaiSubItem.setAttribute("data-id", item.id + "_trabai");
-                    trabaiSubItem.style.paddingLeft = "26px";
-                    trabaiSubItem.innerHTML = `<span class="submenu-dot" style="background: #f59e0b;"></span><span class="submenu-text" style="color: #f59e0b; font-weight: 700; font-size: 0.88rem;">🎯 TRẢ BÀI TỪ VỰNG${locked ? " 🔒" : ""}</span>`;
-                    trabaiSubItem.addEventListener("click", (e) => {
-                        e.stopPropagation();
-                        if (isContentLocked(3, item.id)) {
-                            window.showPaywallModal(() => loadSection(item.id, "trabai"), "Phần 03 hiện đang tạm khoá cho tài khoản của bạn. Vui lòng hoàn thành các bài học hiện tại hoặc liên hệ giáo viên để được mở thêm!");
-                            return;
-                        }
-                        loadSection(item.id, "trabai");
-                    });
-                    conceptsNavList.appendChild(trabaiSubItem);
-
-                    // Add indented CHÉP CHÍNH TẢ sub-item under each question type
-                    if (window.part03DictationData && window.part03DictationData[item.id] && window.part03DictationData[item.id].length > 0) {
-                        const dictationId = item.id + "_dictation";
-                        const dictationSubItem = document.createElement("div");
-                        dictationSubItem.className = "submenu-item group-item dictation-sub-item";
-                        dictationSubItem.setAttribute("data-id", dictationId);
-                        dictationSubItem.style.paddingLeft = "26px";
-                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${locked ? " 🔒" : ""}</span>`;
-                        dictationSubItem.addEventListener("click", (e) => {
-                            e.stopPropagation();
-                            if (isContentLocked(3, item.id)) {
-                                window.showPaywallModal(() => loadSection(item.id, "dictation"), "Phần Chép chính tả này hiện đang tạm khoá cho tài khoản của bạn. Vui lòng hoàn thành các bài học hiện tại hoặc liên hệ giáo viên để được mở thêm!");
-                                return;
-                            }
-                            loadSection(item.id, "dictation");
-                        });
-                        conceptsNavList.appendChild(dictationSubItem);
-                    }
                 });
             }
         });
@@ -1889,41 +1855,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 part1ConceptsNavList.appendChild(submenuItem);
 
-                if (node.id === "dang_01" || node.id === "dang_02" || node.id === "dang_03") {
-                    const trabaiId = node.id + "_trabai";
-                    const trabaiItem = document.createElement("div");
-                    trabaiItem.className = "submenu-item group-item";
-                    trabaiItem.setAttribute("data-id", trabaiId);
-                    const trabaiLocked = isContentLocked(1, trabaiId);
-                    const trabaiLockIcon = trabaiLocked ? " 🔒" : "";
-                    trabaiItem.innerHTML = `<span class="submenu-dot" style="background: #f59e0b;"></span><span class="submenu-text" style="color: #f59e0b; font-weight: 700;">🎯 TRẢ BÀI TỪ VỰNG${trabaiLockIcon}</span>`;
-                    trabaiItem.addEventListener("click", (e) => {
-                        e.stopPropagation();
-                        if (trabaiLocked) {
-                            window.showPaywallModal(() => loadSectionP1(node.id, "trabai"), "Phần Trả bài hiện đang tạm khoá cho tài khoản của bạn.");
-                            return;
-                        }
-                        loadSectionP1(node.id, "trabai");
-                    });
-                    part1ConceptsNavList.appendChild(trabaiItem);
-
-                    const dictationId = node.id + "_dictation";
-                    const dictationItem = document.createElement("div");
-                    dictationItem.className = "submenu-item group-item";
-                    dictationItem.setAttribute("data-id", dictationId);
-                    const dictationLocked = isContentLocked(1, dictationId);
-                    const dictationLockIcon = dictationLocked ? " 🔒" : "";
-                    dictationItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700;">🎧 CHÉP CHÍNH TẢ${dictationLockIcon}</span>`;
-                    dictationItem.addEventListener("click", (e) => {
-                        e.stopPropagation();
-                        if (dictationLocked) {
-                            window.showPaywallModal(() => loadSectionP1(node.id, "dictation"), "Phần Chép chính tả hiện đang tạm khoá cho tài khoản của bạn.");
-                            return;
-                        }
-                        loadSectionP1(node.id, "dictation");
-                    });
-                    part1ConceptsNavList.appendChild(dictationItem);
-                }
             }
         });
 
@@ -6528,24 +6459,6 @@ document.addEventListener("DOMContentLoaded", () => {
                     });
                     part2ConceptsNavList.appendChild(submenuItem);
 
-                    if (node.id !== "overview") {
-                        const dictationId = node.id + "_dictation";
-                        const dictationSubItem = document.createElement("div");
-                        dictationSubItem.className = "submenu-item";
-                        dictationSubItem.setAttribute("data-id", dictationId);
-                        dictationSubItem.style.paddingLeft = "26px";
-                        const dictLocked = isContentLocked(2, dictationId);
-                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${dictLocked ? " 🔒" : ""}</span>`;
-                        dictationSubItem.addEventListener("click", (e) => {
-                            e.stopPropagation();
-                            if (isContentLocked(2, dictationId)) {
-                                window.showPaywallModal(() => loadSectionP2(node.id, "dictation"), "Phần Chép chính tả này hiện đang tạm khoá cho tài khoản của bạn. Vui lòng liên hệ giáo viên để được mở thêm!");
-                                return;
-                            }
-                            loadSectionP2(node.id, "dictation");
-                        });
-                        part2ConceptsNavList.appendChild(dictationSubItem);
-                    }
                 } else if (node.type === "group") {
                     const groupHeader = document.createElement("div");
                     groupHeader.className = "sidebar-group-header";
@@ -6573,23 +6486,6 @@ document.addEventListener("DOMContentLoaded", () => {
                             loadSectionP2(item.id, "theory");
                         });
                         part2ConceptsNavList.appendChild(submenuItem);
-
-                        const dictationId = item.id + "_dictation";
-                        const dictationSubItem = document.createElement("div");
-                        dictationSubItem.className = "submenu-item group-item";
-                        dictationSubItem.setAttribute("data-id", dictationId);
-                        dictationSubItem.style.paddingLeft = "26px";
-                        const dictLocked = isContentLocked(2, dictationId);
-                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${dictLocked ? " 🔒" : ""}</span>`;
-                        dictationSubItem.addEventListener("click", (e) => {
-                            e.stopPropagation();
-                            if (isContentLocked(2, dictationId)) {
-                                window.showPaywallModal(() => loadSectionP2(item.id, "dictation"), "Phần Chép chính tả này hiện đang tạm khoá cho tài khoản của bạn. Vui lòng liên hệ giáo viên để được mở thêm!");
-                                return;
-                            }
-                            loadSectionP2(item.id, "dictation");
-                        });
-                        part2ConceptsNavList.appendChild(dictationSubItem);
                     });
                 }
             });
