@@ -342,7 +342,7 @@ window.resetPracticeQuestion = function() {
         btn.classList.remove('selected');
         btn.style.backgroundColor = '#ffffff';
         btn.style.borderColor = '#bfdbfe';
-        btn.style.color = '#2563eb';
+        btn.style.color = 'var(--accent-ink)';
         btn.style.boxShadow = '0 4px 12px rgba(37,99,235,0.08)';
         btn.style.opacity = '1';
         btn.style.cursor = 'pointer';
@@ -509,7 +509,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const role = getStudentRole();
             const currentName = role ? (role.displayName || role.name) : localStorage.getItem("studentName");
             if (currentName) {
-                greetingEl.innerHTML = `XIN CHÀO, <span style="color: #2563eb;">${currentName.toUpperCase()}</span>! 👋`;
+                greetingEl.innerHTML = `XIN CHÀO, <span style="color: var(--accent-ink);">${currentName.toUpperCase()}</span>! 👋`;
             } else {
                 greetingEl.textContent = "XIN CHÀO HỌC VIÊN! 👋";
             }
@@ -1748,7 +1748,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         dictationSubItem.className = "submenu-item group-item dictation-sub-item";
                         dictationSubItem.setAttribute("data-id", dictationId);
                         dictationSubItem.style.paddingLeft = "26px";
-                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: #2563eb;"></span><span class="submenu-text" style="color: #2563eb; font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${locked ? " 🔒" : ""}</span>`;
+                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${locked ? " 🔒" : ""}</span>`;
                         dictationSubItem.addEventListener("click", (e) => {
                             e.stopPropagation();
                             if (isContentLocked(3, item.id)) {
@@ -1886,7 +1886,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     dictationItem.setAttribute("data-id", dictationId);
                     const dictationLocked = isContentLocked(1, dictationId);
                     const dictationLockIcon = dictationLocked ? " 🔒" : "";
-                    dictationItem.innerHTML = `<span class="submenu-dot" style="background: #2563eb;"></span><span class="submenu-text" style="color: #2563eb; font-weight: 700;">🎧 CHÉP CHÍNH TẢ${dictationLockIcon}</span>`;
+                    dictationItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700;">🎧 CHÉP CHÍNH TẢ${dictationLockIcon}</span>`;
                     dictationItem.addEventListener("click", (e) => {
                         e.stopPropagation();
                         if (dictationLocked) {
@@ -2787,7 +2787,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <p style="margin: 4px 0 0 0; color: #475569; font-size: 0.92rem;">Lật thẻ flashcard 3D, làm trắc nghiệm phản xạ, nghe gõ chữ chính tả (Dictation) riêng cho dạng câu hỏi này.</p>
                 </div>
             </div>
-            <button type="button" onclick="window.switchPart03Tab('trabai')" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); color: white; border: none; padding: 10px 22px; border-radius: 10px; font-weight: 800; font-size: 0.95rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
+            <button type="button" onclick="window.switchPart03Tab('trabai')" style="background: linear-gradient(135deg, var(--accent-strong), #2d6f62); color: white; border: none; padding: 10px 22px; border-radius: 10px; font-weight: 800; font-size: 0.95rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
                 <span>🚀 VÀO TRẢ BÀI DẠNG NÀY</span>
             </button>
         `;
@@ -3287,7 +3287,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <!-- Top Header on Front -->
                 <div style="width: 100%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
                     <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                        <span style="background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe; padding: 4px 12px; border-radius: 20px; font-size: 0.82rem; font-weight: 800;">
+                        <span style="background: #eff6ff; color: var(--accent-ink); border: 1px solid #bfdbfe; padding: 4px 12px; border-radius: 20px; font-size: 0.82rem; font-weight: 800;">
                             ${item.sectionTitle || 'Part 03'}
                         </span>
                         <span style="background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; font-weight: 700;">
@@ -3482,7 +3482,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
                     </div>
 
-                    <button type="button" onclick="window.tb3StartQuiz()" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); color: white; border: none; padding: 14px 38px; border-radius: 12px; font-size: 1.15rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 16px rgba(37,99,235,0.3); transition: all 0.2s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
+                    <button type="button" onclick="window.tb3StartQuiz()" style="background: linear-gradient(135deg, var(--accent-strong), #2d6f62); color: white; border: none; padding: 14px 38px; border-radius: 12px; font-size: 1.15rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 16px rgba(37,99,235,0.3); transition: all 0.2s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
                         🚀 BẮT ĐẦU TRẢ BÀI NGAY
                     </button>
                 </div>
@@ -3519,7 +3519,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 16px 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
                     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
                         <div style="display: flex; align-items: center; gap: 12px;">
-                            <span style="font-weight: 800; color: #2563eb; font-size: 1.15rem;">CÂU ${qIndex + 1} / ${tbs.quizQuestions.length}</span>
+                            <span style="font-weight: 800; color: var(--accent-ink); font-size: 1.15rem;">CÂU ${qIndex + 1} / ${tbs.quizQuestions.length}</span>
                             <span style="background: #f1f5f9; color: #64748b; padding: 3px 10px; border-radius: 20px; font-size: 0.82rem; font-weight: 700;">
                                 ${q.item.category}
                             </span>
@@ -3529,7 +3529,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
                     </div>
                     <div style="width: 100%; background: #e2e8f0; height: 6px; border-radius: 4px; overflow: hidden;">
-                        <div style="width: ${progressPercent}%; height: 100%; background: linear-gradient(90deg, #2563eb, #3b82f6); transition: width 0.3s ease;"></div>
+                        <div style="width: ${progressPercent}%; height: 100%; background: linear-gradient(90deg, var(--accent-strong), #5f9a8b); transition: width 0.3s ease;"></div>
                     </div>
                 </div>
 
@@ -3555,7 +3555,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <!-- Evaluation & Next Button -->
                 <div id="tb3-quiz-feedback-box" style="display: none; flex-direction: column; gap: 12px;">
                     <div id="tb3-quiz-result-banner" style="padding: 14px 20px; border-radius: 12px; font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; justify-content: space-between;"></div>
-                    <button type="button" id="tb3-quiz-next-btn" onclick="window.tb3NextQuizQuestion()" style="background: #2563eb; color: white; border: none; padding: 14px 24px; border-radius: 12px; font-size: 1.05rem; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
+                    <button type="button" id="tb3-quiz-next-btn" onclick="window.tb3NextQuizQuestion()" style="background: var(--accent-strong); color: white; border: none; padding: 14px 24px; border-radius: 12px; font-size: 1.05rem; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
                         <span>${qIndex + 1 === tbs.quizQuestions.length ? 'XEM KẾT QUẢ' : 'CÂU TIẾP THEO (Enter)'}</span>
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6 6 6"/></svg>
                     </button>
@@ -3712,7 +3712,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (percent < 80) {
             icon = "👏";
             message = "Rất tốt! Bạn nắm khá vững từ vựng bài học!";
-            color = "#2563eb";
+            color = "var(--accent-ink)";
         }
 
         const wrongQuestions = tbs.quizReview.filter(r => !r.isCorrect);
@@ -3760,7 +3760,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </p>
 
                     <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
-                        <button type="button" onclick="window.tb3StartQuiz()" style="background: #2563eb; color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
+                        <button type="button" onclick="window.tb3StartQuiz()" style="background: var(--accent-strong); color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
                             🔄 Làm lại đề mới
                         </button>
                         ${wrongQuestions.length > 0 ? `
@@ -4057,7 +4057,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
                     </div>
 
-                    <button type="button" id="tb3-tf-next-btn" onclick="window.tb3NextTFQuestion()" style="background: ${isUserCorrect ? '#16a34a' : '#2563eb'}; color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 1.05rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; width: 100%; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                    <button type="button" id="tb3-tf-next-btn" onclick="window.tb3NextTFQuestion()" style="background: ${isUserCorrect ? '#16a34a' : 'var(--accent-strong)'}; color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 1.05rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; width: 100%; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
                         <span>${tbs.tfIndex + 1 === tbs.tfQuestions.length ? 'XEM KẾT QUẢ' : 'CÂU TIẾP THEO (Enter)'}</span>
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6 6 6"/></svg>
                     </button>
@@ -4098,7 +4098,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (percent < 80) {
             icon = "👏";
             message = "Rất tốt! Bạn nhận diện âm thanh khá chính xác!";
-            color = "#2563eb";
+            color = "var(--accent-ink)";
         }
 
         const wrongQuestions = tbs.tfReview.filter(r => !r.isUserCorrect);
@@ -4150,7 +4150,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             🎯 Ôn lại ${wrongQuestions.length} câu làm sai
                         </button>
                         ` : ''}
-                        <button type="button" onclick="window.tb3SetMode('quiz')" style="background: #2563eb; color: white; border: none; padding: 12px 22px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer;">
+                        <button type="button" onclick="window.tb3SetMode('quiz')" style="background: var(--accent-strong); color: white; border: none; padding: 12px 22px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer;">
                             ⚡ Chuyển sang Trắc nghiệm 4 đáp án
                         </button>
                     </div>
@@ -4426,7 +4426,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
                     </div>
 
-                    <button type="button" id="tb-tf-next-btn" onclick="window.tbNextTFQuestion()" style="background: ${isUserCorrect ? '#16a34a' : '#2563eb'}; color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 1.05rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; width: 100%; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                    <button type="button" id="tb-tf-next-btn" onclick="window.tbNextTFQuestion()" style="background: ${isUserCorrect ? '#16a34a' : 'var(--accent-strong)'}; color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 1.05rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; width: 100%; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
                         <span>${tbs.tfIndex + 1 === tbs.tfQuestions.length ? 'XEM KẾT QUẢ' : 'CÂU TIẾP THEO (Enter)'}</span>
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6 6 6"/></svg>
                     </button>
@@ -4467,7 +4467,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (percent < 80) {
             icon = "👏";
             message = "Rất tốt! Bạn nhận diện âm thanh khá chính xác!";
-            color = "#2563eb";
+            color = "var(--accent-ink)";
         }
 
         const wrongQuestions = tbs.tfReview.filter(r => !r.isUserCorrect);
@@ -4519,7 +4519,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             🎯 Ôn lại ${wrongQuestions.length} câu làm sai
                         </button>
                         ` : ''}
-                        <button type="button" onclick="window.tbSetMode('quiz')" style="background: #2563eb; color: white; border: none; padding: 12px 22px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer;">
+                        <button type="button" onclick="window.tbSetMode('quiz')" style="background: var(--accent-strong); color: white; border: none; padding: 12px 22px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer;">
                             ⚡ Chuyển sang Trắc nghiệm 4 đáp án
                         </button>
                     </div>
@@ -4718,7 +4718,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <input type="text" id="tb3-dict-input" class="tb-dict-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Gõ từ hoặc cụm từ bạn nghe được tại đây... (Nhấn Enter)" onkeydown="window.tb3HandleDictInputKeydown(event)">
                         
                         <div id="tb3-dict-action-buttons" style="display: flex; justify-content: center; gap: 12px;">
-                            <button type="button" id="tb3-dict-submit-btn" onclick="window.tb3CheckDictation()" style="background: #2563eb; color: white; border: none; padding: 12px 28px; border-radius: 10px; font-weight: 800; font-size: 1rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
+                            <button type="button" id="tb3-dict-submit-btn" onclick="window.tb3CheckDictation()" style="background: var(--accent-strong); color: white; border: none; padding: 12px 28px; border-radius: 10px; font-weight: 800; font-size: 1rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
                                 <span>Kiểm tra (Enter)</span>
                             </button>
                             <button type="button" onclick="window.tb3SkipDictation()" style="background: #ffffff; color: #64748b; border: 1.5px solid #cbd5e1; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; cursor: pointer;">
@@ -4824,7 +4824,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <button type="button" onclick="window.tb3RetryCurrentDictQuestion()" style="background: #ffffff; color: #b91c1c; border: 1.5px solid #fca5a5; padding: 10px 18px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer;">
                                 🔄 Gõ lại từ này
                             </button>
-                            <button type="button" id="tb3-dict-next-btn" onclick="window.tb3NextDictQuestion()" style="background: #2563eb; color: white; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+                            <button type="button" id="tb3-dict-next-btn" onclick="window.tb3NextDictQuestion()" style="background: var(--accent-strong); color: white; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer; display: flex; align-items: center; gap: 6px;">
                                 <span>${tbs.dictIndex + 1 === tbs.dictQuestions.length ? 'XEM KẾT QUẢ' : 'CÂU TIẾP THEO (Enter)'}</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6 6 6"/></svg>
                             </button>
@@ -4898,7 +4898,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (percent < 80) {
             icon = "👏";
             message = "Rất tốt! Khả năng nghe và phản xạ chữ viết của bạn rất ấn tượng!";
-            color = "#2563eb";
+            color = "var(--accent-ink)";
         }
 
         const wrongQuestions = tbs.dictReview.filter(r => !r.isCorrect);
@@ -5076,7 +5076,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
 
                     <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                        <span style="background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe; padding: 4px 10px; border-radius: 14px; font-size: 0.8rem; font-weight: 700;">
+                        <span style="background: #eff6ff; color: var(--accent-ink); border: 1px solid #bfdbfe; padding: 4px 10px; border-radius: 14px; font-size: 0.8rem; font-weight: 700;">
                             ${item.sectionTitle || 'Part 03'}
                         </span>
                         <span style="background: #f8fafc; color: #64748b; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 14px; font-size: 0.8rem; font-weight: 600;">
@@ -6506,7 +6506,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         dictationSubItem.setAttribute("data-id", dictationId);
                         dictationSubItem.style.paddingLeft = "26px";
                         const dictLocked = isContentLocked(2, dictationId);
-                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: #2563eb;"></span><span class="submenu-text" style="color: #2563eb; font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${dictLocked ? " 🔒" : ""}</span>`;
+                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${dictLocked ? " 🔒" : ""}</span>`;
                         dictationSubItem.addEventListener("click", (e) => {
                             e.stopPropagation();
                             if (isContentLocked(2, dictationId)) {
@@ -6551,7 +6551,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         dictationSubItem.setAttribute("data-id", dictationId);
                         dictationSubItem.style.paddingLeft = "26px";
                         const dictLocked = isContentLocked(2, dictationId);
-                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: #2563eb;"></span><span class="submenu-text" style="color: #2563eb; font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${dictLocked ? " 🔒" : ""}</span>`;
+                        dictationSubItem.innerHTML = `<span class="submenu-dot" style="background: var(--accent-ink);"></span><span class="submenu-text" style="color: var(--accent-ink); font-weight: 700; font-size: 0.88rem;">🎧 CHÉP CHÍNH TẢ${dictLocked ? " 🔒" : ""}</span>`;
                         dictationSubItem.addEventListener("click", (e) => {
                             e.stopPropagation();
                             if (isContentLocked(2, dictationId)) {
@@ -6825,7 +6825,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     background: rgba(56, 189, 248, 0.1);
                 }
                 .p2-bubble-btn.selected {
-                    background: #2563eb;
+                    background: var(--accent-ink);
                     border-color: #38bdf8;
                     color: #ffffff;
                     transform: scale(1.1);
@@ -6850,7 +6850,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     gap: 15px;
                 }
                 .p2-submit-btn {
-                    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+                    background: linear-gradient(135deg, var(--accent-strong) 0%, #2d6f62 100%);
                     color: white;
                     border: none;
                     padding: 16px 45px;
@@ -7540,7 +7540,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     font-size: 1.3rem; font-weight: 800; color: #0f172a; margin-bottom: 20px; display: flex; align-items: flex-start; gap: 14px;
                 }
                 .p2-theory-title .icon {
-                    width: 38px; height: 38px; min-width: 38px; flex-shrink: 0; background: #eff6ff; color: #2563eb;
+                    width: 38px; height: 38px; min-width: 38px; flex-shrink: 0; background: #eff6ff; color: var(--accent-ink);
                     border-radius: 10px; display: flex; align-items: center; justify-content: center;
                     border: 1px solid #dbeafe; margin-top: 2px;
                 }
@@ -7594,7 +7594,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     box-shadow: 0 6px 18px rgba(0,0,0,0.06);
                 }
                 .p2-card-blue { border-color: #bfdbfe; background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%); }
-                .p2-card-blue::before { background: #2563eb; }
+                .p2-card-blue::before { background: var(--accent-ink); }
                 .p2-card-green { border-color: #bbf7d0; background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%); }
                 .p2-card-green::before { background: #16a34a; }
                 .p2-card-purple { border-color: #ddd6fe; background: linear-gradient(180deg, #ffffff 0%, #faf5ff 100%); }
@@ -7748,7 +7748,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 
                 .p2-ex-transcript { margin-top: 20px; padding-top: 18px; border-top: 1.5px dashed #cbd5e1; display: none; width: 100%; text-align: left; }
                 .p2-ex-q-text { font-size: 1.15rem; font-weight: 700; color: #0f172a; margin-bottom: 4px; line-height: 1.5; }
-                .p2-ex-q-vi { font-size: 1rem; color: #2563eb; margin-bottom: 16px; line-height: 1.5; font-style: italic; font-weight: 600; }
+                .p2-ex-q-vi { font-size: 1rem; color: var(--accent-ink); margin-bottom: 16px; line-height: 1.5; font-style: italic; font-weight: 600; }
                 .p2-ex-choices { display: flex; flex-direction: column; gap: 10px; }
                 .p2-ex-choice-row {
                     padding: 12px 18px; border-radius: 12px; background: #f8fafc; border: 1.5px solid #e2e8f0; transition: all 0.2s ease;
@@ -7762,7 +7762,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     margin-top: 18px; padding: 16px 20px; border-radius: 12px; background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
                     border: 1.5px solid #bfdbfe; color: #1e3a8a; box-shadow: 0 2px 10px rgba(37, 99, 235, 0.05); text-align: left;
                 }
-                .p2-ex-explain-badge { font-size: 0.78rem; font-weight: 800; color: #2563eb; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 6px; }
+                .p2-ex-explain-badge { font-size: 0.78rem; font-weight: 800; color: var(--accent-ink); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 6px; }
                 .p2-ex-explain-content { font-size: 0.95rem; line-height: 1.6; color: #1e293b; }
             </style>
         `;
@@ -8129,7 +8129,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="panel-header" style="padding-bottom: ${showTabs ? '0' : '20px'};">
                 <div class="breadcrumbs">
                     <span>PART 01: PHOTOGRAPHS</span> &nbsp;/&nbsp; <span>${sectionData.type === 'test' ? 'LUYỆN TẬP ETS 2026' : (sectionData.id === 'overview' ? 'TỔNG QUAN' : 'DẠNG CÂU HỎI')}</span>
-                    ${targetTab === 'trabai' ? ' &nbsp;/&nbsp; <span style="color: #f59e0b; font-weight: 700;">TRẢ BÀI TỪ VỰNG</span>' : (targetTab === 'dictation' ? ' &nbsp;/&nbsp; <span style="color: #2563eb; font-weight: 700;">NGHE CHÉP CHÍNH TẢ</span>' : '')}
+                    ${targetTab === 'trabai' ? ' &nbsp;/&nbsp; <span style="color: #f59e0b; font-weight: 700;">TRẢ BÀI TỪ VỰNG</span>' : (targetTab === 'dictation' ? ' &nbsp;/&nbsp; <span style="color: var(--accent-ink); font-weight: 700;">NGHE CHÉP CHÍNH TẢ</span>' : '')}
                 </div>
                 <h3 id="panel-title-p1">${sectionData.title}</h3>
                 ${tabsHtml}
@@ -8224,7 +8224,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             ${state.part01SlidesData.map((_, i) => `<option value="${i+1}" ${state.part01CurrentSlide === i+1 ? 'selected' : ''}>${i+1}</option>`).join('')}
                         </select>&nbsp; / &nbsp;<span id="p1-slide-total">${state.part01TotalSlides}</span>
                     </div>
-                    <button id="p1-slide-next" class="ppt-nav-btn" style="background: linear-gradient(135deg, #2563eb, #1e3a8a); border: none; color: white;">
+                    <button id="p1-slide-next" class="ppt-nav-btn" style="background: linear-gradient(135deg, var(--accent-strong), #2d6f62); border: none; color: white;">
                         TIẾP TỤC <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6 6 6"/></svg>
                     </button>
                 </div>
@@ -8315,7 +8315,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         height: 72px;
                         border-radius: 50%;
                         background: #ffffff;
-                        color: #2563eb;
+                        color: var(--accent-ink);
                         border: 3px solid #bfdbfe;
                         font-size: 1.7rem;
                         font-weight: 800;
@@ -8329,7 +8329,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         outline: none;
                     }
                     #practice-options-container:not([data-checked="true"]) .practice-circle-opt:hover {
-                        background: #2563eb !important;
+                        background: var(--accent-ink) !important;
                         color: #ffffff !important;
                         border-color: #1d4ed8 !important;
                         transform: translateY(-3px) scale(1.08);
@@ -8511,8 +8511,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     rightCardContent = `
                         <div style="width: 100%; max-width: 480px; background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 36px 30px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;">
                             <div style="display: flex; align-items: center; gap: 8px;">
-                                <span style="font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #2563eb; background: #eff6ff; padding: 5px 16px; border-radius: 20px; border: 1px solid #dbeafe;">Ví dụ minh hoạ</span>
-                                <span onclick="${soundAction}" data-text="${sentence.replace(/"/g, '&quot;')}" style="cursor: pointer; font-size: 1.15rem; color: #2563eb; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #eff6ff; transition: all 0.2s;" onmouseover="this.style.background='#dbeafe'" onmouseout="this.style.background='#eff6ff'" title="Nghe audio chuẩn TOEIC">🔊</span>
+                                <span style="font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-ink); background: #eff6ff; padding: 5px 16px; border-radius: 20px; border: 1px solid #dbeafe;">Ví dụ minh hoạ</span>
+                                <span onclick="${soundAction}" data-text="${sentence.replace(/"/g, '&quot;')}" style="cursor: pointer; font-size: 1.15rem; color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #eff6ff; transition: all 0.2s;" onmouseover="this.style.background='#dbeafe'" onmouseout="this.style.background='#eff6ff'" title="Nghe audio chuẩn TOEIC">🔊</span>
                             </div>
                             <div style="font-size: 1.75rem; font-weight: 600; line-height: 1.6; color: #1e293b; text-align: center;">
                                 ${sentence}
@@ -8541,7 +8541,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 } else if (isSectionTitle) {
                     rightCardContent = `
                         <div style="width: 100%; max-width: 480px; background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 36px 28px; box-shadow: 0 8px 24px rgba(0,0,0,0.06); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;">
-                            <span style="font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #2563eb; background: #eff6ff; padding: 5px 16px; border-radius: 20px; border: 1px solid #dbeafe;">Chủ đề bài học</span>
+                            <span style="font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-ink); background: #eff6ff; padding: 5px 16px; border-radius: 20px; border: 1px solid #dbeafe;">Chủ đề bài học</span>
                             ${slide.text.map((t, idx) => `<div style="font-size: ${idx === 0 ? '1.9rem' : '1.5rem'}; font-weight: 800; text-align: center; line-height: 1.4;">${t}</div>`).join('')}
                         </div>
                     `;
@@ -9375,7 +9375,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (totalNumEl) totalNumEl.textContent = items.length;
 
         const isLearned = tbs.learnedIds.has(item.id);
-        const sourceBadgeColor = item.source === 'Bài giảng' ? '#2563eb' : '#059669';
+        const sourceBadgeColor = item.source === 'Bài giảng' ? 'var(--accent-ink)' : '#059669';
         const sourceBadgeBg = item.source === 'Bài giảng' ? '#eff6ff' : '#f0fdf4';
         const sourceBadgeBorder = item.source === 'Bài giảng' ? '#bfdbfe' : '#a7f3d0';
 
@@ -9554,7 +9554,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
                     </div>
 
-                    <button type="button" onclick="window.tbStartQuiz()" style="background: linear-gradient(135deg, #2563eb, #1d4ed8); color: white; border: none; padding: 14px 38px; border-radius: 12px; font-size: 1.15rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 16px rgba(37,99,235,0.3); transition: all 0.2s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
+                    <button type="button" onclick="window.tbStartQuiz()" style="background: linear-gradient(135deg, var(--accent-strong), #2d6f62); color: white; border: none; padding: 14px 38px; border-radius: 12px; font-size: 1.15rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 16px rgba(37,99,235,0.3); transition: all 0.2s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
                         🚀 BẮT ĐẦU TRẢ BÀI NGAY
                     </button>
                 </div>
@@ -9591,7 +9591,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 16px 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
                     <div style="display: flex; justify-content: space-between; align-items: center;">
                         <div style="display: flex; align-items: center; gap: 12px;">
-                            <span style="font-weight: 800; color: #2563eb; font-size: 1.15rem;">CÂU ${qIndex + 1} / ${tbs.quizQuestions.length}</span>
+                            <span style="font-weight: 800; color: var(--accent-ink); font-size: 1.15rem;">CÂU ${qIndex + 1} / ${tbs.quizQuestions.length}</span>
                             <span style="background: #f1f5f9; color: #64748b; padding: 3px 10px; border-radius: 20px; font-size: 0.82rem; font-weight: 700;">
                                 ${q.item.category}
                             </span>
@@ -9602,7 +9602,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
                     <!-- Visual Progress Line -->
                     <div style="width: 100%; background: #e2e8f0; height: 6px; border-radius: 4px; overflow: hidden;">
-                        <div style="width: ${progressPercent}%; height: 100%; background: linear-gradient(90deg, #2563eb, #3b82f6); transition: width 0.3s ease;"></div>
+                        <div style="width: ${progressPercent}%; height: 100%; background: linear-gradient(90deg, var(--accent-strong), #5f9a8b); transition: width 0.3s ease;"></div>
                     </div>
                 </div>
 
@@ -9627,7 +9627,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <!-- Evaluation & Next Button (Hidden until chosen) -->
                 <div id="tb-quiz-feedback-box" style="display: none; flex-direction: column; gap: 12px;">
                     <div id="tb-quiz-result-banner" style="padding: 14px 20px; border-radius: 12px; font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; justify-content: space-between;"></div>
-                    <button type="button" id="tb-quiz-next-btn" onclick="window.tbNextQuizQuestion()" style="background: #2563eb; color: white; border: none; padding: 14px 24px; border-radius: 12px; font-size: 1.05rem; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
+                    <button type="button" id="tb-quiz-next-btn" onclick="window.tbNextQuizQuestion()" style="background: var(--accent-strong); color: white; border: none; padding: 14px 24px; border-radius: 12px; font-size: 1.05rem; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
                         <span>${qIndex + 1 === tbs.quizQuestions.length ? 'XEM KẾT QUẢ' : 'CÂU TIẾP THEO (Enter)'}</span>
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6 6 6"/></svg>
                     </button>
@@ -9780,7 +9780,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (percent < 80) {
             icon = "👏";
             message = "Rất tốt! Bạn nắm khá vững từ vựng bài học!";
-            color = "#2563eb";
+            color = "var(--accent-ink)";
         }
 
         const wrongQuestions = tbs.quizReview.filter(r => !r.isCorrect);
@@ -9829,7 +9829,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
                     <!-- Buttons -->
                     <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
-                        <button type="button" onclick="window.tbStartQuiz()" style="background: #2563eb; color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
+                        <button type="button" onclick="window.tbStartQuiz()" style="background: var(--accent-strong); color: white; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 0.98rem; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
                             🔄 Làm lại đề mới
                         </button>
                         ${wrongQuestions.length > 0 ? `
@@ -10003,7 +10003,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <input type="text" id="tb-dict-input" class="tb-dict-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Gõ từ hoặc cụm từ bạn nghe được tại đây... (Nhấn Enter)" onkeydown="window.tbHandleDictInputKeydown(event)">
                         
                         <div id="tb-dict-action-buttons" style="display: flex; justify-content: center; gap: 12px;">
-                            <button type="button" id="tb-dict-submit-btn" onclick="window.tbCheckDictation()" style="background: #2563eb; color: white; border: none; padding: 12px 28px; border-radius: 10px; font-weight: 800; font-size: 1rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
+                            <button type="button" id="tb-dict-submit-btn" onclick="window.tbCheckDictation()" style="background: var(--accent-strong); color: white; border: none; padding: 12px 28px; border-radius: 10px; font-weight: 800; font-size: 1rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(37,99,235,0.25);">
                                 <span>Kiểm tra (Enter)</span>
                             </button>
                             <button type="button" onclick="window.tbSkipDictation()" style="background: #ffffff; color: #64748b; border: 1.5px solid #cbd5e1; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; cursor: pointer;">
@@ -10112,7 +10112,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <button type="button" onclick="window.tbRetryCurrentDictQuestion()" style="background: #ffffff; color: #b91c1c; border: 1.5px solid #fca5a5; padding: 10px 18px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer;">
                                 🔄 Gõ lại câu này
                             </button>
-                            <button type="button" id="tb-dict-next-btn" onclick="window.tbNextDictQuestion()" style="background: #2563eb; color: white; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+                            <button type="button" id="tb-dict-next-btn" onclick="window.tbNextDictQuestion()" style="background: var(--accent-strong); color: white; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer; display: flex; align-items: center; gap: 6px;">
                                 <span>${tbs.dictIndex + 1 === tbs.dictQuestions.length ? 'XEM KẾT QUẢ' : 'CÂU TIẾP THEO (Enter)'}</span>
                                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6 6 6"/></svg>
                             </button>
@@ -10187,7 +10187,7 @@ document.addEventListener("DOMContentLoaded", () => {
         } else if (percent < 80) {
             icon = "👏";
             message = "Rất tốt! Khả năng nghe và phản xạ chữ viết của bạn rất ấn tượng!";
-            color = "#2563eb";
+            color = "var(--accent-ink)";
         }
 
         const wrongQuestions = tbs.dictReview.filter(r => !r.isCorrect);
@@ -10346,7 +10346,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
 
                     <div style="display: flex; align-items: center; gap: 10px;">
-                        <span style="background: ${item.source === 'Bài giảng' ? '#eff6ff' : '#f0fdf4'}; color: ${item.source === 'Bài giảng' ? '#2563eb' : '#15803d'}; border: 1px solid ${item.source === 'Bài giảng' ? '#bfdbfe' : '#86efac'}; padding: 4px 10px; border-radius: 14px; font-size: 0.8rem; font-weight: 700;">
+                        <span style="background: ${item.source === 'Bài giảng' ? '#eff6ff' : '#f0fdf4'}; color: ${item.source === 'Bài giảng' ? 'var(--accent-ink)' : '#15803d'}; border: 1px solid ${item.source === 'Bài giảng' ? '#bfdbfe' : '#86efac'}; padding: 4px 10px; border-radius: 14px; font-size: 0.8rem; font-weight: 700;">
                             Slide ${item.slide}
                         </span>
                         <span style="background: #f8fafc; color: #64748b; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 14px; font-size: 0.8rem; font-weight: 600;">

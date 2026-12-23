@@ -5249,3 +5249,53 @@ body.light-mode .theory-card-title {
 .rules-header svg {
     stroke: var(--accent-ink) !important;
 }
+/* Final polish: unify remaining blue text, chevron sizing, and left-align check buttons clear of dock */
+#dashboardGreeting span,
+#dashboardGreeting strong,
+.sidebar-brand-sub {
+    color: var(--accent-ink) !important;
+}
+.sidebar-nav .nav-item > span[id$="ExpandIcon"] {
+    opacity: 0.72 !important;
+    color: var(--text-muted) !important;
+    width: 14px;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.sidebar-nav .nav-item > span[id$="ExpandIcon"] svg {
+    width: 13px;
+    height: 13px;
+}
+.sidebar .submenu-dot[style*="accent-ink"] {
+    background: var(--accent-ink) !important;
+}
+.card-cta-btn,
+.dashboard-card:hover:not(.locked) .card-cta-btn {
+    color: var(--accent-ink) !important;
+}
+.quiz-action-row {
+    justify-content: flex-start !important;
+    gap: 12px;
+}
+.question-block > div:has(> button[id^="btn-check-ex-"]) {
+    text-align: left !important;
+}
+/* Unify leftover #2563eb accent buttons inside dictation / trabai / explanation */
+.dict-btn-primary,
+.dict-item-play-btn {
+    background: linear-gradient(135deg, #164b42 0%, #2d6f62 100%) !important;
+    color: #ffffff !important;
+}
+body:not(.light-mode) .dict-btn-primary,
+body:not(.light-mode) .dict-item-play-btn {
+    background: linear-gradient(135deg, #a7cec2 0%, #5f9a8b 100%) !important;
+    color: #0d2522 !important;
+}
+.dict-jump-btn {
+    color: var(--accent-ink) !important;
+    border-color: var(--border-hover) !important;
+}
+.dict-jump-btn:hover {
+    background: var(--accent-soft) !important;
+    border-color: var(--accent) !important;
+}
