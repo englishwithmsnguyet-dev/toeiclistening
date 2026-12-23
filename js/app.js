@@ -7870,7 +7870,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const wordsHtml = item.words.map(w => `
                 <div class="p2-vocab-item">
                     <span class="p2-vocab-en">${w.en}</span>
-                    <span class="p2-vocab-ipa">${w.ipa}</span>
+                    ${w.ipa ? `<span class="p2-vocab-ipa">${w.ipa}</span>` : ''}
                     <span class="p2-vocab-vi">: ${w.vi}</span>
                     <span class="p2-vocab-tts" onclick="playTTS(this.dataset.text, event)" data-text="${w.en.replace(/"/g, '&quot;')}" title="Nghe phát âm">🔊</span>
                 </div>

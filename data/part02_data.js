@@ -125,8 +125,8 @@ window.part02Data = [
           {
             "type": "vocab",
             "slide_index": 13,
-            "en": "secretary ",
-            "ipa": "/ˈsekrətri//ˈsekrəteri/",
+            "en": "secretary",
+            "ipa": "/ˈsekrəteri/",
             "vi": "THƯ KÝ"
           },
           {
@@ -147,7 +147,7 @@ window.part02Data = [
             "type": "vocab",
             "slide_index": 16,
             "en": "vice president",
-            "ipa": "/ˌvaɪs ˈprezɪdənt/",
+            "ipa": "/ˌvaɪs …/",
             "vi": "PHÓ CHỦ TỊCH"
           },
           {
@@ -203,7 +203,7 @@ window.part02Data = [
             "type": "vocab",
             "slide_index": 24,
             "en": "director",
-            "ipa": "/dəˈrektər/ /daɪˈrektər/",
+            "ipa": "/dəˈrektər/",
             "vi": "GIÁM ĐỐC"
           },
           {
@@ -291,84 +291,84 @@ window.part02Data = [
             "type": "vocab",
             "slide_index": 34,
             "en": "Accounting Department",
-            "ipa": "/əˈkaʊntɪŋ dɪˈpɑːrtmənt /",
+            "ipa": "",
             "vi": "PHÒNG KẾ TOÁN"
           },
           {
             "type": "vocab",
             "slide_index": 35,
             "en": "Sales Department",
-            "ipa": "/ˈseɪlz dɪˈpɑːrtmənt /",
+            "ipa": "/ˈseɪlz/",
             "vi": "PHÒNG KINH DOANH"
           },
           {
             "type": "vocab",
             "slide_index": 36,
             "en": "Maintenance Department",
-            "ipa": "/ˈmeɪntənəns dɪˈpɑːrtmənt /",
+            "ipa": "/ˈmeɪntənəns/",
             "vi": "PHÒNG BẢO TRÌ"
           },
           {
             "type": "vocab",
             "slide_index": 37,
             "en": "Technology Department",
-            "ipa": "/tekˈnɑːlədʒi dɪˈpɑːrtmənt /",
+            "ipa": "/tekˈnɑːlədʒi/",
             "vi": "BỘ PHẬN KỸ THUẬT"
           },
           {
             "type": "vocab",
             "slide_index": 38,
             "en": "Shipping Department",
-            "ipa": "/ˈʃɪpɪŋ dɪˈpɑːrtmənt /",
+            "ipa": "/ˈʃɪpɪŋ/",
             "vi": "BỘ PHẬN VẬN CHUYỂN HÀNG HOÁ"
           },
           {
             "type": "vocab",
             "slide_index": 39,
             "en": "Marketing Department",
-            "ipa": "/ˈmɑːkɪtɪŋ dɪˈpɑːrtmənt /",
+            "ipa": "/ˈmɑːkɪtɪŋ/",
             "vi": "BỘ PHẬN MARKETING"
           },
           {
             "type": "vocab",
             "slide_index": 40,
             "en": "Customer Service Department",
-            "ipa": "/ˌkʌstəmər ˈsɜːrvɪs dɪˈpɑːrtmənt /",
+            "ipa": "/ˌkʌstəmər ˈsɜːrvɪs/",
             "vi": "BỘ PHẬN CHĂM SÓC KHÁCH HÀNG"
           },
           {
             "type": "vocab",
             "slide_index": 41,
             "en": "Advertising Department",
-            "ipa": "/ˈædvərtaɪzɪŋ dɪˈpɑːrtmənt /",
+            "ipa": "/ˈædvərtaɪzɪŋ/",
             "vi": "BỘ PHẬN QUẢNG CÁO"
           },
           {
             "type": "vocab",
             "slide_index": 42,
             "en": "Payroll Department",
-            "ipa": "/ˈpeɪrəʊl dɪˈpɑːrtmənt /",
+            "ipa": "/ˈpeɪrəʊl/",
             "vi": "BAN TIỀN LƯƠNG"
           },
           {
             "type": "vocab",
             "slide_index": 43,
             "en": "Training Department",
-            "ipa": "/ˈtreɪnɪŋ dɪˈpɑːrtmənt /",
+            "ipa": "/ˈtreɪnɪŋ/",
             "vi": "PHÒNG ĐÀO TẠO"
           },
           {
             "type": "vocab",
             "slide_index": 44,
             "en": "Administration Department",
-            "ipa": "/ədˌmɪnɪˈstreɪʃn dɪˈpɑːrtmənt /",
+            "ipa": "/ədˌmɪnɪˈstreɪʃn/",
             "vi": "PHÒNG HÀNH CHÍNH"
           },
           {
             "type": "vocab",
             "slide_index": 45,
-            "en": "R & D Department (Research and Development Department)",
-            "ipa": "/ˌɑːr ən ˈdiː dɪˈpɑːrtmənt /",
+            "en": "R&D Department (Research & Development)",
+            "ipa": "/ˌɑːr ən ˈdiː/",
             "vi": "PHÒNG NGHIÊN CỨU & PHÁT TRIỂN"
           }
         ],
@@ -719,7 +719,7 @@ window.part02Data = [
             "type": "vocab",
             "slide_index": 85,
             "en": "opposite the park",
-            "ipa": "/ˈɒpəzɪt ðə pɑːk /",
+            "ipa": "/ˈɒpəzɪt ðə pɑːk/",
             "vi": "ĐỐI DIỆN CÔNG VIÊN"
           },
           {

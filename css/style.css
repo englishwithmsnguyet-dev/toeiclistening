@@ -5373,6 +5373,39 @@ body:not(.light-mode) .dict-item-play-btn {
 .vocab-row-ipa {
     font-family: 'Lucida Sans Unicode', 'DejaVu Sans', 'Noto Sans', Arial, sans-serif !important;
 }
+/* Keep Part 02 vocab rows crisp on a single line on desktop */
+.p2-vocab-item {
+    flex-wrap: nowrap !important;
+    gap: 8px 10px !important;
+    font-size: 0.96rem !important;
+}
+.p2-vocab-en {
+    white-space: nowrap;
+    min-width: auto !important;
+    flex-shrink: 0;
+}
+.p2-vocab-ipa {
+    font-family: 'Lucida Sans Unicode', 'DejaVu Sans', 'Noto Sans', Arial, sans-serif !important;
+    font-size: 0.88rem !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.p2-vocab-vi {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+@media (max-width: 820px) {
+    .p2-vocab-item {
+        flex-wrap: wrap !important;
+    }
+    .p2-vocab-en,
+    .p2-vocab-ipa,
+    .p2-vocab-vi {
+        white-space: normal;
+    }
+}
 .app-header h1 {
     letter-spacing: 0.03em !important;
 }
