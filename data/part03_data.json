@@ -5389,14 +5389,14 @@
               "D": "A company picnic"
             },
             "answer": "D",
-            "vietnamese_question": "What event does the woman mention?",
+            "vietnamese_question": "Người phụ nữ đề cập đến sự kiện nào?",
             "vietnamese_choices": {
               "A": "Một hội chợ việc làm",
               "B": "Một lớp học nấu ăn",
               "C": "Người gây quỹ",
               "D": "Chuyến dã ngoại của công ty"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chuyến dã ngoại của công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"wW-Am Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Chuyến dã ngoại của công ty) là đáp án chính xác nhất trả lời cho câu hỏi \"What event does the woman mention?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chuyến dã ngoại của công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"wW-Am Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"wW-Am Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Chuyến dã ngoại của công ty) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ đề cập đến sự kiện nào?\".</p>"
           },
           {
             "id": 33,
@@ -5429,24 +5429,24 @@
               "D": "Reading a review"
             },
             "answer": "B",
-            "vietnamese_question": "What does the man recommend doing?",
+            "vietnamese_question": "Người đàn ông khuyên nên làm gì?",
             "vietnamese_choices": {
               "A": "Trả lại một số hàng hóa",
               "B": "bằng cách xem video",
               "C": "Tạo một tài khoản",
               "D": "Đọc đánh giá"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>bằng cách xem video</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"34] found the recipe online. I'll send you a link to the Web page. There's a really helpful video that walks you through all the steps. I recommend you watch it first. w-Am All right, thanks. Of Hall Sr ORF SIS Sulal ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"34] tìm thấy công thức trên mạng. Tôi sẽ gửi cho bạn liên kết đến trang web. Có một video thực sự hữu ích hướng dẫn bạn thực hiện tất cả các bước. Tôi khuyên bạn nên xem video đó trước. w-Am Được rồi, cảm ơn. Of Hall Sr ORF SIS Sulal...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (bằng cách xem video) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the man recommend doing?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>bằng cách xem video</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"34] found the recipe online. I'll send you a link to the Web page. There's a really helpful video that walks you through all the steps. I recommend you watch it first. w-Am All right, thanks. Of Hall Sr ORF SIS Sulal ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"34] tìm thấy công thức trên mạng. Tôi sẽ gửi cho bạn liên kết đến trang web. Có một video thực sự hữu ích hướng dẫn bạn thực hiện tất cả các bước. Tôi khuyên bạn nên xem video đó trước. w-Am Được rồi, cảm ơn. Of Hall Sr ORF SIS Sulal...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (bằng cách xem video) là đáp án chính xác nhất trả lời cho câu hỏi \"Người đàn ông khuyên nên làm gì?\".</p>"
           }
         ],
         "transcript": [
-          "<strong>M1:</strong> wW-Am Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.",
+          "<strong>M1:</strong> Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.",
           "<strong>M2:</strong> Well, we deserved it after working so hard this year.",
-          "<strong>W:</strong> I agree. >The food was great, by the way. Especially the peach pie you made. Would you mind sharing the recipe? It was delicious.",
+          "<strong>W:</strong> I agree. The food was great, by the way. Especially the peach pie you made. Would you mind sharing the recipe? It was delicious.",
           "<strong>M2:</strong> 34] found the recipe online. I'll send you a link to the Web page. There's a really helpful video that walks you through all the steps. I recommend you watch it first. All right, thanks. Of Hall Sr ORF SIS Sulal SAA BB Dore, aco"
         ],
         "vietnamese_transcript": [
-          "M1: wW-Am Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.",
+          "W: Cảm ơn rất nhiều vì đã tổ chức buổi dã ngoại thường niên của công ty, Jingdao. Mọi người đều có vẻ rất thích.",
           "M2: Ừm, chúng ta xứng đáng được hưởng sau khi làm việc chăm chỉ như vậy trong năm nay.",
           "W: I agree. *>The food was great, by the way. Especially the peach pie you made. Would you mind sharing the recipe? It was delicious.",
           "M2: 34] found the recipe online. I'll send you a link to the Web page. There's a really helpful video that walks you through all the steps. I recommend you watch it first. w-Am All right, thanks. Of Hall Sr ORF SIS Sulal SAA BB Dore, aco"
@@ -5467,14 +5467,14 @@
               "D": "Marketing"
             },
             "answer": "A",
-            "vietnamese_question": "What department do the speakers most likely work in?",
+            "vietnamese_question": "Hai người nói có khả năng cao làm việc ở bộ phận nào?",
             "vietnamese_choices": {
               "A": "Kế toán",
               "B": "Nghiên cứu và phát triển",
               "C": "Bảo trì",
               "D": "Tiếp thị"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Kế toán</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"35{'d like to finish calculating the company's expense reports for the month. Have you finished reviewing the travel reimbursement forms from all the departments?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi muốn hoàn tất việc tính toán các báo cáo chi phí của công ty trong tháng. Bạn đã xem xét xong các biểu mẫu bồi hoàn chi phí đi lại từ tất cả các phòng ban chưa?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Kế toán) là đáp án chính xác nhất trả lời cho câu hỏi \"What department do the speakers most likely work in?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Kế toán</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"35{'d like to finish calculating the company's expense reports for the month. Have you finished reviewing the travel reimbursement forms from all the departments?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi muốn hoàn tất việc tính toán các báo cáo chi phí của công ty trong tháng. Bạn đã xem xét xong các biểu mẫu bồi hoàn chi phí đi lại từ tất cả các phòng ban chưa?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Kế toán) là đáp án chính xác nhất trả lời cho câu hỏi \"Hai người nói có khả năng cao làm việc ở bộ phận nào?\".</p>"
           },
           {
             "id": 36,
@@ -5529,9 +5529,9 @@
         "vietnamese_transcript": [
           "M: 35{'d like to finish calculating the company's expense reports for the month. Have you finished reviewing the travel reimbursement forms from all the departments?",
           "W: Tôi sắp xong rồi, nhưng tôi có một câu hỏi về phiếu thu khách sạn của một trong những nhân viên của chúng ta.",
-          "M: What's the problem?",
+          "M: Có vấn đề gì vậy?",
           "W: Theo chính sách của Sour, nhân viên phải ở tại một khách sạn có trong danh sách chỗ ở được phê duyệt của chúng tôi. Khách sạn này không có trong danh sách.",
-          "M: Who submitted the receipt?",
+          "M: Ai đã nộp biên lai đó?",
           "W: Moritz Ziegler, một trong những nhân viên kinh doanh của chúng tôi.",
           "M: Hmm. Anh ấy là nhân viên mới và có thể đã quên chính sách. 3' Với tư cách là người giám sát, tôi có thể phê duyệt khoản chi phí này một lần này thôi. et Ol St SIAL Au] SA AAS Obese soe, aE BAIA 2 B8ul He MF YEE Ch stig?"
         ]
@@ -5571,14 +5571,14 @@
               "D": "Several staff members are absent."
             },
             "answer": "C",
-            "vietnamese_question": "What is the reason for a delay?",
+            "vietnamese_question": "Nguyên nhân của sự chậm trễ là gì?",
             "vietnamese_choices": {
               "A": "Lịch biểu được viết không chính xác.",
               "B": "Một số thiết bị không được thiết lập đúng cách.",
               "C": "Điều kiện thời tiết xấu.",
               "D": "Một số nhân viên vắng mặt."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Điều kiện thời tiết xấu.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yeah, me too. 9°The ship won't be able to leave until the weather improves.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Điều kiện thời tiết xấu.) là đáp án chính xác nhất trả lời cho câu hỏi \"What is the reason for a delay?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Điều kiện thời tiết xấu.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yeah, me too. 9°The ship won't be able to leave until the weather improves.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yeah, me too. 9°The ship won't be able to leave until the weather improves.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Điều kiện thời tiết xấu.) là đáp án chính xác nhất trả lời cho câu hỏi \"Nguyên nhân của sự chậm trễ là gì?\".</p>"
           },
           {
             "id": 40,
@@ -5607,7 +5607,7 @@
           "<strong>M:</strong> Hmm, I hope the fog over the harbor lifts soon.",
           "<strong>W:</strong> Yeah, me too. The ship won't be able to leave until the weather improves.",
           "<strong>M:</strong> I hope we won't get too far behind schedule. I'll be sure to call the port authority soon for an update on when we'll be cleared to leave.",
-          "<strong>W:</strong> Sounds good. at Castile, CBBet, O17I BES ojn2? Of CHAS, HICSS, Hol Ha goto, SHEMS ofa] SAOIzI WAtol2. a S- Bel chia} wal Alt BaAui2."
+          "<strong>W:</strong> Sounds good."
         ],
         "vietnamese_transcript": [
           "M: Chào buổi sáng, Damilola. Tình hình ở boong trên này thế nào?",
@@ -5615,7 +5615,7 @@
           "M: Hmm, tôi hy vọng sương mù trên cảng sẽ sớm tan.",
           "W: Yeah, me too. 9°The ship won't be able to leave until the weather improves.",
           "M: I hope we won't get too far behind schedule. *°I'll be sure to call the port authority soon for an update on when we'll be cleared to leave.",
-          "W: Nghe được đấy. Tại Castile, CBBet, O17I BES ojn2? Của CHAS, HICSS, Hol Ha goto, SHEMS ofa] SAOIzI WAtol2. a S- Bel chia} wal Alt BaAui2."
+          "W: Nghe hay đấy."
         ]
       },
       {
@@ -5633,14 +5633,14 @@
               "D": "To write an article"
             },
             "answer": "C",
-            "vietnamese_question": "Why is the woman at the restaurant?",
+            "vietnamese_question": "Tại sao người phụ nữ lại có mặt ở nhà hàng?",
             "vietnamese_choices": {
               "A": "Để chúc mừng việc nghỉ hưu",
               "B": "Để thực hiện kiểm tra",
               "C": "Để gặp gỡ một số khách hàng",
               "D": "Để viết một bài viết"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Để gặp gỡ một số khách hàng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Để gặp gỡ một số khách hàng) là đáp án chính xác nhất trả lời cho câu hỏi \"Why is the woman at the restaurant?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Để gặp gỡ một số khách hàng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hi.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Để gặp gỡ một số khách hàng) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người phụ nữ lại có mặt ở nhà hàng?\".</p>"
           },
           {
             "id": 42,
@@ -5653,14 +5653,14 @@
               "D": "She wants to change a seating request."
             },
             "answer": "D",
-            "vietnamese_question": "What does the woman mean when she says, “it’s very hot today”?",
+            "vietnamese_question": "Người phụ nữ có ý gì khi nói “hôm nay trời rất nóng”?",
             "vietnamese_choices": {
               "A": "Bà ấy không thể nhận lời mời.",
               "B": "Hệ thống làm mát không hoạt động.",
               "C": "Một cuộc họp sẽ sớm kết thúc.",
               "D": "Cô ấy muốn thay đổi yêu cầu về chỗ ngồi."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the woman mean when she says, “it’s very hot today”?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hi.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ có ý gì khi nói “hôm nay trời rất nóng”?\".</p>"
           },
           {
             "id": 43,
@@ -5673,14 +5673,14 @@
               "D": "It offers monthly contracts. ;"
             },
             "answer": "A",
-            "vietnamese_question": "What does the man say about a parking garage?",
+            "vietnamese_question": "Người đàn ông nói gì về bãi đỗ xe?",
             "vietnamese_choices": {
               "A": "Dịch vụ này miễn phí cho khách hàng.",
               "B": "Nó đang được xây dựng.",
               "C": "Nơi này sắp đóng cửa.",
               "D": "Nền tảng này cung cấp các hợp đồng theo tháng. ;"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Dịch vụ này miễn phí cho khách hàng.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Dịch vụ này miễn phí cho khách hàng.) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the man say about a parking garage?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Dịch vụ này miễn phí cho khách hàng.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hi.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Dịch vụ này miễn phí cho khách hàng.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người đàn ông nói gì về bãi đỗ xe?\".</p>"
           }
         ],
         "transcript": [
@@ -5707,14 +5707,14 @@
               "D": "At a grocery store"
             },
             "answer": "C",
-            "vietnamese_question": "Where does the woman most likely work?",
+            "vietnamese_question": "Người phụ nữ có khả năng cao làm việc ở đâu?",
             "vietnamese_choices": {
               "A": "Giáo sư đại học à? - Không.",
               "B": "Tại một công ty xuất bản",
               "C": "Tại một cửa hàng điện tử",
               "D": "Tại một cửa hàng tạp hóa"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Tại một cửa hàng điện tử</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thank you both for coming here today to demonstrate your company's new compact printer. 441 know the store wiil be busy because we're having a big sale on laptop computers and tablets.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn cả hai bạn đã đến đây hôm nay để giới thiệu máy in nhỏ gọn mới của công ty các bạn. Tôi biết cửa hàng sẽ rất đông khách vì chúng tôi đang có đợt giảm giá lớn cho máy tính xách tay và máy tính bảng.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Tại một cửa hàng điện tử) là đáp án chính xác nhất trả lời cho câu hỏi \"Where does the woman most likely work?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Tại một cửa hàng điện tử</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thank you both for coming here today to demonstrate your company's new compact printer. 441 know the store wiil be busy because we're having a big sale on laptop computers and tablets.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn cả hai bạn đã đến đây hôm nay để giới thiệu máy in nhỏ gọn mới của công ty các bạn. Tôi biết cửa hàng sẽ rất đông khách vì chúng tôi đang có đợt giảm giá lớn cho máy tính xách tay và máy tính bảng.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Tại một cửa hàng điện tử) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ có khả năng cao làm việc ở đâu?\".</p>"
           },
           {
             "id": 45,
@@ -5727,14 +5727,14 @@
               "D": "Where to set up some equipment"
             },
             "answer": "D",
-            "vietnamese_question": "What does Murat ask about?",
+            "vietnamese_question": "Murat hỏi về điều gì?",
             "vietnamese_choices": {
               "A": "Giá của một món đồ",
-              "B": "When an event will begin",
+              "B": "Khi nào sự kiện bắt đầu",
               "C": "Sẽ có bao nhiêu người tham gia",
-              "D": "Where to set up some equipment"
+              "D": "Nơi lắp đặt một số thiết bị"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Where to set up some equipment</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes—where can I put our demonstration table?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Where to set up some equipment) là đáp án chính xác nhất trả lời cho câu hỏi \"What does Murat ask about?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nơi lắp đặt một số thiết bị</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes—where can I put our demonstration table?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yes—where can I put our demonstration table?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Nơi lắp đặt một số thiết bị) là đáp án chính xác nhất trả lời cho câu hỏi \"Murat hỏi về điều gì?\".</p>"
           },
           {
             "id": 46,
@@ -5766,7 +5766,7 @@
         "vietnamese_transcript": [
           "W: Cảm ơn cả hai bạn đã đến đây hôm nay để giới thiệu máy in nhỏ gọn mới của công ty các bạn. Tôi biết cửa hàng sẽ rất đông khách vì chúng tôi đang có đợt giảm giá lớn cho máy tính xách tay và máy tính bảng.",
           "M1: Chúng tôi rất vui được có mặt ở đây. Máy in của chúng tôi rất phù hợp với sinh viên hoặc những người làm việc tại nhà có thể có không gian hạn chế. Đối tác của tôi, Murat, sẽ lắp đặt trạm máy in.",
-          "M2: Yes—where can I put our demonstration table?",
+          "M: Vâng — tôi có thể đặt bàn trình diễn của chúng tôi ở đâu?",
           "W: I'll show you the area. Also, **if you brought any brochures with you, it'll be helpful to put those out for people to take."
         ]
       },
@@ -5785,14 +5785,14 @@
               "D": "Hospitality"
             },
             "answer": "B",
-            "vietnamese_question": "What type of industry do the speakers most likely work in?",
+            "vietnamese_question": "Hai người nói có khả năng cao làm việc trong ngành nào?",
             "vietnamese_choices": {
               "A": "Sản xuất hàng dệt may",
               "B": "Ở KHU VỰC CHÂU Á THÁI BÌNH DƯƠNG",
               "C": "Y tế",
               "D": "Khách sạn"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Ở KHU VỰC CHÂU Á THÁI BÌNH DƯƠNG</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Gizem and Hector, I'm very pleased with the sales of our brands of cakes, pies, and cookies this past holiday season. Any thoughts on what we should be concentrating on going forward?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Gizem và Hector, tôi rất hài lòng với doanh số bán hàng của các thương hiệu bánh ngọt, bánh nướng và bánh quy của chúng ta trong mùa lễ vừa qua. Các bạn có ý kiến gì về những việc chúng ta nên tập trung thực hiện trong thời gian tới không?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Ở KHU VỰC CHÂU Á THÁI BÌNH DƯƠNG) là đáp án chính xác nhất trả lời cho câu hỏi \"What type of industry do the speakers most likely work in?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Ở KHU VỰC CHÂU Á THÁI BÌNH DƯƠNG</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Gizem and Hector, I'm very pleased with the sales of our brands of cakes, pies, and cookies this past holiday season. Any thoughts on what we should be concentrating on going forward?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Gizem và Hector, tôi rất hài lòng với doanh số bán hàng của các thương hiệu bánh ngọt, bánh nướng và bánh quy của chúng ta trong mùa lễ vừa qua. Các bạn có ý kiến gì về những việc chúng ta nên tập trung thực hiện trong thời gian tới không?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Ở KHU VỰC CHÂU Á THÁI BÌNH DƯƠNG) là đáp án chính xác nhất trả lời cho câu hỏi \"Hai người nói có khả năng cao làm việc trong ngành nào?\".</p>"
           },
           {
             "id": 48,
@@ -5885,14 +5885,14 @@
               "D": "Creating a marketing campaign"
             },
             "answer": "D",
-            "vietnamese_question": "What does the man say a client is interested in doing?",
+            "vietnamese_question": "Người đàn ông nói khách hàng đang quan tâm đến điều gì?",
             "vietnamese_choices": {
               "A": "Mua lại một doanh nghiệp khác",
               "B": "Tìm văn phòng mới",
               "C": "Sửa đề xuất ngân sách",
               "D": "Tạo chiến dịch tiếp thị"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Tạo chiến dịch tiếp thị</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Well, 5' we have a new client in Brazil who's interested in creating a marketing campaign for social media sites. You'd be overseeing the campaign.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"À, chúng ta có một khách hàng mới ở Brazil, họ muốn triển khai một chiến dịch tiếp thị trên các trang mạng xã hội. Bạn sẽ giám sát chiến dịch này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Tạo chiến dịch tiếp thị) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the man say a client is interested in doing?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Tạo chiến dịch tiếp thị</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Well, 5' we have a new client in Brazil who's interested in creating a marketing campaign for social media sites. You'd be overseeing the campaign.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"À, chúng ta có một khách hàng mới ở Brazil, họ muốn triển khai một chiến dịch tiếp thị trên các trang mạng xã hội. Bạn sẽ giám sát chiến dịch này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Tạo chiến dịch tiếp thị) là đáp án chính xác nhất trả lời cho câu hỏi \"Người đàn ông nói khách hàng đang quan tâm đến điều gì?\".</p>"
           },
           {
             "id": 52,
@@ -5905,14 +5905,14 @@
               "D": "Some contact information"
             },
             "answer": "A",
-            "vietnamese_question": "What does the woman ask the man to send?",
+            "vietnamese_question": "Người phụ nữ nhờ người đàn ông gửi gì?",
             "vietnamese_choices": {
               "A": "GIỚI THIỆU DỰ ÁN",
               "B": "Lời mời tham dự sự kiện",
               "C": "Social media Links",
               "D": "Thông tin liên hệ"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>GIỚI THIỆU DỰ ÁN</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Oh, I have experience with that. Why don't you send me a detailed description of the work? That'll give me an idea of how much time this project will take.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Ồ, tôi có kinh nghiệm về việc đó. Sao anh/chị không gửi cho tôi mô tả chi tiết về công việc? Điều đó sẽ giúp tôi hình dung được dự án này sẽ mất bao nhiêu thời gian.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (GIỚI THIỆU DỰ ÁN) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the woman ask the man to send?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>GIỚI THIỆU DỰ ÁN</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Oh, I have experience with that. Why don't you send me a detailed description of the work? That'll give me an idea of how much time this project will take.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Ồ, tôi có kinh nghiệm về việc đó. Sao anh/chị không gửi cho tôi mô tả chi tiết về công việc? Điều đó sẽ giúp tôi hình dung được dự án này sẽ mất bao nhiêu thời gian.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (GIỚI THIỆU DỰ ÁN) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ nhờ người đàn ông gửi gì?\".</p>"
           }
         ],
         "transcript": [
@@ -5983,14 +5983,14 @@
               "D": "Offer a refund"
             },
             "answer": "C",
-            "vietnamese_question": "What does the man say he will do next?",
+            "vietnamese_question": "Người đàn ông nói anh ấy sẽ làm gì tiếp theo?",
             "vietnamese_choices": {
               "A": "Sắp xếp sửa chữa xe ô tô",
               "B": "Đặt mua một số đồ dùng nhà bếp",
               "C": "Mang theo một số món đồ",
               "D": "Đề xuất hoàn tiền"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Mang theo một số món đồ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hey, Koji? We were about to pack van number five for the music festival when we noticed it's got a flat tire.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Này, Koji? Chúng tôi sắp xếp đồ lên xe tải số năm để chuẩn bị cho lễ hội âm nhạc thì phát hiện lốp xe bị xẹp.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Mang theo một số món đồ) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the man say he will do next?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Mang theo một số món đồ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hey, Koji? We were about to pack van number five for the music festival when we noticed it's got a flat tire.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Này, Koji? Chúng tôi sắp xếp đồ lên xe tải số năm để chuẩn bị cho lễ hội âm nhạc thì phát hiện lốp xe bị xẹp.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Mang theo một số món đồ) là đáp án chính xác nhất trả lời cho câu hỏi \"Người đàn ông nói anh ấy sẽ làm gì tiếp theo?\".</p>"
           }
         ],
         "transcript": [
@@ -5998,7 +5998,7 @@
           "<strong>M:</strong> Oh. That's not good.",
           "<strong>W:</strong> We're supposed to get there by eleven to set up lunch for the performers. !s there another van we can take?",
           "<strong>M:</strong> Let me see what's available. We've got a lot of catering jobs today. Ah, yes—we can use van number three. Do you need help loading?",
-          "<strong>W:</strong> Yes, thanks. 5>The food's already in coolers, but everything's in the kitchen with the serving utensils and napkins. It all needs to be brought to the parking area.",
+          "<strong>W:</strong> Yes, thanks. The food's already in coolers, but everything's in the kitchen with the serving utensils and napkins. It all needs to be brought to the parking area.",
           "<strong>M:</strong> All right; I can help with that. Of QHSSMIQ, TXI? Sot Saloll 7A Se Boll SS FHPAE HOS, E-Olojol BaA7t ct AS soe, ef Ob, CHEFZILII2."
         ],
         "vietnamese_transcript": [
@@ -6006,7 +6006,7 @@
           "M: Không tốt rồi.",
           "W: Lẽ ra chúng ta phải đến đó trước mười một giờ để chuẩn bị bữa trưa cho các nghệ sĩ biểu diễn. Có chiếc xe tải nào khác mà chúng ta có thể đi không?",
           "M: Để tôi xem có xe nào còn trống. Hôm nay chúng ta có rất nhiều công việc phục vụ ăn uống. À, vâng – chúng ta có thể dùng xe tải số ba. Anh có cần giúp xếp hàng lên xe không?",
-          "W: Yes, thanks. 5>The food's already in coolers, but everything's in the kitchen with the serving utensils and napkins. It all needs to be brought to the parking area.",
+          "W: Vâng, cảm ơn. Đồ ăn đã để sẵn trong thùng giữ nhiệt rồi, nhưng mọi thứ vẫn ở trong bếp cùng dụng cụ phục vụ và khăn ăn. Tất cả cần được mang ra khu vực đỗ xe.",
           "M: Được rồi; tôi có thể giúp việc đó. Of QHSSMIQ, TXI? Sot Saloll 7A Se Boll SS FHPAE HOS, E-Olojol BaA7t ct AS soe, ef Ob, CHEFZILII2."
         ]
       },
@@ -6025,14 +6025,14 @@
               "D": "To accept a job offer"
             },
             "answer": "C",
-            "vietnamese_question": "Why is the man calling the woman?",
+            "vietnamese_question": "Tại sao người đàn ông gọi cho người phụ nữ?",
             "vietnamese_choices": {
               "A": "Để lên kế hoạch cho một sự kiện của công ty",
               "B": "Để xác nhận thời hạn hoàn thành công việc",
               "C": "Để thảo luận về lộ trình nghề nghiệp",
               "D": "Để chấp nhận lời mời làm việc"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Để thảo luận về lộ trình nghề nghiệp</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thanks for taking my call. As I mentioned in my e-mail, 551m interested in working in your field. But I'm talking to some professionals first so I can find out more about it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn anh/chị đã nhận cuộc gọi của tôi. Như tôi đã đề cập trong email, tôi quan tâm đến việc làm việc trong lĩnh vực của ông. Nhưng trước tiên, tôi đang trao đổi với một số chuyên gia để có thể tìm hiểu thêm về lĩnh vực này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Để thảo luận về lộ trình nghề nghiệp) là đáp án chính xác nhất trả lời cho câu hỏi \"Why is the man calling the woman?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Để thảo luận về lộ trình nghề nghiệp</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thanks for taking my call. As I mentioned in my e-mail, 551m interested in working in your field. But I'm talking to some professionals first so I can find out more about it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn anh/chị đã nhận cuộc gọi của tôi. Như tôi đã đề cập trong email, tôi quan tâm đến việc làm việc trong lĩnh vực của ông. Nhưng trước tiên, tôi đang trao đổi với một số chuyên gia để có thể tìm hiểu thêm về lĩnh vực này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Để thảo luận về lộ trình nghề nghiệp) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người đàn ông gọi cho người phụ nữ?\".</p>"
           },
           {
             "id": 57,
@@ -6065,14 +6065,14 @@
               "D": "Describe a work schedule"
             },
             "answer": "D",
-            "vietnamese_question": "What will the woman most likely do next?",
+            "vietnamese_question": "Người phụ nữ có khả năng cao sẽ làm gì tiếp theo?",
             "vietnamese_choices": {
               "A": "Đàm phán hợp đồng",
               "B": "Giải thích một chính sách của văn phòng",
               "C": "Xem lại sơ yếu lý lịch",
               "D": "Mô tả lịch làm việc"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Mô tả lịch làm việc</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Wow. Is it true that people in the news business work very long hours? So what's your schedule like? tf MS} ORAM A TSLICH. OlmQoAl thSet Aas\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Mô tả lịch làm việc) là đáp án chính xác nhất trả lời cho câu hỏi \"What will the woman most likely do next?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Mô tả lịch làm việc</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Wow. Is it true that people in the news business work very long hours? So what's your schedule like? tf MS} ORAM A TSLICH. OlmQoAl thSet Aas\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Wow. Is it true that people in the news business work very long hours? So what's your schedule like? tf MS} ORAM A TSLICH. OlmQoAl thSet Aas\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Mô tả lịch làm việc) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ có khả năng cao sẽ làm gì tiếp theo?\".</p>"
           }
         ],
         "transcript": [
@@ -6080,14 +6080,14 @@
           "<strong>W:</strong> Happy to help.",
           "<strong>M:</strong> So how did you get your start?",
           "<strong>W:</strong> Oh, my family always subscribed to three newspapers. So I always thought the news was important. At my university, I joined the newspaper and eventually worked my way up to being an editor.",
-          "<strong>M:</strong> Wow. Is it true that people in the news business work very long hours? So what's your schedule like? tf MS} ORAM A TSLICH. OlmQoAl thSet Aas"
+          "<strong>M:</strong> Wow. Is it true that people in the news business work very long hours? So what's your schedule like?"
         ],
         "vietnamese_transcript": [
           "M: Cảm ơn anh/chị đã nhận cuộc gọi của tôi. Như tôi đã đề cập trong email, tôi quan tâm đến việc làm việc trong lĩnh vực của ông. Nhưng trước tiên, tôi đang trao đổi với một số chuyên gia để có thể tìm hiểu thêm về lĩnh vực này.",
           "W: Rất sẵn lòng.",
           "M: Vậy bạn đã bắt đầu như thế nào?",
           "W: Ồ, gia đình tôi luôn đăng ký mua ba tờ báo. Vì vậy, tôi luôn nghĩ rằng tin tức rất quan trọng. Ở trường đại học, tôi tham gia tờ báo của trường và cuối cùng đã thăng tiến lên vị trí biên tập viên.",
-          "M: Wow. Is it true that people in the news business work very long hours? So what's your schedule like? tf MS} ORAM A TSLICH. OlmQoAl thSet Aas"
+          "M: Ồ. Có đúng là người làm trong ngành tin tức phải làm việc rất nhiều giờ không? Vậy lịch trình của cô thế nào?"
         ]
       },
       {
@@ -6117,7 +6117,7 @@
           {
             "id": 60,
             "slide_index": 3060,
-            "question": "Why does the woman say, “they also talked about it last year’?",
+            "question": "Why does the woman say, “they also talked about it last year”?",
             "choices": {
               "A": "To express doubt",
               "B": "To explain a process",
@@ -6125,14 +6125,14 @@
               "D": "To update some information"
             },
             "answer": "A",
-            "vietnamese_question": "Why does the woman say, “they also talked about it last year’?",
+            "vietnamese_question": "Tại sao người phụ nữ nói “năm ngoái họ cũng đã bàn về việc đó rồi”?",
             "vietnamese_choices": {
               "A": "Để bày tỏ sự nghi ngờ",
               "B": "Để giải thích một quy trình",
               "C": "Đưa ra một đề nghị",
               "D": "Để cập nhật một số thông tin"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Để bày tỏ sự nghi ngờ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. ®°lt looks like we're going ahead with it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Karen! 59] Tôi vừa đọc bài viết trên trang web của công ty về vụ sáp nhập dự kiến với Tập đoàn QZ. ®°Có vẻ như chúng ta sẽ tiến hành vụ sáp nhập này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Để bày tỏ sự nghi ngờ) là đáp án chính xác nhất trả lời cho câu hỏi \"Why does the woman say, “they also talked about it last year’?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Để bày tỏ sự nghi ngờ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. ®°lt looks like we're going ahead with it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Karen! 59] Tôi vừa đọc bài viết trên trang web của công ty về vụ sáp nhập dự kiến với Tập đoàn QZ. ®°Có vẻ như chúng ta sẽ tiến hành vụ sáp nhập này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Để bày tỏ sự nghi ngờ) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người phụ nữ nói “năm ngoái họ cũng đã bàn về việc đó rồi”?\".</p>"
           },
           {
             "id": 61,
@@ -6145,14 +6145,14 @@
               "D": "Relocating to another city"
             },
             "answer": "D",
-            "vietnamese_question": "What does the woman want to avoid?",
+            "vietnamese_question": "Người phụ nữ muốn tránh điều gì?",
             "vietnamese_choices": {
               "A": "Thanh toán phí chứng nhận",
               "B": "Đào tạo thêm nhân viên",
               "C": "Nâng cấp một số công nghệ",
               "D": "Chuyển đến thành phố khác"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chuyển đến thành phố khác</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I remember that. But there were a lot of details to work out—like whether our offices would stay in Chicago. § Now it looks like we won't be relocating.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi nhớ điều đó. Nhưng có rất nhiều chi tiết cần giải quyết – chẳng hạn như liệu các văn phòng của chúng ta có tiếp tục ở Chicago hay không. § Bây giờ có vẻ như chúng ta sẽ không chuyển đi nơi khác.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Chuyển đến thành phố khác) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the woman want to avoid?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chuyển đến thành phố khác</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I remember that. But there were a lot of details to work out—like whether our offices would stay in Chicago. § Now it looks like we won't be relocating.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi nhớ điều đó. Nhưng có rất nhiều chi tiết cần giải quyết – chẳng hạn như liệu các văn phòng của chúng ta có tiếp tục ở Chicago hay không. § Bây giờ có vẻ như chúng ta sẽ không chuyển đi nơi khác.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Chuyển đến thành phố khác) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ muốn tránh điều gì?\".</p>"
           }
         ],
         "transcript": [
@@ -6183,14 +6183,14 @@
               "D": "Clients"
             },
             "answer": "C",
-            "vietnamese_question": "Who is a gift for?",
+            "vietnamese_question": "Món quà đó dành cho ai?",
             "vietnamese_choices": {
               "A": "NTT",
               "B": "Tình nguyện viên",
               "C": "Nhân Viên&amp;nbsp;",
               "D": "Máy khách"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Nhân Viên&amp;nbsp;</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thanks for calling Customized Concepts. How can I help you?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn quý khách đã gọi đến Customized Concepts. Tôi có thể giúp gì cho quý vị?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Nhân Viên&amp;nbsp;) là đáp án chính xác nhất trả lời cho câu hỏi \"Who is a gift for?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Nhân Viên&amp;nbsp;</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thanks for calling Customized Concepts. How can I help you?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn quý khách đã gọi đến Customized Concepts. Tôi có thể giúp gì cho quý vị?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Nhân Viên&amp;nbsp;) là đáp án chính xác nhất trả lời cho câu hỏi \"Món quà đó dành cho ai?\".</p>"
           },
           {
             "id": 63,
@@ -6223,14 +6223,14 @@
               "D": "An account number"
             },
             "answer": "A",
-            "vietnamese_question": "What is the woman going to send to the man?",
+            "vietnamese_question": "Người phụ nữ sẽ gửi gì cho người đàn ông?",
             "vietnamese_choices": {
               "A": "Tệp đồ họa",
               "B": "Danh sách tên",
               "C": "Địa chỉ giao hàng",
               "D": "Số tài khoản"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tệp đồ họa</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes. ®4You'll just need to send me the graphic file.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Tệp đồ họa) là đáp án chính xác nhất trả lời cho câu hỏi \"What is the woman going to send to the man?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tệp đồ họa</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes. ®4You'll just need to send me the graphic file.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yes. ®4You'll just need to send me the graphic file.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Tệp đồ họa) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ sẽ gửi gì cho người đàn ông?\".</p>"
           }
         ],
         "transcript": [
@@ -6271,14 +6271,14 @@
               "D": "Pencil drawings"
             },
             "answer": "D",
-            "vietnamese_question": "What type of art will be displayed in an exhibit?",
+            "vietnamese_question": "Loại hình nghệ thuật nào sẽ được trưng bày tại triển lãm?",
             "vietnamese_choices": {
               "A": "Tác phẩm điêu khắc bằng đất sét",
               "B": "Tranh sơn dầu",
               "C": "Ảnh đen trắng",
               "D": "Tranh vẽ bằng bút chì"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Tranh vẽ bằng bút chì</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Tranh vẽ bằng bút chì) là đáp án chính xác nhất trả lời cho câu hỏi \"What type of art will be displayed in an exhibit?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Tranh vẽ bằng bút chì</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Tranh vẽ bằng bút chì) là đáp án chính xác nhất trả lời cho câu hỏi \"Loại hình nghệ thuật nào sẽ được trưng bày tại triển lãm?\".</p>"
           },
           {
             "id": 66,
@@ -6298,7 +6298,7 @@
               "C": "biển nổi sóng dữ dội",
               "D": "lúc này, bây giờ"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>biển nổi sóng dữ dội</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (biển nổi sóng dữ dội) là đáp án chính xác nhất trả lời cho câu hỏi \"Hãy quan sát hình minh họa. Tác phẩm nghệ thuật nào sẽ không còn được đưa vào?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>biển nổi sóng dữ dội</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (biển nổi sóng dữ dội) là đáp án chính xác nhất trả lời cho câu hỏi \"Hãy quan sát hình minh họa. Tác phẩm nghệ thuật nào sẽ không còn được đưa vào?\".</p>"
           },
           {
             "id": 67,
@@ -6311,14 +6311,14 @@
               "D": "Greet some visitors"
             },
             "answer": "B",
-            "vietnamese_question": "What does the woman say she will do right away?",
+            "vietnamese_question": "Người phụ nữ nói cô ấy sẽ làm gì ngay lập tức?",
             "vietnamese_choices": {
               "A": "Trò chuyện với một nghệ sĩ",
               "B": "Chỉnh sửa bản ghi",
               "C": "Dọn dẹp không gian phòng trưng bày",
               "D": "Chào đón một số vị khách"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Chỉnh sửa bản ghi</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Chỉnh sửa bản ghi) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the woman say she will do right away?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Chỉnh sửa bản ghi</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Chỉnh sửa bản ghi) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ nói cô ấy sẽ làm gì ngay lập tức?\".</p>"
           }
         ],
         "transcript": [
@@ -6329,7 +6329,7 @@
           "<strong>W:</strong> OK, then I'll make that change to the audio-guide recording. I'll do that right away."
         ],
         "vietnamese_transcript": [
-          "W: Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.",
+          "W: Yun à, tôi vừa thu âm xong phần hướng dẫn âm thanh cho các bức vẽ bút chì sẽ xuất hiện trong triển lãm nghệ thuật hiện đại tuần tới. Các tệp sẽ được tải vào thiết bị nghe vào ngày mai.",
           "M1: That's great. But, unfortunately, we have to make one change. ® The drawing by Claudia Hoffman will no longer be in the exhibit. There was a scheduling mix-up, and it was promised to another museum starting next week.",
           "W: Ồ, thật đáng tiếc. Đó là một trong những món đồ yêu thích của tôi. Bạn có định đặt thứ gì đó vào chỗ của nó không?",
           "M2: Không. Chúng ta sẽ chỉ gỡ bỏ nó.",
@@ -6393,14 +6393,14 @@
               "D": "Power capacity"
             },
             "answer": "A",
-            "vietnamese_question": "What does the man suggest focusing on?",
+            "vietnamese_question": "Người đàn ông gợi ý nên tập trung vào điều gì?",
             "vietnamese_choices": {
-              "A": "Work opportunities",
-              "B": "Wind turbine costs",
+              "A": "Cơ hội việc làm",
+              "B": "Chi phí tua-bin gió",
               "C": "Vấn đề về chuỗi cung ứng",
               "D": "CÔNG SUẤT ĐIỆN"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Work opportunities</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I'm glad we were assigned to cover the press conference earlier today. I counted seven other major media networks there, in addition to ours.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi rất vui vì chúng ta đã được giao nhiệm vụ đưa tin về buổi họp báo diễn ra vào đầu ngày hôm nay. Ngoài mạng lưới truyền thông của chúng ta, tôi còn đếm được bảy mạng lưới truyền thông lớn khác có mặt ở đó.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Work opportunities) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the man suggest focusing on?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Cơ hội việc làm</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I'm glad we were assigned to cover the press conference earlier today. I counted seven other major media networks there, in addition to ours.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi rất vui vì chúng ta đã được giao nhiệm vụ đưa tin về buổi họp báo diễn ra vào đầu ngày hôm nay. Ngoài mạng lưới truyền thông của chúng ta, tôi còn đếm được bảy mạng lưới truyền thông lớn khác có mặt ở đó.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Cơ hội việc làm) là đáp án chính xác nhất trả lời cho câu hỏi \"Người đàn ông gợi ý nên tập trung vào điều gì?\".</p>"
           }
         ],
         "transcript": [
@@ -6573,14 +6573,16 @@
           }
         ],
         "transcript": [
-          "<strong>M:</strong> Hi. I'm here to schedule some personal training sessions. w-Br OK. >What are your fitness goals?",
+          "<strong>M:</strong> Hi. I'm here to schedule some personal training sessions.",
+          "<strong>W:</strong> OK. What are your fitness goals?",
           "<strong>M:</strong> 1' like to lift weights and build strength.",
           "<strong>W:</strong> I can work with you on that. Are you currently a member here?",
           "<strong>M:</strong> No, I'll also need to sign up fora membership. saw online that you're running a special for new members—fifty percent off the first month's membership. Can I sign up for that?",
-          "<strong>W:</strong> Absolutely. 9' But before I get you signed up, let me show you around our facility. i SHastl2. PT WAS Bea Rola. oO U, BE SH} PH? of Mle Stes 248 72a Aol2. Of Al7t SSE S + Vole, Sal OZ SHOAL?"
+          "<strong>W:</strong> Absolutely. But before I get you signed up, let me show you around our facility."
         ],
         "vietnamese_transcript": [
           "M: Xin chào. Tôi đến đây để sắp xếp một số buổi huấn luyện cá nhân. W-Anh OK. Mục tiêu sức khỏe của bạn là gì?",
+          "W: Được rồi. Mục tiêu tập luyện của anh là gì?",
           "M: Tôi muốn tập nâng tạ và phát triển sức mạnh.",
           "W: Tôi có thể hỗ trợ bạn trong việc đó. Bạn đã là thành viên ở đây chưa?",
           "M: Chưa, tôi cũng sẽ cần đăng ký làm thành viên. Tôi thấy trên mạng rằng bạn đang thực hiện chương trình đặc biệt dành cho thành viên mới- giảm giá 50% cho thành viên tháng đầu tiên. Tôi có thể đăng ký cái đó không?",
@@ -6971,7 +6973,7 @@
         "transcript": [
           "<strong>M1:</strong> As director, I'm delighted to welcome you to the Redmond Aquatic Institute. We're happy you'll be producing content for our Web site. w-Br 5m looking forward to writing about Redmond's initiatives in marine biology.",
           "<strong>M1:</strong> Yes, the more articles the public can read about threats to aquatic ecosystems, the better. 5' Public awareness will help us get funding to meet our aim of preserving these ecosystems. This is Roberto. He's working on our mangrove research project, which is the first one you'll cover.",
-          "<strong>M2:</strong> It's an interesting project. And 52what's exciting is that we've started using drones to photograph the area with the mangroves. So we have some great images you could use. at @sPORA ESE $y sol OA AS SSBC,"
+          "<strong>M2:</strong> It's an interesting project. And what's exciting is that we've started using drones to photograph the area with the mangroves. So we have some great images you could use."
         ],
         "vietnamese_transcript": [
           "M1: Với tư cách là giám đốc, tôi rất vui mừng được chào đón bạn đến với Viện Thủy sản Redmond. Chúng tôi rất vui vì bạn sẽ sản xuất nội dung cho trang Web của chúng tôi. w-Br 5°1 tôi mong muốn được viết về những sáng kiến ​​của Redmond trong sinh học biển.",
@@ -7452,7 +7454,7 @@
           "<strong>W:</strong> Great. Let me ring that up for you.",
           "<strong>M:</strong> By the way, I'd like to order breakfast for my team tomorrow morning. Can 1 place that order ahead of time?",
           "<strong>W:</strong> Sure. Would you like to do that now?",
-          "<strong>M:</strong> No, I'll call you later today when ( know what everyone wants. Thanks for the information. cf OHSS, eH AD] ApASt2 Of OH R/O FQ, Of Ul, SSARILICH. SUH] Pry WHOA? 'at OF, OLLI, SEXIDE EZ-FHAI FEETE Vol2., #0. Wesiia2."
+          "<strong>M:</strong> No, I'll call you later today when I know what everyone wants. Thanks for the information."
         ],
         "vietnamese_transcript": [
           "M: Xin chào, ©8, tôi muốn một cốc cà phê đen cỡ lớn và một chiếc bánh sừng bò trứng và phô mai. v-Tôi chắc chắn. Đó sẽ là tám đô la. Bạn có phải là khách hàng ưa thích của Shelby không?",

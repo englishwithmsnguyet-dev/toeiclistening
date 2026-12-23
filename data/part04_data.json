@@ -2468,14 +2468,14 @@
               "D": "A building management office"
             },
             "answer": "D",
-            "vietnamese_question": "Who has recorded the message?",
+            "vietnamese_question": "Ai là người đã ghi âm lời nhắn này?",
             "vietnamese_choices": {
               "A": "Văn phòng thị trưởng thành phố",
               "B": "phòng duy tu bảo dưỡng",
               "C": "Một đại lý ô tô",
               "D": "Văn phòng quản lý tòa nhà"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Văn phòng quản lý tòa nhà</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Văn phòng quản lý tòa nhà) là đáp án chính xác nhất trả lời cho câu hỏi \"Who has recorded the message?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Văn phòng quản lý tòa nhà</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Văn phòng quản lý tòa nhà) là đáp án chính xác nhất trả lời cho câu hỏi \"Ai là người đã ghi âm lời nhắn này?\".</p>"
           },
           {
             "id": 72,
@@ -2495,7 +2495,7 @@
               "C": "Sử dụng lối vào khác",
               "D": "Tham gia cuộc họp"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Di chuyển xe của họ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Di chuyển xe của họ) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nghe được yêu cầu làm gì?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Di chuyển xe của họ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Di chuyển xe của họ) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nghe được yêu cầu làm gì?\".</p>"
           },
           {
             "id": 73,
@@ -2508,21 +2508,21 @@
               "D": "A coupon"
             },
             "answer": "C",
-            "vietnamese_question": "What does the speaker say was mailed last week?",
+            "vietnamese_question": "Người nói cho biết thứ gì đã được gửi qua bưu điện tuần trước?",
             "vietnamese_choices": {
               "A": "Lá phiếu bầu cử",
               "B": "Kế hoạch bảo trì",
               "C": "Amap",
               "D": "Một phiếu giảm giá"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Amap</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Amap) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the speaker say was mailed last week?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Amap</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. Al...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Amap) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói cho biết thứ gì đã được gửi qua bưu điện tuần trước?\".</p>"
           }
         ],
         "transcript": [
           "<strong>M:</strong> You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. All Cranbury residents should move their vehicles from their designated parking spots before eight a.m. on Monday. Any vehicle still in its spot after eight a.m. will be towed at the owner's expense. A map of alternate parking sites was mailed to residents last week and is also posted in the building lobby."
         ],
         "vietnamese_transcript": [
-          "M: You have reached the information line for the Cranbury Apartments management office. On Monday, April twelfth, maintenance work will begin to repave the entire parking area adjacent to our building's main entrance. All Cranbury residents should move their vehicles from their designated parking spots before eight a.m. on Monday. Any vehicle still in its spot after eight a.m. will be towed at the owner's expense. A map of alternate parking sites was mailed to residents last week and is also posted in the building lobby."
+          "M: Bạn đã gọi đến đường dây thông tin của văn phòng quản lý chung cư Cranbury. Vào thứ Hai ngày 12 tháng 4, công tác bảo trì sẽ bắt đầu trải lại mặt nhựa toàn bộ khu vực đỗ xe ngay cạnh lối vào chính của tòa nhà. Tất cả cư dân Cranbury nên di dời xe khỏi vị trí đỗ được chỉ định trước 8 giờ sáng thứ Hai. Mọi phương tiện còn lại sau 8 giờ sáng sẽ bị kéo đi và chủ xe tự chịu chi phí. Bản đồ các bãi đỗ xe thay thế đã được gửi qua bưu điện cho cư dân tuần trước và cũng được dán tại sảnh tòa nhà."
         ]
       },
       {
@@ -2540,14 +2540,14 @@
               "D": "Kitchen renovations"
             },
             "answer": "C",
-            "vietnamese_question": "What is the topic of the episode?",
+            "vietnamese_question": "Chủ đề của tập chương trình là gì?",
             "vietnamese_choices": {
               "A": "Thiết kế cảnh quan vườn",
-              "B": "Window installation",
+              "B": "Lắp đặt cửa sổ",
               "C": "Bảo trì mái nhà",
               "D": "Cải tạo nhà bếp"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Bảo trì mái nhà</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Bảo trì mái nhà) là đáp án chính xác nhất trả lời cho câu hỏi \"What is the topic of the episode?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Bảo trì mái nhà</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Welcome to Your House Works. On today’s episode, we'll go over how you can maintain and make minor repairs to the roof of your home. The first thing to do is to invest in a few special tools, like a t...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Trong tập hôm nay, chúng ta sẽ tìm hiểu cách bảo dưỡng và sửa chữa nhỏ phần mái nhà...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Bảo trì mái nhà) là đáp án chính xác nhất trả lời cho câu hỏi \"Chủ đề của tập chương trình là gì?\".</p>"
           },
           {
             "id": 75,
@@ -2560,14 +2560,14 @@
               "D": "They can be easily stored."
             },
             "answer": "B",
-            "vietnamese_question": "What does the speaker emphasize about some tools?",
+            "vietnamese_question": "Người nói nhấn mạnh điều gì về một vài dụng cụ?",
             "vietnamese_choices": {
               "A": "Cần vệ sinh các bộ phận này thường xuyên.",
               "B": "Chúng phải có chất lượng cao.",
               "C": "Chúng mới được phát minh gần đây.",
               "D": "Có thể dễ dàng cất giữ."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Chúng phải có chất lượng cao.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Chúng phải có chất lượng cao.) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the speaker emphasize about some tools?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Chúng phải có chất lượng cao.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Welcome to Your House Works. On today’s episode, we'll go over how you can maintain and make minor repairs to the roof of your home. The first thing to do is to invest in a few special tools, like a t...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Trong tập hôm nay, chúng ta sẽ tìm hiểu cách bảo dưỡng và sửa chữa nhỏ phần mái nhà...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Chúng phải có chất lượng cao.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói nhấn mạnh điều gì về một vài dụng cụ?\".</p>"
           },
           {
             "id": 76,
@@ -2580,21 +2580,21 @@
               "D": "Draining some water"
             },
             "answer": "C",
-            "vietnamese_question": "What does the speaker recommend doing every year?",
+            "vietnamese_question": "Người nói khuyên nên làm gì mỗi năm?",
             "vietnamese_choices": {
               "A": "Xử lý một số loại gỗ",
               "B": "Tham khảo ý kiến thợ điện",
               "C": "Chụp vài bức ảnh",
               "D": "Xả bớt nước"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Chụp vài bức ảnh</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Chụp vài bức ảnh) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the speaker recommend doing every year?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Chụp vài bức ảnh</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Welcome to Your House Works. On today’s episode, we'll go over how you can maintain and make minor repairs to the roof of your home. The first thing to do is to invest in a few special tools, like a t...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Trong tập hôm nay, chúng ta sẽ tìm hiểu cách bảo dưỡng và sửa chữa nhỏ phần mái nhà...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Chụp vài bức ảnh) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói khuyên nên làm gì mỗi năm?\".</p>"
           }
         ],
         "transcript": [
-          "<strong>W:</strong> "
+          "<strong>W:</strong> Welcome to Your House Works. On today’s episode, we'll go over how you can maintain and make minor repairs to the roof of your home. The first thing to do is to invest in a few special tools, like a trowel and crowbar. It’s important to choose some that are high quality because you'll use them for many years. With your trowel and some roof cement, you can seal any cracks or chips. The crowbar will help you remove loose shingles that you can then replace. Now, 76| highly recommend you take photos of your roof every year so that you can track its overall condition."
         ],
         "vietnamese_transcript": [
-          "W: "
+          "W: Chào mừng đến với chương trình Your House Works. Trong tập hôm nay, chúng ta sẽ tìm hiểu cách bạn có thể bảo dưỡng và tự sửa chữa nhỏ phần mái nhà của mình. Điều đầu tiên cần làm là đầu tư vào vài dụng cụ chuyên dụng như bay và xà beng. Điều quan trọng là hãy chọn loại chất lượng cao vì bạn sẽ dùng chúng trong nhiều năm. Với chiếc bay và ít keo trám mái, bạn có thể bịt kín mọi vết nứt hay sứt mẻ. Chiếc xà beng sẽ giúp bạn tháo những tấm ngói bị lỏng để thay thế. Ngoài ra, tôi rất khuyên bạn nên chụp ảnh mái nhà mỗi năm để theo dõi tình trạng tổng thể của nó."
         ]
       },
       {
@@ -2619,7 +2619,7 @@
               "C": "Nhân viên bán hàng",
               "D": "Một giáo sư."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một hướng dẫn viên du lịch</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Một hướng dẫn viên du lịch) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói rất có thể là ai?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một hướng dẫn viên du lịch</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Một hướng dẫn viên du lịch) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói rất có thể là ai?\".</p>"
           },
           {
             "id": 78,
@@ -2632,14 +2632,14 @@
               "D": "A park will close."
             },
             "answer": "A",
-            "vietnamese_question": "What will happen at two o'clock?",
+            "vietnamese_question": "Điều gì sẽ diễn ra vào lúc hai giờ?",
             "vietnamese_choices": {
               "A": "Một bài giảng sẽ bắt đầu.",
               "B": "Sẽ có một buổi trình diễn.",
               "C": "Sẽ có một buổi phỏng vấn.",
               "D": "Một công viên sẽ đóng cửa."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Một bài giảng sẽ bắt đầu.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Một bài giảng sẽ bắt đầu.) là đáp án chính xác nhất trả lời cho câu hỏi \"What will happen at two o'clock?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Một bài giảng sẽ bắt đầu.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Một bài giảng sẽ bắt đầu.) là đáp án chính xác nhất trả lời cho câu hỏi \"Điều gì sẽ diễn ra vào lúc hai giờ?\".</p>"
           },
           {
             "id": 79,
@@ -2652,21 +2652,21 @@
               "D": "A magazine"
             },
             "answer": "C",
-            "vietnamese_question": "What is Orchid Caretakers?",
+            "vietnamese_question": "Orchid Caretakers là gì?",
             "vietnamese_choices": {
               "A": "Một quyển sách...",
               "B": "Một album",
               "C": "Một bộ phim",
               "D": "Tạp chí"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Một bộ phim</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Một bộ phim) là đáp án chính xác nhất trả lời cho câu hỏi \"What is Orchid Caretakers?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Một bộ phim</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Một bộ phim) là đáp án chính xác nhất trả lời cho câu hỏi \"Orchid Caretakers là gì?\".</p>"
           }
         ],
         "transcript": [
-          "<strong>W:</strong> w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the beginning of the tour, 78world-renowned botanist Samantha Hughes will be giving a lecture on the care of flowering orchid plants at two o'clock in the community room. I recommend attending. 7? Samantha's work has also been featured in a documentary film called Orchid Caretakers, which you can purchase through the conservatory's online gift shop. I watched it recently and learned many new things about the orchid species we have right here at the conservatory."
+          "<strong>W:</strong> Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the beginning of the tour, world-renowned botanist Samantha Hughes will be giving a lecture on the care of flowering orchid plants at two o'clock in the community room. I recommend attending. Samantha's work has also been featured in a documentary film called Orchid Caretakers, which you can purchase through the conservatory's online gift shop. I watched it recently and learned many new things about the orchid species we have right here at the conservatory."
         ],
         "vietnamese_transcript": [
-          "W: w-Br 7?Thanks again for joining me on today's tour of the beautiful Wallingford Conservatory. I hope you enjoyed seeing and learning about the many species of plants and flowers we care for here. As I mentioned at the beginning of the tour, 78world-renowned botanist Samantha Hughes will be giving a lecture on the care of flowering orchid plants at two o'clock in the community room. I recommend attending. 7? Samantha's work has also been featured in a documentary film called Orchid Caretakers, which you can purchase through the conservatory's online gift shop. I watched it recently and learned many new things about the orchid species we have right here at the conservatory."
+          "W: Cảm ơn mọi người đã tham gia cùng tôi trong chuyến tham quan nhà kính Wallingford tuyệt đẹp hôm nay. Tôi hy vọng bạn đã tận hưởng việc ngắm nhìn và tìm hiểu nhiều loài cây hoa chúng tôi chăm sóc tại đây. Như tôi đã đề cập đầu buổi, nhà thực vật học nổi tiếng thế giới Samantha Hughes sẽ có buổi thuyết trình về cách chăm sóc hoa lan vào lúc hai giờ tại phòng sinh hoạt cộng đồng. Tôi khuyên các bạn nên tham dự. Công trình của Samantha cũng được giới thiệu trong bộ phim tài liệu mang tên Orchid Caretakers, bạn có thể mua qua cửa hàng quà tặng trực tuyến của nhà kính. Tôi mới xem gần đây và học được nhiều điều mới về các loài lan ngay tại đây."
         ]
       },
       {
@@ -2684,14 +2684,14 @@
               "D": "An awards ceremony"
             },
             "answer": "A",
-            "vietnamese_question": "What event is taking place?",
+            "vietnamese_question": "Sự kiện nào đang diễn ra?",
             "vietnamese_choices": {
               "A": "Buổi hòa nhạc gây quỹ",
               "B": "Một cuộc thi thể thao",
               "C": "Buổi diễn tập vở kịch",
               "D": "Một lễ trao giải"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Buổi hòa nhạc gây quỹ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Buổi hòa nhạc gây quỹ) là đáp án chính xác nhất trả lời cho câu hỏi \"What event is taking place?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Buổi hòa nhạc gây quỹ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Buổi hòa nhạc gây quỹ) là đáp án chính xác nhất trả lời cho câu hỏi \"Sự kiện nào đang diễn ra?\".</p>"
           },
           {
             "id": 81,
@@ -2704,14 +2704,14 @@
               "D": "Sponsor a team"
             },
             "answer": "B",
-            "vietnamese_question": "What does the organization plan to do?",
+            "vietnamese_question": "Tổ chức này dự định làm gì?",
             "vietnamese_choices": {
               "A": "Thay đổi chính sách",
               "B": "Sửa chữa một tòa nhà",
               "C": "Chọn người chiến thắng",
               "D": "Tài trợ cho một đội"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Sửa chữa một tòa nhà</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Sửa chữa một tòa nhà) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the organization plan to do?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Sửa chữa một tòa nhà</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Sửa chữa một tòa nhà) là đáp án chính xác nhất trả lời cho câu hỏi \"Tổ chức này dự định làm gì?\".</p>"
           },
           {
             "id": 82,
@@ -2731,7 +2731,7 @@
               "C": "Mua đồ giải khát",
               "D": "Quyên góp quần áo"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Mua đồ giải khát</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Mua đồ giải khát) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói khuyến khích người nghe làm gì?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Mua đồ giải khát</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"® Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, ®our facilities have been in need of some repairs for quite a while. So far, we've raised 5,...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Mua đồ giải khát) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói khuyến khích người nghe làm gì?\".</p>"
           }
         ],
         "transcript": [
@@ -2756,14 +2756,14 @@
               "D": "Professional networking"
             },
             "answer": "A",
-            "vietnamese_question": "What is the topic of the workshop?",
+            "vietnamese_question": "Chủ đề của buổi hội thảo là gì?",
             "vietnamese_choices": {
               "A": "Quản lý được thời gian",
               "B": "Kỹ năng thuyết trình",
               "C": "Kỹ năng lãnh đạo(*)",
               "D": "Mạng lưới quan hệ nghề nghiệp"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Quản lý được thời gian</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thank you all for attending today's workshop. Erina Kimura and I will be conducting the session, and we'll be focusing on using time efficiently as a business owner. Planning and spending your time wisely is a key fac...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn tất cả các bạn đã tham dự buổi hội thảo hôm nay. Erina Kimura và tôi sẽ điều hành buổi đào tạo này, và chúng tôi sẽ tập trung vào việc sử dụng thời gian một cách hiệu quả với tư cách là chủ doanh nghiệp. Lập kế hoạch và sử dụng thời gian một cách khôn ngoan là một yếu tố quan trọng...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Quản lý được thời gian) là đáp án chính xác nhất trả lời cho câu hỏi \"What is the topic of the workshop?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Quản lý được thời gian</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thank you all for attending today's workshop. Erina Kimura and I will be conducting the session, and we'll be focusing on using time efficiently as a business owner. Planning and spending your time wisely is a key fac...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn tất cả các bạn đã tham dự buổi hội thảo hôm nay. Erina Kimura và tôi sẽ điều hành buổi đào tạo này, và chúng tôi sẽ tập trung vào việc sử dụng thời gian một cách hiệu quả với tư cách là chủ doanh nghiệp. Lập kế hoạch và sử dụng thời gian một cách khôn ngoan là một yếu tố quan trọng...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Quản lý được thời gian) là đáp án chính xác nhất trả lời cho câu hỏi \"Chủ đề của buổi hội thảo là gì?\".</p>"
           },
           {
             "id": 84,
@@ -2776,14 +2776,14 @@
               "D": "An extra chair should be provided."
             },
             "answer": "B",
-            "vietnamese_question": "What does the speaker imply when he says, “Erina’s at the back of the room”?",
+            "vietnamese_question": "Người nói ngụ ý gì khi nói “Erina đang ở cuối phòng”?",
             "vietnamese_choices": {
               "A": "Một diễn giả khách mời vừa đến.",
               "B": "Có sẵn dịch vụ hỗ trợ.",
               "C": "Người tham dự nên nói rõ ràng và to.",
               "D": "Cần bố trí thêm một chiếc ghế."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Có sẵn dịch vụ hỗ trợ.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thank you all for attending today's workshop. Erina Kimura and I will be conducting the session, and we'll be focusing on using time efficiently as a business owner. Planning and spending your time wisely is a key fac...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn tất cả các bạn đã tham dự buổi hội thảo hôm nay. Erina Kimura và tôi sẽ điều hành buổi đào tạo này, và chúng tôi sẽ tập trung vào việc sử dụng thời gian một cách hiệu quả với tư cách là chủ doanh nghiệp. Lập kế hoạch và sử dụng thời gian một cách khôn ngoan là một yếu tố quan trọng...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Có sẵn dịch vụ hỗ trợ.) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the speaker imply when he says, “Erina’s at the back of the room”?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Có sẵn dịch vụ hỗ trợ.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thank you all for attending today's workshop. Erina Kimura and I will be conducting the session, and we'll be focusing on using time efficiently as a business owner. Planning and spending your time wisely is a key fac...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn tất cả các bạn đã tham dự buổi hội thảo hôm nay. Erina Kimura và tôi sẽ điều hành buổi đào tạo này, và chúng tôi sẽ tập trung vào việc sử dụng thời gian một cách hiệu quả với tư cách là chủ doanh nghiệp. Lập kế hoạch và sử dụng thời gian một cách khôn ngoan là một yếu tố quan trọng...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Có sẵn dịch vụ hỗ trợ.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói ngụ ý gì khi nói “Erina đang ở cuối phòng”?\".</p>"
           },
           {
             "id": 85,
@@ -2828,14 +2828,14 @@
               "D": "Some artwork"
             },
             "answer": "D",
-            "vietnamese_question": "What is a historical site famous for?",
+            "vietnamese_question": "Di tích lịch sử này nổi tiếng vì điều gì?",
             "vietnamese_choices": {
               "A": "Những bức tường phòng thủ của nó",
               "B": "Những cư dân hoàng tộc",
               "C": "Một sự kiện đã xảy ra ở đó",
               "D": "Một số tác phẩm nghệ thuật"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Một số tác phẩm nghệ thuật</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Một số tác phẩm nghệ thuật) là đáp án chính xác nhất trả lời cho câu hỏi \"What is a historical site famous for?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Một số tác phẩm nghệ thuật</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Một số tác phẩm nghệ thuật) là đáp án chính xác nhất trả lời cho câu hỏi \"Di tích lịch sử này nổi tiếng vì điều gì?\".</p>"
           },
           {
             "id": 87,
@@ -2855,7 +2855,7 @@
               "C": "Không có cửa hàng quà tặng.",
               "D": "Một tour du lịch bắt đầu muộn."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Người nghe không được chụp ảnh.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Người nghe không được chụp ảnh.) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người nói lại xin lỗi?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Người nghe không được chụp ảnh.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Người nghe không được chụp ảnh.) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người nói lại xin lỗi?\".</p>"
           },
           {
             "id": 88,
@@ -2875,14 +2875,14 @@
               "C": "Sử dụng một số tay vịn",
               "D": "Nói nhỏ nhẹ"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Sử dụng một số tay vịn</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Sử dụng một số tay vịn) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói yêu cầu người nghe làm gì?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Sử dụng một số tay vịn</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is wh...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Sử dụng một số tay vịn) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói yêu cầu người nghe làm gì?\".</p>"
           }
         ],
         "transcript": [
-          "<strong>W:</strong> w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is what the ruins are most famous for. You can still see intricate details in the artists' pictures of scenes from daily life. Now, to protect the mosaics, a roof has been constructed over the area, and the lights are dim. And 871m sorry, but taking photos is not allowed, as the flash would damage the tiles. As we proceed, please hold on to the handrails on either side. They'll help you stay on the path and protect the ruins around us."
+          "<strong>W:</strong> At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'll notice how vibrant the colors are, even after all these centuries. This is what the ruins are most famous for. You can still see intricate details in the artists' pictures of scenes from daily life. Now, to protect the mosaics, a roof has been constructed over the area, and the lights are dim. And I'm sorry, but taking photos is not allowed, as the flash would damage the tiles. As we proceed, please hold on to the handrails on either side. They'll help you stay on the path and protect the ruins around us."
         ],
         "vietnamese_transcript": [
-          "W: w-Br At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'il notice how vibrant the colors are, even after all these centuries. This is what the ruins are most famous for. You can still see intricate details in the artists' pictures of scenes from daily life. Now, to protect the mosaics, a roof has been constructed over the area, and the lights are dim. And 871m sorry, but taking photos is not allowed, as the flash would damage the tiles. As we proceed, please hold on to the handrails on either side. They'll help you stay on the path and protect the ruins around us."
+          "W: Tại địa điểm này, các nhà khảo cổ đã phát hiện tàn tích của một khu chợ từ thế kỷ thứ năm với những viên gạch khảm nhiều màu trên tường. Bạn sẽ nhận thấy màu sắc vẫn rất rực rỡ dù đã qua bao thế kỷ. Đây là điểm nổi tiếng nhất của di tích này. Bạn vẫn có thể nhìn thấy những chi tiết tinh xảo trong tranh mô tả cảnh sinh hoạt hằng ngày. Để bảo vệ tranh khảm, một mái che đã được dựng lên phía trên và ánh sáng được để dịu nhẹ. Tôi xin lỗi nhưng không được chụp ảnh vì đèn flash sẽ làm hỏng gạch khảm. Khi di chuyển, vui lòng bám vào tay vịn hai bên để đi đúng lối và bảo vệ di tích."
         ]
       },
       {
@@ -2900,19 +2900,19 @@
               "D": "Some audit procedures"
             },
             "answer": "A",
-            "vietnamese_question": "What is the speaker mainly discussing?",
+            "vietnamese_question": "Người nói đang chủ yếu thảo luận về điều gì?",
             "vietnamese_choices": {
               "A": "Một chiến dịch quảng cáo",
               "B": "Mở rộng thị trường",
               "C": "Một số cuộc đàm phán hợp đồng",
               "D": "các quy trình kiểm toán"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Một chiến dịch quảng cáo</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Một chiến dịch quảng cáo) là đáp án chính xác nhất trả lời cho câu hỏi \"What is the speaker mainly discussing?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Một chiến dịch quảng cáo</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Một chiến dịch quảng cáo) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói đang chủ yếu thảo luận về điều gì?\".</p>"
           },
           {
             "id": 90,
             "slide_index": 3090,
-            "question": "What does the speaker imply when he says, “this is a priority’?",
+            "question": "What does the speaker imply when he says, “this is a priority”?",
             "choices": {
               "A": "Overtime pay has been approved.",
               "B": "A deadline must be met.",
@@ -2920,14 +2920,14 @@
               "D": "A supervisor will be observing closely."
             },
             "answer": "B",
-            "vietnamese_question": "What does the speaker imply when he says, “this is a priority’?",
+            "vietnamese_question": "Người nói ngụ ý gì khi nói “đây là một ưu tiên”?",
             "vietnamese_choices": {
               "A": "Khoản thanh toán tiền làm thêm giờ đã được phê duyệt.",
               "B": "Phải tuân thủ thời hạn.",
               "C": "Một khách hàng bày tỏ lo ngại.",
               "D": "Một người giám sát sẽ quan sát kỹ lưỡng."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Phải tuân thủ thời hạn.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Phải tuân thủ thời hạn.) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the speaker imply when he says, “this is a priority’?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Phải tuân thủ thời hạn.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Phải tuân thủ thời hạn.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói ngụ ý gì khi nói “đây là một ưu tiên”?\".</p>"
           },
           {
             "id": 91,
@@ -2947,7 +2947,7 @@
               "C": "Sửa một số bài tập",
               "D": "Hãy nghiên cứu một chút!"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Sửa một số bài tập</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Sửa một số bài tập) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nghe sẽ làm gì tiếp theo?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Sửa một số bài tập</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"®°As you all know, our agency's just won an important contract with Parker Auto Parts Company. °°: We'll be developing two 30-second ads for local radio stations to be released next month and two additional 20-second ...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Sửa một số bài tập) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nghe sẽ làm gì tiếp theo?\".</p>"
           }
         ],
         "transcript": [
@@ -2979,7 +2979,7 @@
               "C": "Tại một cửa hàng tạp hóa",
               "D": "Tại một cửa hàng điện tử"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tại một bệnh viện</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Tại một bệnh viện) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nghe có khả năng làm việc ở đâu nhất?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tại một bệnh viện</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Tại một bệnh viện) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nghe có khả năng làm việc ở đâu nhất?\".</p>"
           },
           {
             "id": 93,
@@ -2992,19 +2992,19 @@
               "D": "To explain a technical process"
             },
             "answer": "B",
-            "vietnamese_question": "What is the main purpose of the talk?",
+            "vietnamese_question": "Mục đích chính của bài nói là gì?",
             "vietnamese_choices": {
               "A": "Để thực hiện yêu cầu:",
               "B": "Để giải quyết các khiếu nại của nhân viên",
               "C": "Để trình bày một lịch trình mới",
               "D": "Để giải thích một quy trình kỹ thuật"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Để giải quyết các khiếu nại của nhân viên</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Để giải quyết các khiếu nại của nhân viên) là đáp án chính xác nhất trả lời cho câu hỏi \"What is the main purpose of the talk?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Để giải quyết các khiếu nại của nhân viên</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Để giải quyết các khiếu nại của nhân viên) là đáp án chính xác nhất trả lời cho câu hỏi \"Mục đích chính của bài nói là gì?\".</p>"
           },
           {
             "id": 94,
             "slide_index": 3094,
-            "question": "What does the speaker imply when she says, “That will require management approval’?",
+            "question": "What does the speaker imply when she says, “That will require management approval”?",
             "choices": {
               "A": "A process has not been followed.",
               "B": "The listeners may be asked to work extra shifts.",
@@ -3012,14 +3012,14 @@
               "D": "A change will not be immediate."
             },
             "answer": "D",
-            "vietnamese_question": "What does the speaker imply when she says, “That will require management approval’?",
+            "vietnamese_question": "Người nói ngụ ý gì khi nói “Điều đó sẽ cần ban quản lý phê duyệt”?",
             "vietnamese_choices": {
               "A": "Một quy trình đã không được tuân thủ.",
               "B": "Người nghe có thể được yêu cầu làm thêm ca.",
               "C": "Người nghe nên liên hệ với người quản lý.",
               "D": "Sự thay đổi sẽ không diễn ra ngay lập tức."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Sự thay đổi sẽ không diễn ra ngay lập tức.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Sự thay đổi sẽ không diễn ra ngay lập tức.) là đáp án chính xác nhất trả lời cho câu hỏi \"What does the speaker imply when she says, “That will require management approval’?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Sự thay đổi sẽ không diễn ra ngay lập tức.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"°?Excuse me, nurses. Your attention please. 83\\'ve been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have sa...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Sự thay đổi sẽ không diễn ra ngay lập tức.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người nói ngụ ý gì khi nói “Điều đó sẽ cần ban quản lý phê duyệt”?\".</p>"
           }
         ],
         "transcript": [
@@ -3118,14 +3118,14 @@
               "D": "Which flowers need more sun"
             },
             "answer": "C",
-            "vietnamese_question": "What is the topic of today’s lecture?",
+            "vietnamese_question": "Chủ đề của bài giảng hôm nay là gì?",
             "vietnamese_choices": {
-              "A": "When to harvest crops",
-              "B": "Where to plant trees",
+              "A": "Khi nào nên thu hoạch mùa màng",
+              "B": "Nơi trồng cây xanh",
               "C": "Cách trồng rau",
               "D": "Hoa nào cần nhiều nắng"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Cách trồng rau</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°Thanks, everyone, for attending today's free public lecture, sponsored by the Springfield Farmers' Association. So, we've received lots of requests for information on growing a vegetable garden. People want to know h...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"° Cảm ơn mọi người đã tham dự buổi diễn thuyết công cộng miễn phí ngày hôm nay, do Hiệp hội Nông dân Springfield tài trợ. Vì vậy, chúng tôi đã nhận được rất nhiều yêu cầu cung cấp thông tin về cách trồng vườn rau. Mọi người muốn biết h...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Cách trồng rau) là đáp án chính xác nhất trả lời cho câu hỏi \"What is the topic of today’s lecture?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Cách trồng rau</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"°Thanks, everyone, for attending today's free public lecture, sponsored by the Springfield Farmers' Association. So, we've received lots of requests for information on growing a vegetable garden. People want to know h...\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"° Cảm ơn mọi người đã tham dự buổi diễn thuyết công cộng miễn phí ngày hôm nay, do Hiệp hội Nông dân Springfield tài trợ. Vì vậy, chúng tôi đã nhận được rất nhiều yêu cầu cung cấp thông tin về cách trồng vườn rau. Mọi người muốn biết h...\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Cách trồng rau) là đáp án chính xác nhất trả lời cho câu hỏi \"Chủ đề của bài giảng hôm nay là gì?\".</p>"
           },
           {
             "id": 99,
@@ -3394,7 +3394,7 @@
           }
         ],
         "transcript": [
-          "<strong>M:</strong> Welcome all to this week's training in our series of patient care programs. Our physical therapy center is known for the excellent care we provide to our patients, and that's because of you, our staff. The training today will be about ways to engage the patients who reside in our facility through playing games. 7I've prepared different types of activities for us to try out, including some games that involve mental stimulation as well as physical exercises. But, I have to let you know that today I must leave at noon. Next week we'll try out more of the games. Ol 3 SI} A BIH WSO Of FA OES SSLICt. A"
+          "<strong>M:</strong> Welcome all to this week's training in our series of patient care programs. Our physical therapy center is known for the excellent care we provide to our patients, and that's because of you, our staff. The training today will be about ways to engage the patients who reside in our facility through playing games. I've prepared different types of activities for us to try out, including some games that involve mental stimulation as well as physical exercises. But, I have to let you know that today I must leave at noon. Next week we'll try out more of the games."
         ],
         "vietnamese_transcript": [
           "M: Chào mừng tất cả mọi người đến với buổi đào tạo tuần này về chuỗi chương trình chăm sóc bệnh nhân của chúng tôi. Trung tâm vật lý trị liệu của chúng tôi được biết đến với sự chăm sóc tuyệt vời mà chúng tôi cung cấp cho bệnh nhân của mình và đó là nhờ các bạn, nhân viên của chúng tôi. Khóa đào tạo hôm nay sẽ nói về những cách thu hút bệnh nhân cư trú tại cơ sở của chúng tôi thông qua việc chơi trò chơi. 7®Tôi đã chuẩn bị nhiều loại hoạt động khác nhau để chúng ta thử sức, bao gồm một số trò chơi liên quan đến kích thích tinh thần cũng như các bài tập thể chất. Nhưng tôi phải báo cho bạn biết rằng hôm nay tôi phải đi vào buổi trưa. Tuần tới chúng tôi sẽ thử nhiều trò chơi hơn. Ol 3 SI} A BIH WSO Của FA OES SSLICt. MỘT"
