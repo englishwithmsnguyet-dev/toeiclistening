@@ -11572,7 +11572,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             
             choicesHtml += `
-                <button class="choice-option ${extraClass}" data-key="${key}" data-slide="${q.slide_index}" data-q-slide="${q.slide_index}" style="display: flex; flex-direction: column; align-items: flex-start; padding: 16px 20px; width: 100%; border-radius: 8px !important; margin-bottom: 12px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.03); border: 1px solid var(--border); transition: all 0.2s;">
+                <button class="choice-option ${extraClass}" data-key="${key}" data-slide="${q.slide_index}" data-q-slide="${q.slide_index}" style="display: flex; flex-direction: column; align-items: flex-start; padding: 14px 18px; width: 100%; margin-bottom: 4px;">
                     <div style="display: flex; align-items: center; width: 100%;">
                         <div class="choice-radio-circle" style="width: 24px; height: 24px; margin-right: 16px;"></div>
                         <div class="choice-letter" style="margin-right: 16px; flex-shrink: 0; font-size: 1.15rem; font-weight: 800;">${key}</div>

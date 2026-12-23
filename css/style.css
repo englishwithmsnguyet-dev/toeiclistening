@@ -33,7 +33,7 @@
     --danger-bg: rgba(244, 63, 94, 0.12);
     --danger-border: rgba(244, 63, 94, 0.32);
 
-    --sidebar-width: 318px;
+    --sidebar-width: 332px;
     --radius-lg: 18px;
     --radius-md: 12px;
     --radius-sm: 8px;
@@ -4205,7 +4205,7 @@ body.light-mode .sidebar {
 .nav-item {
     gap: 10px;
     padding: 10px 12px;
-    font-size: 0.8rem;
+    font-size: 0.77rem;
     font-weight: 600 !important;
     letter-spacing: 0.01em;
     border-radius: 10px;
@@ -4332,9 +4332,11 @@ body.light-mode .mascot-img {
     filter: none;
 }
 body:not(.light-mode) .mascot-img {
-    background: rgba(255, 255, 255, 0.92);
-    padding: 4px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    filter: invert(1) brightness(0.92);
+    mix-blend-mode: screen;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
 }
 
 /* Home Dashboard: proper Light & Dark theme support */
@@ -4540,9 +4542,29 @@ body:not(.light-mode) .panel-section-btn-p4[data-section="trabai"] {
     border: 1px solid rgba(255, 255, 255, 0.12) !important;
     box-shadow: 0 18px 40px rgba(30, 27, 75, 0.22) !important;
 }
+.overview-hero-p3 .overview-title,
+.overview-hero-p4 .overview-title {
+    color: #ffffff !important;
+    background: none !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+.overview-hero-p3 .overview-tag,
+.overview-hero-p4 .overview-tag {
+    color: #e0e7ff !important;
+}
+.overview-hero-p3 .stat-info strong,
+.overview-hero-p4 .stat-info strong {
+    color: #ffffff !important;
+}
+.overview-hero-p3 .stat-icon,
+.overview-hero-p4 .stat-icon {
+    color: #c7d2fe !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+}
 .overview-hero-p3 .overview-desc,
 .overview-hero-p4 .overview-desc {
-    color: rgba(241, 245, 249, 0.88) !important;
+    color: rgba(241, 245, 249, 0.9) !important;
 }
 .overview-hero-p3 .stat-info span,
 .overview-hero-p4 .stat-info span {
@@ -4554,6 +4576,11 @@ body:not(.light-mode) .panel-section-btn-p4[data-section="trabai"] {
     border: 1px solid rgba(255, 255, 255, 0.18) !important;
     border-radius: 14px !important;
     backdrop-filter: blur(8px);
+}
+.rules-header span {
+    background: none !important;
+    -webkit-text-fill-color: var(--text-main) !important;
+    color: var(--text-main) !important;
 }
 .rule-card {
     border-radius: 16px !important;
