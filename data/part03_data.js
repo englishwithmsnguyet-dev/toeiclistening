@@ -3774,7 +3774,7 @@ window.part03Data = [
           "D": "Advance payment"
         },
         "answer": "D",
-        "audio": "E26-T01-35-37.mp3",
+        "audio": "E26-T01-35-37-conv.mp3",
         "transcript": [
           "M: Hi. I'm calling to book three tickets for this Thursday's tennis match. Are there any seats left?",
           "W: Just a few! Tickets for Thursday's match have been selling quickly.",
@@ -3806,7 +3806,7 @@ window.part03Data = [
           "D": "It is affecting specialty shops."
         },
         "answer": "D",
-        "audio": "E26-T02-38-40.mp3",
+        "audio": "E26-T02-38-40-conv.mp3",
         "transcript": [
           "M: Back to our podcast with special guest Kimberly Stuart, who's currently advising our city on business development projects. Before the break, we promised to address the decline of shopping downtown.",
           "W: Yes—and it's been the worst at the kind of stores that sell unique items like antiques and jewelry. These items have always been purchased at brick-and-mortar stores but are now being purchased mostly online.",
@@ -3838,7 +3838,7 @@ window.part03Data = [
           "D": "Open another location"
         },
         "answer": "A",
-        "audio": "E26-T02-41-43.mp3",
+        "audio": "E26-T02-41-43-conv.mp3",
         "transcript": [
           "M: Our company has seen a huge spike in sales ever since it launched the rebate program for customers. With the rebate, customers get money back. And they're telling their friends, increasing our sales.",
           "W: Yes. The rebate's been great for our company because now more homeowners have an incentive to install solar panels on their properties, since they're rewarded for the electricity their solar panels produce. But our technicians can't keep up with the high demand.",
@@ -4107,7 +4107,7 @@ window.part03Data = [
           "D": "Weather patterns have shifted."
         },
         "answer": "C",
-        "audio": "E26-T01-56-58.mp3",
+        "audio": "E26-T01-56-58-conv.mp3",
         "transcript": [
           "W: Good morning! Welcome to Jasper Bank.",
           "M1: Thanks for meeting with us to discuss a loan for our business.",
@@ -4141,7 +4141,7 @@ window.part03Data = [
           "D": "Weather conditions were poor."
         },
         "answer": "D",
-        "audio": "E26-T03-62-64.mp3",
+        "audio": "E26-T03-62-64-conv.mp3",
         "transcript": [
           "W: Marco, you'll be restocking the cleaning products this morning, right? While you're doing that, could you also put the updated sale-price labels on the hand soap dispensers? They're on the shelf right above the laundry detergent.",
           "M: No problem—that shouldn't take long. What else can I help with?",
@@ -4175,7 +4175,7 @@ window.part03Data = [
           "D": "Pharmaceuticals"
         },
         "answer": "B",
-        "audio": "E26-T04-38-40.mp3",
+        "audio": "E26-T04-38-40-conv.mp3",
         "transcript": [
           "M: This morning I got an e-mail from Pelicon, a local producer of beauty products. They're interested in purchasing lanolin from us to use in their new line of all-natural makeup.",
           "W: I'm not sure about that. We're a fairly small farm, and we already sell lanolin to another local business. I'm worried that we don't produce enough lanolin to meet the demand of another client. I don't want to expand and take on more wool production.",
@@ -4447,7 +4447,7 @@ window.part03Data = [
           "D": "Sending out invitations"
         },
         "answer": "D",
-        "audio": "E26-T01-38-40.mp3",
+        "audio": "E26-T01-38-40-conv.mp3",
         "transcript": [
           "W: Thanks for agreeing to help me organize the library's annual fund-raising dinner, Klaus. We hope the event brings in enough money to expand our children's book section.",
           "M: What task would you like me to start with?",
@@ -4481,7 +4481,7 @@ window.part03Data = [
           "D": "A more expensive material"
         },
         "answer": "B",
-        "audio": "E26-T02-62-64.mp3",
+        "audio": "E26-T02-62-64-conv.mp3",
         "transcript": [
           "M: I really need this coffee break. My morning meeting with my client was really challenging.",
           "W: What were you discussing?",
@@ -4523,7 +4523,7 @@ window.part03Data = [
           "D": "Help some customers"
         },
         "answer": "C",
-        "audio": "E26-T03-38-40.mp3",
+        "audio": "E26-T03-38-40-conv.mp3",
         "transcript": [
           "W: I talked to Mr. Hoffman this morning, and he said he's decided to start a delivery service for our customers who have a difficult time picking up their prescriptions.",
           "M: That's a good idea. I know a lot of people find it inconvenient to come in person to get their medications. But many of our customers buy other things while they're here.",
@@ -4808,7 +4808,7 @@ window.part03Data = [
           "D": "Offering additional options"
         },
         "answer": "D",
-        "audio": "E26-T01-32-34.mp3",
+        "audio": "E26-T01-32-34-conv.mp3",
         "transcript": [
           "W: Hey, Oliver. Did you see the focus group results for our new spicy cheddar cheese? Everyone really liked it.",
           "M: Yes. It should be a great addition to our company's line of cheeses.",
@@ -4842,7 +4842,7 @@ window.part03Data = [
           "D": "Revise a budget"
         },
         "answer": "B",
-        "audio": "E26-T01-41-43.mp3",
+        "audio": "E26-T01-41-43-conv.mp3",
         "transcript": [
           "W: Hey, Brian and Matteo. I found some great pens to give away at the community festival to promote our business.",
           "M1: Great. Can we put our cleaning service logo on them?",
@@ -4878,7 +4878,7 @@ window.part03Data = [
           "D": "Giving a client an update"
         },
         "answer": "A",
-        "audio": "E26-T01-50-52.mp3",
+        "audio": "E26-T01-50-52-conv.mp3",
         "transcript": [
           "W: Hi, Koji. I think our new video game is nearly ready to be released. Are you aware of any improvements that need to be made before then?",
           "M: Actually, I just finished testing the game this morning. I found a problem in the third stage of the game. There were a few times when my character couldn't move.",
@@ -5163,7 +5163,7 @@ window.part03Data = [
           "D": "Finalize a contract"
         },
         "answer": "B",
-        "audio": "E26-T02-50-52.mp3",
+        "audio": "E26-T02-50-52-conv.mp3",
         "transcript": [
           "M1: Ms. Gao? I'm Hector, and this is my colleague Sergey. Thanks for meeting with us.",
           "W: It's a pleasure to meet you both. How can I help you?",
@@ -5199,7 +5199,7 @@ window.part03Data = [
           "D": "Review some drawings"
         },
         "answer": "D",
-        "audio": "E26-T02-56-58.mp3",
+        "audio": "E26-T02-56-58-conv.mp3",
         "transcript": [
           "M1: Thanks for meeting with us, Ms. Azuma. This is Scott Ajibade, one of our senior project managers.",
           "M2: I admire your work, Ms. Azuma.",
@@ -5237,7 +5237,7 @@ window.part03Data = [
           "D": "Take a vacation"
         },
         "answer": "C",
-        "audio": "E26-T04-41-43.mp3",
+        "audio": "E26-T04-41-43-conv.mp3",
         "transcript": [
           "M: Nisreen? This is Lewis. I heard you're going to be working for our company overseas, in the New Zealand office. What a great opportunity!",
           "W: Yes, thank you. I start next month, and I'm really excited.",
@@ -5523,7 +5523,7 @@ window.part03Data = [
           "D": "She would prefer to park near her apartment."
         },
         "answer": "B",
-        "audio": "E26-T01-53-55.mp3",
+        "audio": "E26-T01-53-55-conv.mp3",
         "transcript": [
           "M: You've reached the maintenance office at Hillview Apartment Complex.",
           "W: Hi. This is Palavi Sen from unit 35B. I'm calling because the new thermostat in my apartment isn't working. It keeps shutting off and turning on randomly, so my apartment is getting cold.",
@@ -5559,7 +5559,7 @@ window.part03Data = [
           "D": "Some information should be verified."
         },
         "answer": "B",
-        "audio": "E26-T01-59-61.mp3",
+        "audio": "E26-T01-59-61-conv.mp3",
         "transcript": [
           "M: Many of our factory workers have expressed interest in upgrading their skills. I'd like to implement a peer-training program, where learners shadow more-experienced employees and observe how they do their jobs.",
           "W: I'm afraid that might become a burden for our long-time employees. They'll have to slow down their work to explain what they're doing.",
@@ -5591,7 +5591,7 @@ window.part03Data = [
           "D": "To create a proposal"
         },
         "answer": "C",
-        "audio": "E26-T01-68-70.mp3",
+        "audio": "E26-T01-68-70-conv.mp3",
         "transcript": [
           "M: Good news! We have finally received the go-ahead for our department's project to install bicycle racks at the train station downtown.",
           "W: At last! So, now we need to decide where to place the racks. How about by the station entrance?",
@@ -5712,7 +5712,7 @@ window.part03Data = [
           "D": "On Thursday at 2:00 P.M."
         },
         "answer": "C",
-        "audio": "E26-T01-62-64.mp3",
+        "audio": "E26-T01-62-64-conv.mp3",
         "transcript": [
           "W: Hi, Suresh. I'm at the airport waiting for my flight. I want to meet with a potential investor while I'm in Chicago. Her name's Marta Gomez. I can send you her contact information.",
           "M: OK. Which day would you prefer to meet with her?",
@@ -5747,7 +5747,7 @@ window.part03Data = [
           "D": "Page 4"
         },
         "answer": "A",
-        "audio": "E26-T01-65-67.mp3",
+        "audio": "E26-T01-65-67-conv.mp3",
         "transcript": [
           "M: Marion, we keep getting calls from people who want to visit the botanical garden but can't find parking information. Isn't it on our Web site?",
           "W: It is, but you have to click on the \"About Us\" page and scroll to the bottom of that page. Maybe people don't see it.",
