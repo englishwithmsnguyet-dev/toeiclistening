@@ -42,8 +42,9 @@
     --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.18), 0 18px 42px rgba(0, 0, 0, 0.26);
     --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 
-    --font-heading: 'Playfair Display', 'Lora', Georgia, serif;
-    --font-family: 'Lora', Georgia, serif;
+    /* Unified cross-browser rounded slab-serif (American Typewriter feel + full Vietnamese) */
+    --font-heading: 'Aleo', 'American Typewriter', Georgia, serif;
+    --font-family: 'Aleo', 'American Typewriter', Georgia, serif;
 
     --gradient-bg: radial-gradient(circle at 0% 0%, rgba(22, 75, 66, 0.45) 0%, transparent 45%),
                    radial-gradient(circle at 100% 100%, rgba(95, 154, 139, 0.16) 0%, transparent 45%),
@@ -5354,4 +5355,30 @@ body:not(.light-mode) .dict-item-play-btn {
 }
 .sidebar.collapsed .sidebar-part-group {
     display: none !important;
+}
+
+/* Ensure unified Aleo slab-serif everywhere while keeping IPA symbols intact */
+.dashboard-hero,
+.dashboard-hero h2,
+.dashboard-hero p,
+.hero-tag,
+.dashboard-card,
+.card-title,
+.card-subtitle-en,
+.card-desc,
+.card-chips .chip,
+.card-part-badge {
+    font-family: var(--font-family) !important;
+}
+.vocab-row-ipa {
+    font-family: 'Lucida Sans Unicode', 'DejaVu Sans', 'Noto Sans', Arial, sans-serif !important;
+}
+.app-header h1 {
+    letter-spacing: 0.03em !important;
+}
+.overview-hero-p3 .overview-title,
+.overview-hero-p4 .overview-title,
+#panel-title,
+.sidebar-brand-title {
+    letter-spacing: -0.01em !important;
 }
