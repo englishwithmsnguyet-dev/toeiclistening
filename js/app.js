@@ -2345,7 +2345,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             
             choicesHtml += `
-                <button class="choice-option ${extraClass}" data-key="${key}" data-slide="${q.slide_index}" data-q-slide="${q.slide_index}" style="display: flex; flex-direction: column; align-items: flex-start; padding: 12px 16px; width: 100%; border-radius: 0px !important;">
+                <button class="choice-option ${extraClass}" data-key="${key}" data-slide="${q.slide_index}" data-q-slide="${q.slide_index}" style="display: flex; flex-direction: column; align-items: flex-start; padding: 12px 16px; width: 100%;">
                     <div style="display: flex; align-items: center; width: 100%;">
                         <div class="choice-radio-circle"></div>
                         <div class="choice-letter" style="margin-right: 12px; flex-shrink: 0;">${key}</div>
@@ -5316,7 +5316,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         ${choicesHtml}
                     </div>
                     <div style="margin-top: 16px; text-align: right;">
-                        <button class="btn btn-primary" id="btn-check-ex-${ex.slide_index}" style="padding: 10px 20px; font-weight: 700; border-radius: 0px !important;" disabled>KIỂM TRA</button>
+                        <button class="btn btn-primary" id="btn-check-ex-${ex.slide_index}" style="padding: 10px 20px; font-weight: 700;" disabled>KIỂM TRA</button>
                     </div>
                     ${renderScriptCardHtml(`ex-${ex.slide_index}`, transcriptHtml, explanationHtml)}
                 `;
@@ -5492,11 +5492,11 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             ${renderScriptCardHtml(`pr-${q.slide_index}`, transcriptHtml, explanationHtml)}
             <div class="quiz-action-row" style="margin-top: 24px; display: flex; justify-content: space-between; align-items: center;">
-                <button class="btn btn-primary" id="quiz-check-btn" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;" disabled>
+                <button class="btn btn-primary" id="quiz-check-btn" style="padding: 12px 24px; font-weight: 700;" disabled>
                     KIỂM TRA
                 </button>
                 <div style="flex:1;"></div>
-                <button class="btn btn-primary" id="quiz-next-btn" style="display: none; padding: 12px 24px; font-weight: 700; border-radius: 0px !important; align-items: center; gap: 6px;">
+                <button class="btn btn-primary" id="quiz-next-btn" style="display: none; padding: 12px 24px; font-weight: 700; align-items: center; gap: 6px;">
                     CÂU TIẾP THEO <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </button>
             </div>
@@ -5620,8 +5620,8 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 36px; line-height: 1.7; max-width: 500px; margin-left: auto; margin-right: auto;">${msg}</p>
             <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                <button class="btn btn-primary" id="btn-quiz-retry" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">LÀM LẠI BÀI TẬP</button>
-                <button class="btn btn-secondary" id="btn-quiz-review" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">XEM LẠI ĐÁP ÁN</button>
+                <button class="btn btn-primary" id="btn-quiz-retry" style="padding: 12px 24px; font-weight: 700;">LÀM LẠI BÀI TẬP</button>
+                <button class="btn btn-secondary" id="btn-quiz-review" style="padding: 12px 24px; font-weight: 700;">XEM LẠI ĐÁP ÁN</button>
             </div>
         `;
         
@@ -6261,8 +6261,8 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 36px; line-height: 1.7; max-width: 500px; margin-left: auto; margin-right: auto;">${msg}</p>
             <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                <button class="btn btn-primary" id="btn-p3-retry" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">LÀM LẠI TOÀN BỘ</button>
-                <button class="btn btn-secondary" id="btn-p3-review" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">XEM LẠI CÁC ĐÁP ÁN</button>
+                <button class="btn btn-primary" id="btn-p3-retry" style="padding: 12px 24px; font-weight: 700;">LÀM LẠI TOÀN BỘ</button>
+                <button class="btn btn-secondary" id="btn-p3-review" style="padding: 12px 24px; font-weight: 700;">XEM LẠI CÁC ĐÁP ÁN</button>
             </div>
         `;
         
@@ -12168,7 +12168,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         ${choicesHtml}
                     </div>
                     <div style="margin-top: 16px; text-align: right;">
-                        <button class="btn btn-primary" id="btn-check-ex-${ex.slide_index}" style="padding: 10px 20px; font-weight: 700; border-radius: 0px !important;" disabled>KIỂM TRA</button>
+                        <button class="btn btn-primary" id="btn-check-ex-${ex.slide_index}" style="padding: 10px 20px; font-weight: 700;" disabled>KIỂM TRA</button>
                     </div>
                     ${renderScriptCardHtml(`ex-${ex.slide_index}`, transcriptHtml, explanationHtml)}
                 `;
@@ -12344,11 +12344,11 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             ${renderScriptCardHtml(`pr-${q.slide_index}`, transcriptHtml, explanationHtml)}
             <div class="quiz-action-row" style="margin-top: 24px; display: flex; justify-content: space-between; align-items: center;">
-                <button class="btn btn-primary" id="quiz-check-btn" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;" disabled>
+                <button class="btn btn-primary" id="quiz-check-btn" style="padding: 12px 24px; font-weight: 700;" disabled>
                     KIỂM TRA
                 </button>
                 <div style="flex:1;"></div>
-                <button class="btn btn-primary" id="quiz-next-btn" style="display: none; padding: 12px 24px; font-weight: 700; border-radius: 0px !important; align-items: center; gap: 6px;">
+                <button class="btn btn-primary" id="quiz-next-btn" style="display: none; padding: 12px 24px; font-weight: 700; align-items: center; gap: 6px;">
                     CÂU TIẾP THEO <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </button>
             </div>
@@ -12472,8 +12472,8 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 36px; line-height: 1.7; max-width: 500px; margin-left: auto; margin-right: auto;">${msg}</p>
             <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                <button class="btn btn-primary" id="btn-quiz-retry" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">LÀM LẠI BÀI TẬP</button>
-                <button class="btn btn-secondary" id="btn-quiz-review" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">XEM LẠI ĐÁP ÁN</button>
+                <button class="btn btn-primary" id="btn-quiz-retry" style="padding: 12px 24px; font-weight: 700;">LÀM LẠI BÀI TẬP</button>
+                <button class="btn btn-secondary" id="btn-quiz-review" style="padding: 12px 24px; font-weight: 700;">XEM LẠI ĐÁP ÁN</button>
             </div>
         `;
         
@@ -13082,8 +13082,8 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
             <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 36px; line-height: 1.7; max-width: 500px; margin-left: auto; margin-right: auto;">${msg}</p>
             <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                <button class="btn btn-primary" id="btn-set-retry" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">LÀM LẠI TOÀN BỘ</button>
-                <button class="btn btn-secondary" id="btn-set-review" style="padding: 12px 24px; font-weight: 700; border-radius: 0px !important;">XEM LẠI CÁC ĐÁP ÁN</button>
+                <button class="btn btn-primary" id="btn-set-retry" style="padding: 12px 24px; font-weight: 700;">LÀM LẠI TOÀN BỘ</button>
+                <button class="btn btn-secondary" id="btn-set-review" style="padding: 12px 24px; font-weight: 700;">XEM LẠI CÁC ĐÁP ÁN</button>
             </div>
         `;
         
