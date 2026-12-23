@@ -7422,9 +7422,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const panelSectionsBarP2 = document.getElementById("panel-sections-bar-p2");
         if (panelSectionsBarP2) panelSectionsBarP2.style.display = sectionId === "overview" ? "none" : "flex";
         if (secTestP2) secTestP2.classList.remove("active");
+        const hasVocabP2 = (section.items || []).some(it => it.type === 'vocab_group' && it.words && it.words.length > 0);
+        const hasExamplesP2 = sectionId !== "overview" && (section.items || []).some(it => it.type === 'example');
         if (secBtnTheoryP2) secBtnTheoryP2.classList.remove("hidden");
-        if (secBtnExamplesP2) secBtnExamplesP2.classList.remove("hidden");
-        if (secBtnVocabularyP2) secBtnVocabularyP2.classList.add("hidden");
+        if (secBtnVocabularyP2) secBtnVocabularyP2.classList.toggle("hidden", !hasVocabP2);
+        if (secBtnExamplesP2) secBtnExamplesP2.classList.toggle("hidden", !hasExamplesP2);
         if (secBtnPracticeP2) secBtnPracticeP2.classList.add("hidden");
         if (secBtnDictationP2) {
             if (sectionId === "overview") {
@@ -7435,10 +7437,15 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         
         renderTheoryP2(section);
+        renderVocabularyP2(section);
         renderExamplesP2(section);
         
         if (targetTab === "dictation" && secBtnDictationP2 && sectionId !== "overview") {
             secBtnDictationP2.click();
+        } else if (targetTab === "vocabulary" && secBtnVocabularyP2 && hasVocabP2) {
+            secBtnVocabularyP2.click();
+        } else if (targetTab === "examples" && secBtnExamplesP2 && hasExamplesP2) {
+            secBtnExamplesP2.click();
         } else if (secBtnTheoryP2) {
             secBtnTheoryP2.click();
         }
@@ -7835,87 +7842,6 @@ document.addEventListener("DOMContentLoaded", () => {
                             </table>
                         </div>
                     `;
-                } else if (item.type === 'vocab_group') {
-                    let wordsHtml = item.words.map(w => `
-                        <div class="p2-vocab-item">
-                            <span class="p2-vocab-en">${w.en}</span>
-                            <span class="p2-vocab-ipa">${w.ipa}</span>
-                            <span class="p2-vocab-vi">: ${w.vi}</span>
-                            <span class="p2-vocab-tts" onclick="playTTS(this.dataset.text, event)" data-text="${w.en.replace(/"/g, '&quot;')}" title="Nghe phát âm">🔊</span>
-                        </div>
-                    `).join('');
-                    
-                    html += `
-                        <div class="p2-vocab-box">
-                            <div class="p2-vocab-box-header">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
-                                TỪ VỰNG TRỌNG TÂM (${item.words.length} TỪ)
-                            </div>
-                            <div class="p2-vocab-list">
-                                ${wordsHtml}
-                            </div>
-                        </div>
-                    `;
-                } else if (item.type === 'example') {
-                    const exId = `p2-ex-${section.id}-${exCounter}`;
-                    const correctAns = item.answer || 'B';
-                    
-                    const trans = (window.part02ExamplesTranslations && window.part02ExamplesTranslations[item.slide_index]) || {};
-                    const qVi = item.vietnamese_question || trans.q_vi || '';
-                    const choicesVi = item.vietnamese_choices || trans.choices_vi || {};
-                    const explain = item.explanation || trans.explain || '';
-                    
-                    const audioHtml = item.audio ? `
-                        <div class="p2-audio-player">
-                            <audio id="audio-${exId}" src="${item.audio}" preload="none"></audio>
-                            <button class="p2-play-btn" onclick="const a=document.getElementById('audio-${exId}'); if(a.paused){a.play(); this.innerHTML='<svg width=\\'18\\' height=\\'18\\' viewBox=\\'0 0 24 24\\' fill=\\'currentColor\\'><path d=\\'M6 19h4V5H6v14zm8-14v14h4V5h-4z\\'/></svg> Tạm dừng';}else{a.pause(); this.innerHTML='<svg width=\\'18\\' height=\\'18\\' viewBox=\\'0 0 24 24\\' fill=\\'currentColor\\'><path d=\\'M8 5v14l11-7z\\'/></svg> Nghe audio ví dụ ${exCounter}';}">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> 
-                                Nghe audio ví dụ ${exCounter}
-                            </button>
-                        </div>
-                    ` : ``;
-                    
-                    let interactiveButtons = '<div class="p2-interactive-buttons">';
-                    let choicesHtml = '<div class="p2-ex-choices">';
-                    if (item.choices) {
-                        ['A', 'B', 'C'].forEach(key => {
-                            if (item.choices[key]) {
-                                interactiveButtons += `<button class="p2-interactive-btn" id="btn-${exId}-${key}" onclick="window.checkP2ExampleAnswer('${exId}', '${key}', '${correctAns}')">${key}</button>`;
-                                const viChoiceText = choicesVi[key] ? `<div class="p2-ex-choice-vi"><em>${choicesVi[key]}</em></div>` : '';
-                                choicesHtml += `
-                                    <div class="p2-ex-choice-row" id="choice-${exId}-${key}">
-                                        <div class="p2-ex-choice-en"><strong>(${key})</strong> ${item.choices[key]}</div>
-                                        ${viChoiceText}
-                                    </div>
-                                `;
-                            }
-                        });
-                    }
-                    interactiveButtons += '</div>';
-                    choicesHtml += '</div>';
-                    
-                    const qViHtml = qVi ? `<div class="p2-ex-q-vi">🇻🇳 <em>${qVi}</em></div>` : '';
-                    const explainHtml = explain ? `
-                        <div class="p2-ex-explanation">
-                            <div class="p2-ex-explain-badge">💡 GIẢI THÍCH CHI TIẾT & BẪY CẦN TRÁNH</div>
-                            <div class="p2-ex-explain-content">${explain}</div>
-                        </div>
-                    ` : '';
-
-                    html += `
-                        <div class="p2-ex-card" id="${exId}">
-                            <div class="p2-ex-badge">VÍ DỤ THỰC HÀNH ${exCounter}</div>
-                            ${audioHtml}
-                            ${interactiveButtons}
-                            <div class="p2-ex-transcript" id="transcript-${exId}">
-                                <div class="p2-ex-q-text"><strong>Câu hỏi:</strong> ${(item.question || '').replace(/^EXAMPLE \d+:\s*/i, '')}</div>
-                                ${qViHtml}
-                                ${choicesHtml}
-                                ${explainHtml}
-                            </div>
-                        </div>
-                    `;
-                    exCounter++;
                 }
             });
         } else if (section.theory && section.theory.length > 0) {
@@ -7933,12 +7859,103 @@ document.addEventListener("DOMContentLoaded", () => {
         theoryContentAreaP2.innerHTML = html;
     }
 
-    function renderExamplesP2(section) {
-        // Examples are now interleaved in renderTheoryP2. 
-        // This function can be left empty or removed, but we keep it empty to not break other logic.
-        if (examplesContentAreaP2) {
-            examplesContentAreaP2.innerHTML = "<p style='color: #64748b; padding: 20px; text-align: center;'>Các ví dụ đã được tích hợp trực tiếp vào phần Lý thuyết ở trên để bạn dễ theo dõi.</p>";
+    function renderVocabularyP2(section) {
+        if (!vocabularyContentAreaP2) return;
+        const groups = (section.items || []).filter(it => it.type === 'vocab_group' && it.words && it.words.length > 0);
+        if (groups.length === 0) {
+            vocabularyContentAreaP2.innerHTML = "<p style='color: var(--text-muted); padding: 20px; text-align: center;'>Mục này chưa có danh sách từ vựng riêng.</p>";
+            return;
         }
+        vocabularyContentAreaP2.innerHTML = groups.map(item => {
+            const wordsHtml = item.words.map(w => `
+                <div class="p2-vocab-item">
+                    <span class="p2-vocab-en">${w.en}</span>
+                    <span class="p2-vocab-ipa">${w.ipa}</span>
+                    <span class="p2-vocab-vi">: ${w.vi}</span>
+                    <span class="p2-vocab-tts" onclick="playTTS(this.dataset.text, event)" data-text="${w.en.replace(/"/g, '&quot;')}" title="Nghe phát âm">🔊</span>
+                </div>
+            `).join('');
+            return `
+                <div class="p2-vocab-box">
+                    <div class="p2-vocab-box-header">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                        TỪ VỰNG TRỌNG TÂM (${item.words.length} TỪ)
+                    </div>
+                    <div class="p2-vocab-list">${wordsHtml}</div>
+                </div>
+            `;
+        }).join('');
+    }
+
+    function renderExamplesP2(section) {
+        if (!examplesContentAreaP2) return;
+        const examples = (section.items || []).filter(it => it.type === 'example');
+        if (examples.length === 0) {
+            examplesContentAreaP2.innerHTML = "<p style='color: var(--text-muted); padding: 20px; text-align: center;'>Mục này chưa có ví dụ minh hoạ.</p>";
+            return;
+        }
+        let exCounter = 1;
+        examplesContentAreaP2.innerHTML = examples.map(item => {
+            const exId = `p2-ex-${section.id}-${exCounter}`;
+            const correctAns = item.answer || 'B';
+            const trans = (window.part02ExamplesTranslations && window.part02ExamplesTranslations[item.slide_index]) || {};
+            const qVi = item.vietnamese_question || trans.q_vi || '';
+            const choicesVi = item.vietnamese_choices || trans.choices_vi || {};
+            const explain = item.explanation || trans.explain || '';
+
+            const audioHtml = item.audio ? `
+                <div class="p2-audio-player">
+                    <audio id="audio-${exId}" src="${item.audio}" preload="none"></audio>
+                    <button class="p2-play-btn" onclick="const a=document.getElementById('audio-${exId}'); if(a.paused){a.play(); this.innerHTML='<svg width=\\'18\\' height=\\'18\\' viewBox=\\'0 0 24 24\\' fill=\\'currentColor\\'><path d=\\'M6 19h4V5H6v14zm8-14v14h4V5h-4z\\'/></svg> Tạm dừng';}else{a.pause(); this.innerHTML='<svg width=\\'18\\' height=\\'18\\' viewBox=\\'0 0 24 24\\' fill=\\'currentColor\\'><path d=\\'M8 5v14l11-7z\\'/></svg> Nghe audio ví dụ ${exCounter}';}">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> 
+                        Nghe audio ví dụ ${exCounter}
+                    </button>
+                </div>
+            ` : '';
+
+            let interactiveButtons = '<div class="p2-interactive-buttons">';
+            let choicesHtml = '<div class="p2-ex-choices">';
+            if (item.choices) {
+                ['A', 'B', 'C'].forEach(key => {
+                    if (item.choices[key]) {
+                        interactiveButtons += `<button class="p2-interactive-btn" id="btn-${exId}-${key}" onclick="window.checkP2ExampleAnswer('${exId}', '${key}', '${correctAns}')">${key}</button>`;
+                        const viChoiceText = choicesVi[key] ? `<div class="p2-ex-choice-vi"><em>${choicesVi[key]}</em></div>` : '';
+                        choicesHtml += `
+                            <div class="p2-ex-choice-row" id="choice-${exId}-${key}">
+                                <div class="p2-ex-choice-en"><strong>(${key})</strong> ${item.choices[key]}</div>
+                                ${viChoiceText}
+                            </div>
+                        `;
+                    }
+                });
+            }
+            interactiveButtons += '</div>';
+            choicesHtml += '</div>';
+
+            const qViHtml = qVi ? `<div class="p2-ex-q-vi">🇻🇳 <em>${qVi}</em></div>` : '';
+            const explainHtml = explain ? `
+                <div class="p2-ex-explanation">
+                    <div class="p2-ex-explain-badge">💡 GIẢI THÍCH CHI TIẾT & BẪY CẦN TRÁNH</div>
+                    <div class="p2-ex-explain-content">${explain}</div>
+                </div>
+            ` : '';
+
+            const cardHtml = `
+                <div class="p2-ex-card" id="${exId}">
+                    <div class="p2-ex-badge">VÍ DỤ THỰC HÀNH ${exCounter}</div>
+                    ${audioHtml}
+                    ${interactiveButtons}
+                    <div class="p2-ex-transcript" id="transcript-${exId}">
+                        <div class="p2-ex-q-text"><strong>Câu hỏi:</strong> ${(item.question || '').replace(/^EXAMPLE \d+:\s*/i, '')}</div>
+                        ${qViHtml}
+                        ${choicesHtml}
+                        ${explainHtml}
+                    </div>
+                </div>
+            `;
+            exCounter++;
+            return cardHtml;
+        }).join('');
     }
 
     if (secBtnTheoryP2) {
@@ -7947,6 +7964,15 @@ document.addEventListener("DOMContentLoaded", () => {
             document.querySelectorAll('.panel-content-p2').forEach(c => c.classList.remove('active'));
             secBtnTheoryP2.classList.add('active');
             if(secTheoryP2) secTheoryP2.classList.add('active');
+        });
+    }
+
+    if (secBtnVocabularyP2) {
+        secBtnVocabularyP2.addEventListener("click", () => {
+            document.querySelectorAll('.panel-section-btn-p2').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.panel-content-p2').forEach(c => c.classList.remove('active'));
+            secBtnVocabularyP2.classList.add('active');
+            if(secVocabularyP2) secVocabularyP2.classList.add('active');
         });
     }
     
