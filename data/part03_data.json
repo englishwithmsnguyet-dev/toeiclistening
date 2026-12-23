@@ -3763,6 +3763,100 @@
           "W: Tin này không hay chút nào. Hai ngày nữa, tức là vào thứ Sáu, tiệm bánh của tôi sẽ có một thanh tra an toàn đến kiểm tra. Lò nướng mới bắt buộc phải được lắp đặt kịp thời."
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một đợt thanh tra an toàn</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Two days from now, on Friday, my bakery's going to be visited by a safety inspector.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hai ngày nữa, vào thứ Sáu, tiệm bánh của tôi sẽ được một thanh tra viên an toàn đến kiểm tra.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ nói rõ: 'on Friday, my bakery's going to be visited by a safety inspector', tương ứng với một cuộc kiểm tra/thanh tra (An inspection).</p>"
+      },
+      {
+        "slide_index": 2637,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br>What does the woman say is required?",
+        "choices": {
+          "A": "A parking permit",
+          "B": "A photo ID",
+          "C": "Contact information",
+          "D": "Advance payment"
+        },
+        "answer": "D",
+        "audio": "E26-T01-35-37.mp3",
+        "transcript": [
+          "M: Hi. I'm calling to book three tickets for this Thursday's tennis match. Are there any seats left?",
+          "W: Just a few! Tickets for Thursday's match have been selling quickly.",
+          "M: I'm not surprised! After all, Ife Rotimi won the regional championship tournament last month. Everyone wants to see her play after her incredible performance. What seats are available?",
+          "W: Well, there's only one group of three seats together. Advance payment is required to hold them."
+        ],
+        "vietnamese_question": "Người phụ nữ nói yêu cầu gì?",
+        "vietnamese_choices": {
+          "A": "Giấy phép đậu xe",
+          "B": "ID ảnh",
+          "C": "Thông tin liên hệ",
+          "D": "Thanh toán tạm ứng"
+        },
+        "vietnamese_transcript": [
+          "M: CHÀO. Tôi gọi điện để đặt ba vé cho trận đấu quần vợt vào thứ Năm tuần này. Còn chỗ ngồi nào nữa không?",
+          "W: Chỉ một vài thôi! Vé cho trận đấu hôm thứ Năm đã được bán rất nhanh.",
+          "M: Tôi không ngạc nhiên! Rốt cuộc, Ife Rotimi đã giành chức vô địch giải đấu khu vực vào tháng trước. Mọi người đều muốn xem cô ấy thi đấu sau màn trình diễn đáng kinh ngạc của cô ấy. Có những chỗ ngồi nào?",
+          "W: À, chỉ có một nhóm ba chỗ ngồi cùng nhau. Cần phải thanh toán trước để giữ chúng."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Thanh toán tạm ứng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Well, there's only one group of three seats together. Advance payment is required to hold them.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"À, chỉ có một nhóm ba chỗ ngồi cùng nhau. Cần phải thanh toán trước để giữ chúng.\"</span></div>"
+      },
+      {
+        "slide_index": 2640,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br>What does the woman say about online shopping?",
+        "choices": {
+          "A": "It is cheaper than buying in person.",
+          "B": "It makes shopping a social experience.",
+          "C": "It is reducing traffic problems in the city.",
+          "D": "It is affecting specialty shops."
+        },
+        "answer": "D",
+        "audio": "E26-T02-38-40.mp3",
+        "transcript": [
+          "M: Back to our podcast with special guest Kimberly Stuart, who's currently advising our city on business development projects. Before the break, we promised to address the decline of shopping downtown.",
+          "W: Yes—and it's been the worst at the kind of stores that sell unique items like antiques and jewelry. These items have always been purchased at brick-and-mortar stores but are now being purchased mostly online.",
+          "M: So, do those stores have a future?",
+          "W: I think they do, especially if we make a point of organizing live community activities downtown, such as concerts or festivals. When people walk around town, they are likely to browse at stores—and make purchases."
+        ],
+        "vietnamese_question": "Người phụ nữ nói gì về mua sắm trực tuyến?",
+        "vietnamese_choices": {
+          "A": "Nó rẻ hơn so với mua trực tiếp.",
+          "B": "Nó làm cho việc mua sắm trở thành một trải nghiệm xã hội.",
+          "C": "Nó đang làm giảm vấn đề giao thông trong thành phố.",
+          "D": "Nó đang ảnh hưởng đến các cửa hàng đặc sản."
+        },
+        "vietnamese_transcript": [
+          "M: Quay lại podcast của chúng tôi với vị khách đặc biệt Kimberly Stuart, (38 tuổi), người hiện đang cố vấn cho thành phố của chúng ta về các dự án phát triển kinh doanh. Trước kỳ nghỉ, chúng tôi đã hứa sẽ giải quyết tình trạng suy giảm hoạt động mua sắm ở trung tâm thành phố.",
+          "W: Có—và đó là điều tồi tệ nhất ở loại cửa hàng bán các mặt hàng độc đáo như đồ cổ và đồ trang sức. Những mặt hàng này luôn được mua tại các cửa hàng truyền thống nhưng hiện nay hầu hết được mua trực tuyến.",
+          "M: Vậy những cửa hàng đó có tương lai không?",
+          "W: Tôi nghĩ họ làm vậy, đặc biệt nếu chúng ta quan tâm đến việc tổ chức các hoạt động cộng đồng trực tiếp ở trung tâm thành phố, chẳng hạn như các buổi hòa nhạc hoặc lễ hội. Khi mọi người đi dạo quanh thị trấn, họ có thể sẽ ghé qua các cửa hàng—và mua hàng."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nó đang ảnh hưởng đến các cửa hàng đặc sản.</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes—and it's been the worst at the kind of stores that sell unique items like antiques and jewelry. These items have always been purchased at brick-and-mortar stores but are now being purchased mostly online.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Có—và đó là điều tồi tệ nhất ở loại cửa hàng bán các mặt hàng độc đáo như đồ cổ và đồ trang sức. Những mặt hàng này luôn được mua tại các cửa hàng truyền thống nhưng hiện nay hầu hết được mua trực tuyến.\"</span></div>"
+      },
+      {
+        "slide_index": 2645,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br>What does the man say he is planning to do?",
+        "choices": {
+          "A": "Hire new employees",
+          "B": "Provide additional training",
+          "C": "Upgrade some equipment",
+          "D": "Open another location"
+        },
+        "answer": "A",
+        "audio": "E26-T02-41-43.mp3",
+        "transcript": [
+          "M: Our company has seen a huge spike in sales ever since it launched the rebate program for customers. With the rebate, customers get money back. And they're telling their friends, increasing our sales.",
+          "W: Yes. The rebate's been great for our company because now more homeowners have an incentive to install solar panels on their properties, since they're rewarded for the electricity their solar panels produce. But our technicians can't keep up with the high demand.",
+          "M: You're right. I'm planning to hire more technicians. I've already received some résumés from potential candidates."
+        ],
+        "vietnamese_question": "Người đàn ông nói anh ta dự định làm gì?",
+        "vietnamese_choices": {
+          "A": "Thuê nhân viên mới",
+          "B": "Cung cấp đào tạo bổ sung",
+          "C": "Nâng cấp một số trang bị",
+          "D": "Mở một địa điểm khác"
+        },
+        "vietnamese_transcript": [
+          "M: Công ty chúng tôi đã chứng kiến ​​doanh số bán hàng tăng đột biến kể từ khi triển khai chương trình giảm giá cho khách hàng. Với việc giảm giá, khách hàng sẽ lấy lại được tiền. Và họ đang nói với bạn bè của họ, giúp tăng doanh số bán hàng của chúng tôi.",
+          "W: Đúng. Khoản giảm giá này rất tốt cho công ty chúng tôi vì giờ đây nhiều chủ nhà có động cơ lắp đặt các tấm pin mặt trời trên tài sản của họ vì họ được thưởng cho lượng điện mà các tấm pin mặt trời của họ tạo ra. Nhưng kỹ thuật viên của chúng tôi không thể theo kịp nhu cầu cao.",
+          "M: Bạn nói đúng. Tôi đang có ý định thuê thêm kỹ thuật viên. Tôi đã nhận được một số bản lý lịch từ các ứng viên tiềm năng."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Thuê nhân viên mới</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"You're right. I'm planning to hire more technicians. I've already received some résumés from potential candidates.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Bạn nói đúng. Tôi đang có ý định thuê thêm kỹ thuật viên. Tôi đã nhận được một số bản lý lịch từ các ứng viên tiềm năng.\"</span></div>"
       }
     ]
   },
@@ -4002,6 +4096,106 @@
           "M: Ừ, nhà hàng bảo họ sẽ giao đồ ăn vào khoảng 11h45. Thời gian đó đủ để chúng ta bày tiệc trưa."
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một buổi lễ mừng nghỉ hưu</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi Richard, I just saw the catering order for Satoshi Kato's retirement party next week.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Richard, tôi vừa thấy đơn đặt tiệc cho tiệc về hưu của Satoshi Kato vào tuần tới.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ nhắc đến 'Satoshi Kato's retirement party next week', tương ứng với lễ mừng nghỉ hưu (A retirement celebration).</p>"
+      },
+      {
+        "slide_index": 2658,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br>According to the men, what has changed recently?",
+        "choices": {
+          "A": "Roads have become more accessible.",
+          "B": "Costs have decreased.",
+          "C": "Tourism has increased.",
+          "D": "Weather patterns have shifted."
+        },
+        "answer": "C",
+        "audio": "E26-T01-56-58.mp3",
+        "transcript": [
+          "W: Good morning! Welcome to Jasper Bank.",
+          "M1: Thanks for meeting with us to discuss a loan for our business.",
+          "W: Why don't you tell me more about your business? I understand it's a repair shop?",
+          "M2: Well, ten years ago, we opened as a snowmobile repair shop, but after a few years, we also started renting out snowmobiles and other sports equipment.",
+          "M1: Yes, and because winter tourism has increased recently, we'd like to expand our space so that we can carry more inventory."
+        ],
+        "vietnamese_question": "Theo những người đàn ông, điều gì đã thay đổi gần đây?",
+        "vietnamese_choices": {
+          "A": "Đường đã trở nên dễ tiếp cận hơn.",
+          "B": "Chi phí đã giảm.",
+          "C": "Du lịch đã tăng lên.",
+          "D": "Các mô hình thời tiết đã thay đổi."
+        },
+        "vietnamese_transcript": [
+          "W: Chào buổi sáng! Chào mừng đến với Ngân hàng Jasper.",
+          "M1: Cảm ơn bạn đã gặp chúng tôi để bàn về khoản vay cho hoạt động kinh doanh của chúng tôi.",
+          "W: Tại sao bạn không cho tôi biết thêm về doanh nghiệp của bạn? Tôi hiểu đó là một cửa hàng sửa chữa?",
+          "M2: À, mười năm trước, chúng tôi mở một cửa hàng sửa chữa xe trượt tuyết, nhưng sau vài năm, chúng tôi cũng bắt đầu cho thuê xe trượt tuyết và các thiết bị thể thao khác.",
+          "M1: Có, và vì du lịch mùa đông gần đây đã tăng lên nên chúng tôi muốn mở rộng không gian để có thể chở thêm hàng hóa."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Du lịch đã tăng lên.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"M1: Yes, and because winter tourism has increased recently, we'd like to expand our space so that we can carry more inventory.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"M1: Có, và vì du lịch mùa đông gần đây đã tăng lên nên chúng tôi muốn mở rộng không gian để có thể chở thêm hàng hóa.\"</span></div>"
+      },
+      {
+        "slide_index": 2665,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br>According to the man, why did a shipment arrive late?",
+        "choices": {
+          "A": "He forgot to place an order.",
+          "B": "It was delivered to the wrong address.",
+          "C": "Some supplies were unavailable.",
+          "D": "Weather conditions were poor."
+        },
+        "answer": "D",
+        "audio": "E26-T03-62-64.mp3",
+        "transcript": [
+          "W: Marco, you'll be restocking the cleaning products this morning, right? While you're doing that, could you also put the updated sale-price labels on the hand soap dispensers? They're on the shelf right above the laundry detergent.",
+          "M: No problem—that shouldn't take long. What else can I help with?",
+          "W: Can you make room for our new international foods section at the front of the store?",
+          "M: Oh, did the shipment finally arrive? That snowstorm up north really affected delivery schedules."
+        ],
+        "vietnamese_question": "Theo người đàn ông, tại sao chuyến hàng lại về muộn?",
+        "vietnamese_choices": {
+          "A": "Anh quên đặt hàng rồi.",
+          "B": "Nó đã được gửi đến sai địa chỉ.",
+          "C": "Một số nguồn cung cấp không có sẵn.",
+          "D": "Điều kiện thời tiết rất kém."
+        },
+        "vietnamese_transcript": [
+          "W: Marco, sáng nay anh sẽ bổ sung lại các sản phẩm tẩy rửa phải không? Trong khi bạn đang làm điều đó, bạn có thể dán nhãn giá bán cập nhật lên hộp đựng xà phòng rửa tay được không? Chúng ở trên kệ ngay phía trên bột giặt.",
+          "M: Không vấn đề gì—việc đó sẽ không mất nhiều thời gian. Tôi có thể giúp gì khác?",
+          "W: Bạn có thể nhường chỗ cho khu vực thực phẩm quốc tế mới của chúng tôi ở phía trước cửa hàng không?",
+          "M: Ồ, cuối cùng chuyến hàng đã đến chưa? Cơn bão tuyết ở phía bắc đó đã thực sự ảnh hưởng đến lịch trình giao hàng."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Điều kiện thời tiết rất kém.</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Oh, did the shipment finally arrive? That snowstorm up north really affected delivery schedules.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Ồ, cuối cùng chuyến hàng đã đến chưa? Cơn bão tuyết ở phía bắc đó đã thực sự ảnh hưởng đến lịch trình giao hàng.\"</span></div>",
+        "graphic": "data/graphics/ets26_t03_q62_64.png",
+        "image": "data/graphics/ets26_t03_q62_64.png"
+      },
+      {
+        "slide_index": 2640,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br>According to the man, what does Pelicon produce?",
+        "choices": {
+          "A": "Household cleaners",
+          "B": "Cosmetics",
+          "C": "Industrial textiles",
+          "D": "Pharmaceuticals"
+        },
+        "answer": "B",
+        "audio": "E26-T04-38-40.mp3",
+        "transcript": [
+          "M: This morning I got an e-mail from Pelicon, a local producer of beauty products. They're interested in purchasing lanolin from us to use in their new line of all-natural makeup.",
+          "W: I'm not sure about that. We're a fairly small farm, and we already sell lanolin to another local business. I'm worried that we don't produce enough lanolin to meet the demand of another client. I don't want to expand and take on more wool production.",
+          "M: But our contract with the business we currently supply lanolin to has almost expired—there's no guarantee it will be renewed. I think you should at least read Pelicon's proposal.",
+          "W: Sure. Can you forward me the e-mail?"
+        ],
+        "vietnamese_question": "Theo người đàn ông, Pelicon sản xuất những gì?",
+        "vietnamese_choices": {
+          "A": "Chất tẩy rửa gia dụng",
+          "B": "Mỹ phẩm",
+          "C": "Dệt may công nghiệp",
+          "D": "Dược phẩm"
+        },
+        "vietnamese_transcript": [
+          "M: Sáng nay tôi nhận được e-mail từ Pelicon, một nhà sản xuất sản phẩm làm đẹp ở địa phương. Họ quan tâm đến việc mua lanolin từ chúng tôi để sử dụng trong dòng sản phẩm trang điểm hoàn toàn tự nhiên mới của họ.",
+          "W: Tôi không chắc chắn về điều đó. Chúng tôi là một trang trại khá nhỏ và chúng tôi đã bán lanolin cho một doanh nghiệp địa phương khác. Tôi lo lắng rằng chúng tôi không sản xuất đủ lanolin để đáp ứng nhu cầu của khách hàng khác. Tôi không muốn mở rộng và đảm nhận thêm việc sản xuất len.",
+          "M: Nhưng hợp đồng của chúng tôi với doanh nghiệp mà chúng tôi hiện đang cung cấp lanolin gần như đã hết hạn—không có gì đảm bảo rằng hợp đồng sẽ được gia hạn. Tôi nghĩ ít nhất bạn nên đọc đề xuất của Pelicon.",
+          "W: Chắc chắn. Bạn có thể chuyển tiếp email cho tôi được không?"
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Mỹ phẩm</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"This morning I got an e-mail from Pelicon, a local producer of beauty products. They're interested in purchasing lanolin from us to use in their new line of all-natural makeup.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Sáng nay tôi nhận được e-mail từ Pelicon, một nhà sản xuất sản phẩm làm đẹp ở địa phương. Họ quan tâm đến việc mua lanolin từ chúng tôi để sử dụng trong dòng sản phẩm trang điểm hoàn toàn tự nhiên mới của họ.\"</span></div>"
       }
     ]
   },
@@ -4242,6 +4436,112 @@
           "W: Chắc chắn rồi. Nhưng sẽ tiện hơn nếu tôi biết nhu cầu cụ thể của anh là gì và anh dự định chi bao nhiêu tiền."
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Gợi ý / tư vấn một sản phẩm</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I've never bought one before, and I'm wondering if you could make some suggestions.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi chưa từng mua máy này bao giờ, không biết cô có thể gợi ý giúp tôi vài lựa chọn không.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông nhờ nhân viên tư vấn: 'make some suggestions' (đưa ra một vài gợi ý sản phẩm), tương ứng với 'Recommend a product'.</p>"
+      },
+      {
+        "slide_index": 2639,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br>What task does the woman ask the man to help with?",
+        "choices": {
+          "A": "Arranging a shuttle service",
+          "B": "Choosing a catering firm",
+          "C": "Preparing a speech",
+          "D": "Sending out invitations"
+        },
+        "answer": "D",
+        "audio": "E26-T01-38-40.mp3",
+        "transcript": [
+          "W: Thanks for agreeing to help me organize the library's annual fund-raising dinner, Klaus. We hope the event brings in enough money to expand our children's book section.",
+          "M: What task would you like me to start with?",
+          "W: Well, I could use some help sending out the invitations.",
+          "M: OK, I can take care of that. Is there a list of attendees available?",
+          "W: It's in my computer files. I'll e-mail it to you."
+        ],
+        "vietnamese_question": "Người phụ nữ nhờ người đàn ông giúp đỡ công việc gì?",
+        "vietnamese_choices": {
+          "A": "Bố trí dịch vụ đưa đón",
+          "B": "Lựa chọn công ty cung cấp suất ăn",
+          "C": "Chuẩn bị bài phát biểu",
+          "D": "Gửi lời mời"
+        },
+        "vietnamese_transcript": [
+          "W: Cảm ơn vì đã đồng ý giúp tôi tổ chức bữa tối gây quỹ hàng năm của thư viện, Klaus. Chúng tôi hy vọng sự kiện này sẽ mang lại đủ tiền để mở rộng khu vực sách dành cho trẻ em của chúng tôi.",
+          "M: Bạn muốn tôi bắt đầu với nhiệm vụ gì?",
+          "W: Chà, tôi có thể nhờ sự giúp đỡ nào đó để gửi thiệp mời.",
+          "M: Được rồi, tôi có thể lo việc đó. Có danh sách người tham dự không?",
+          "W: Nó ở trong tập tin máy tính của tôi. Tôi sẽ gửi email cho bạn."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Gửi lời mời</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Well, I could use some help sending out the invitations.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chà, tôi có thể nhờ sự giúp đỡ nào đó để gửi thiệp mời.\"</span></div>"
+      },
+      {
+        "slide_index": 2663,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br>What did the man's client request?",
+        "choices": {
+          "A": "A large shipment",
+          "B": "A shortened timeline",
+          "C": "A change in design",
+          "D": "A more expensive material"
+        },
+        "answer": "B",
+        "audio": "E26-T02-62-64.mp3",
+        "transcript": [
+          "M: I really need this coffee break. My morning meeting with my client was really challenging.",
+          "W: What were you discussing?",
+          "M: The project schedule. They asked us to provide the prototype design to them three weeks earlier than originally planned.",
+          "W: Well. Then today's cup is my treat. Which one would you like?",
+          "M: That's so nice of you! I'll go with the White Cloud Coffee. I like a little milk in mine.",
+          "W: Good choice. So, I have some news to share with you. Did you hear about David?",
+          "M: No, what's going on?",
+          "W: Apparently, he's planning to retire next month."
+        ],
+        "vietnamese_question": "Khách hàng của người đàn ông đã yêu cầu gì?",
+        "vietnamese_choices": {
+          "A": "Một lô hàng lớn",
+          "B": "Dòng thời gian được rút ngắn",
+          "C": "Một sự thay đổi trong thiết kế",
+          "D": "Vật liệu đắt tiền hơn"
+        },
+        "vietnamese_transcript": [
+          "M: Tôi thực sự cần buổi uống cà phê này. Cuộc gặp buổi sáng của tôi với khách hàng thực sự là một thử thách.",
+          "W: Bạn đang thảo luận về điều gì?",
+          "M: Lịch trình dự án. Họ yêu cầu chúng tôi cung cấp thiết kế nguyên mẫu cho họ sớm hơn ba tuần so với dự kiến ​​ban đầu.",
+          "W: Tốt. Vậy thì cốc hôm nay là món chiêu đãi của tôi. Bạn muốn cái nào?",
+          "M: Bạn thật tốt bụng! Tôi sẽ chọn Cà phê Mây Trắng. Tôi thích một ít sữa trong người.",
+          "W: Lựa chọn tốt. Vì vậy, tôi có một số tin tức muốn chia sẻ với bạn. Bạn đã nghe nói về David chưa?",
+          "M: Không, chuyện gì đang xảy ra vậy?",
+          "W: Rõ ràng, anh ấy đang có kế hoạch nghỉ hưu vào tháng tới."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Dòng thời gian được rút ngắn</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"The project schedule. They asked us to provide the prototype design to them three weeks earlier than originally planned.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Lịch trình dự án. Họ yêu cầu chúng tôi cung cấp thiết kế nguyên mẫu cho họ sớm hơn ba tuần so với dự kiến ​​ban đầu.\"</span></div>",
+        "graphic": "data/graphics/ets26_t02_q62_64.png",
+        "image": "data/graphics/ets26_t02_q62_64.png"
+      },
+      {
+        "slide_index": 2642,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br>What does the woman ask the man to help her do?",
+        "choices": {
+          "A": "Mail some packages",
+          "B": "Take inventory",
+          "C": "Create a job posting",
+          "D": "Help some customers"
+        },
+        "answer": "C",
+        "audio": "E26-T03-38-40.mp3",
+        "transcript": [
+          "W: I talked to Mr. Hoffman this morning, and he said he's decided to start a delivery service for our customers who have a difficult time picking up their prescriptions.",
+          "M: That's a good idea. I know a lot of people find it inconvenient to come in person to get their medications. But many of our customers buy other things while they're here.",
+          "W: Oh, they'll be able to make other purchases too, to be delivered with their medicine. In fact, I'm supposed to draft a job posting for delivery drivers. Could you help me do that?"
+        ],
+        "vietnamese_question": "Người phụ nữ yêu cầu người đàn ông giúp cô ấy làm gì?",
+        "vietnamese_choices": {
+          "A": "Gửi một số gói",
+          "B": "Kiểm kê",
+          "C": "Tạo tin tuyển dụng",
+          "D": "Giúp đỡ một số khách hàng"
+        },
+        "vietnamese_transcript": [
+          "W: Sáng nay tôi đã nói chuyện với ông Hoffman và ông ấy nói rằng ông ấy đã quyết định bắt đầu dịch vụ giao hàng cho những khách hàng của chúng tôi, những người gặp khó khăn trong việc lấy đơn thuốc của họ.",
+          "M: Đó là một ý tưởng tốt. Tôi biết nhiều người cảm thấy bất tiện khi đến trực tiếp nhận thuốc. Nhưng nhiều khách hàng của chúng tôi mua những thứ khác khi họ ở đây.",
+          "W: Ồ, họ cũng sẽ có thể thực hiện các giao dịch mua khác để được giao thuốc cùng với họ. Trên thực tế, tôi phải soạn thảo một tin tuyển dụng cho tài xế giao hàng. Bạn có thể giúp tôi làm điều đó?"
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Tạo tin tuyển dụng</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Oh, they'll be able to make other purchases too, to be delivered with their medicine. In fact, I'm supposed to draft a job posting for delivery drivers. Could you help me do that?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Ồ, họ cũng sẽ có thể thực hiện các giao dịch mua khác để được giao thuốc cùng với họ. Trên thực tế, tôi phải soạn thảo một tin tuyển dụng cho tài xế giao hàng. Bạn có thể giúp tôi làm điều đó?\"</span></div>"
       }
     ]
   },
@@ -4497,6 +4797,110 @@
           "M: Thật ra tôi cũng đi chuyến tàu đó đấy. Chúng ta nên đi chung một chuyến taxi đến nhà ga nhé."
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Cùng nhau đi đến ga tàu</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I'll actually be on the same train. We should share a taxi to the train station.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi cũng đi cùng chuyến tàu đó. Chúng ta nên đi chung taxi đến nhà ga.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông đề xuất: 'We should share a taxi to the train station' (Chúng ta nên đi chung taxi ra ga tàu), tức là cùng nhau đi đến ga tàu (Going to the train station together).</p>"
+      },
+      {
+        "slide_index": 2633,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br>What does the man suggest?",
+        "choices": {
+          "A": "Lowering prices",
+          "B": "Hiring more workers",
+          "C": "Publishing a recipe",
+          "D": "Offering additional options"
+        },
+        "answer": "D",
+        "audio": "E26-T01-32-34.mp3",
+        "transcript": [
+          "W: Hey, Oliver. Did you see the focus group results for our new spicy cheddar cheese? Everyone really liked it.",
+          "M: Yes. It should be a great addition to our company's line of cheeses.",
+          "W: Several people mentioned that they'd like to use it in recipes-to add to sauces, for example.",
+          "M: So maybe we should consider selling a shredded version that would melt easily when cooked.",
+          "W: I'm sure we could do that. I'll get in touch with the production manager with that request."
+        ],
+        "vietnamese_question": "Người đàn ông đề nghị gì?",
+        "vietnamese_choices": {
+          "A": "Giảm giá",
+          "B": "Thuê thêm công nhân",
+          "C": "Xuất bản một công thức",
+          "D": "Cung cấp các tùy chọn bổ sung"
+        },
+        "vietnamese_transcript": [
+          "W: Này, Oliver. Bạn có thấy kết quả nhóm tập trung cho pho mát cheddar cay mới của chúng tôi không? Mọi người thực sự thích nó.",
+          "M: Đúng. Nó sẽ là một sự bổ sung tuyệt vời cho dòng pho mát của công ty chúng tôi.",
+          "W: Một số người đã đề cập rằng họ muốn sử dụng nó trong các công thức nấu ăn - chẳng hạn như để thêm vào nước sốt.",
+          "M: Vậy có lẽ chúng ta nên cân nhắc việc bán loại dạng sợi nhỏ sẽ dễ tan chảy khi nấu chín.",
+          "W: Tôi chắc chắn chúng tôi có thể làm được điều đó. Tôi sẽ liên lạc với giám đốc sản xuất về yêu cầu đó."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Cung cấp các tùy chọn bổ sung</em>).<br><div style='margin-top: 8px; color: var(--text-secondary);'>Giải thích: Dựa vào nội dung cuộc hội thoại, người nói trao đổi thông tin phù hợp với phương án D.</div>"
+      },
+      {
+        "slide_index": 2644,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br>What does the woman offer to do?",
+        "choices": {
+          "A": "Reserve a booth",
+          "B": "Place an order",
+          "C": "Organize a focus group",
+          "D": "Revise a budget"
+        },
+        "answer": "B",
+        "audio": "E26-T01-41-43.mp3",
+        "transcript": [
+          "W: Hey, Brian and Matteo. I found some great pens to give away at the community festival to promote our business.",
+          "M1: Great. Can we put our cleaning service logo on them?",
+          "W: Yes, for no extra charge. And they're biodegradable. They're made from paper.",
+          "M2: So when we hand them out, we can mention that.",
+          "M1: As well as talk about the organic cleaning supplies our company uses.",
+          "W: OK. I'll go ahead and order several cases."
+        ],
+        "vietnamese_question": "Người phụ nữ đề nghị làm gì?",
+        "vietnamese_choices": {
+          "A": "Đặt một gian hàng",
+          "B": "Đặt hàng",
+          "C": "Tổ chức một nhóm tập trung",
+          "D": "Rà soát lại ngân sách"
+        },
+        "vietnamese_transcript": [
+          "W: Này, Brian và Matteo. Tôi tìm thấy một số cây bút tuyệt vời để tặng tại lễ hội cộng đồng nhằm quảng bá hoạt động kinh doanh của chúng tôi.",
+          "M1: Tuyệt vời. Chúng tôi có thể đặt logo dịch vụ vệ sinh của mình lên chúng không?",
+          "W: Có, không tính thêm phí. Và chúng có thể phân hủy sinh học. Chúng được làm từ giấy.",
+          "M2: Vì vậy, khi chúng tôi phát chúng, chúng tôi có thể đề cập đến điều đó.",
+          "M1: Cũng như nói về các vật dụng làm sạch hữu cơ mà công ty chúng tôi sử dụng.",
+          "W: ĐƯỢC RỒI. Tôi sẽ tiếp tục đặt hàng vài thùng."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Đặt hàng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"OK. I'll go ahead and order several cases.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"ĐƯỢC RỒI. Tôi sẽ tiếp tục đặt hàng vài thùng.\"</span></div>"
+      },
+      {
+        "slide_index": 2654,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br>What does the woman suggest?",
+        "choices": {
+          "A": "Consulting a colleague",
+          "B": "Planning an event",
+          "C": "Negotiating a contract",
+          "D": "Giving a client an update"
+        },
+        "answer": "A",
+        "audio": "E26-T01-50-52.mp3",
+        "transcript": [
+          "W: Hi, Koji. I think our new video game is nearly ready to be released. Are you aware of any improvements that need to be made before then?",
+          "M: Actually, I just finished testing the game this morning. I found a problem in the third stage of the game. There were a few times when my character couldn't move.",
+          "W: Oh, that's strange!",
+          "M: I double-checked the problem using a different controller. The same issue came up.",
+          "W: Oh. I think Pauline had a similar problem with a game she tested. Maybe you should ask her about it."
+        ],
+        "vietnamese_question": "Người phụ nữ đề nghị gì?",
+        "vietnamese_choices": {
+          "A": "Tư vấn đồng nghiệp",
+          "B": "Lên kế hoạch cho một sự kiện",
+          "C": "Đàm phán một hợp đồng",
+          "D": "Cung cấp cho khách hàng một bản cập nhật"
+        },
+        "vietnamese_transcript": [
+          "W: Chào Koji. Tôi nghĩ trò chơi điện tử mới của chúng tôi gần như đã sẵn sàng để phát hành. Bạn có biết những cải tiến nào cần được thực hiện trước đó không?",
+          "M: Thực ra, Tôi vừa test game xong sáng nay. Tôi tìm thấy một vấn đề trong giai đoạn thứ ba của trò chơi. Có một vài lần nhân vật của tôi không thể di chuyển.",
+          "W: Ồ, lạ thật!",
+          "M: Tôi đã kiểm tra lại vấn đề bằng cách sử dụng bộ điều khiển khác. Vấn đề tương tự đã xảy ra.",
+          "W: Ồ. Tôi nghĩ Pauline gặp vấn đề tương tự với trò chơi mà cô ấy đã thử nghiệm. Có lẽ bạn nên hỏi cô ấy về điều đó."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tư vấn đồng nghiệp</em>).<br><div style='margin-top: 8px; color: var(--text-secondary);'>Giải thích: Dựa vào nội dung cuộc hội thoại, người nói trao đổi thông tin phù hợp với phương án A.</div>"
       }
     ]
   },
@@ -4748,6 +5152,112 @@
           "W: Tôi hiểu rồi. Hãy tắt cái máy đó ngay lập tức. Và tôi sẽ gọi một kỹ thuật viên đến kiểm tra động cơ và lưỡi cắt ngay bây giờ. Tuần này chúng ta có đơn hàng mì lớn cần giao đúng hạn."
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Yêu cầu bảo trì / sửa chữa máy móc</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"And I'll have a technician look at the motor and blade immediately.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Và tôi sẽ bảo kỹ thuật viên đến kiểm tra động cơ và lưỡi cắt ngay lập tức.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người phụ nữ nói sẽ gọi kỹ thuật viên đến kiểm tra máy ('have a technician look at the motor...'), nghĩa là yêu cầu bảo dưỡng/sửa chữa (Request some maintenance).</p>"
+      },
+      {
+        "slide_index": 2652,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br>What does the woman want to do next week?",
+        "choices": {
+          "A": "Attend an orientation session",
+          "B": "Visit some facilities",
+          "C": "Interview some applicants",
+          "D": "Finalize a contract"
+        },
+        "answer": "B",
+        "audio": "E26-T02-50-52.mp3",
+        "transcript": [
+          "M1: Ms. Gao? I'm Hector, and this is my colleague Sergey. Thanks for meeting with us.",
+          "W: It's a pleasure to meet you both. How can I help you?",
+          "M2: We're making some training videos for our client, FiveStar Industries.",
+          "M1: We found your advertisement in a trade publication. We need someone to choose appropriate filming sites at FiveStar's factories, and it said you have lots of experience scouting for industrial locations.",
+          "W: Sure. I'd want to start by touring their factories. Can you schedule a time for me to do that next week?",
+          "M2: Yes, I'll call them today to arrange it."
+        ],
+        "vietnamese_question": "Người phụ nữ muốn làm gì vào tuần tới?",
+        "vietnamese_choices": {
+          "A": "Tham dự một buổi định hướng",
+          "B": "Tham quan một số cơ sở",
+          "C": "Phỏng vấn một số ứng viên",
+          "D": "Hoàn tất một hợp đồng"
+        },
+        "vietnamese_transcript": [
+          "M1: Cô Cao? Tôi là Hector, và đây là đồng nghiệp của tôi, Sergey. Cảm ơn vì đã gặp chúng tôi.",
+          "W: Rất vui được gặp cả hai bạn. Tôi có thể giúp gì cho bạn?",
+          "M2: Chúng tôi đang thực hiện một số video đào tạo cho khách hàng của mình, FiveStar Industries.",
+          "M1: Chúng tôi tìm thấy quảng cáo của bạn trên một ấn phẩm thương mại. Chúng tôi cần ai đó chọn địa điểm quay phim thích hợp tại các nhà máy của FiveStar và họ nói rằng bạn có nhiều kinh nghiệm tìm kiếm các địa điểm công nghiệp.",
+          "W: Chắc chắn. Tôi muốn bắt đầu bằng việc tham quan nhà máy của họ. Bạn có thể sắp xếp thời gian để tôi làm việc đó vào tuần tới được không?",
+          "M2: Vâng, hôm nay tôi sẽ gọi cho họ để sắp xếp việc đó."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Tham quan một số cơ sở</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Sure. I'd want to start by touring their factories. Can you schedule a time for me to do that next week?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chắc chắn. Tôi muốn bắt đầu bằng việc tham quan nhà máy của họ. Bạn có thể sắp xếp thời gian để tôi làm việc đó vào tuần tới được không?\"</span></div>"
+      },
+      {
+        "slide_index": 2659,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br>What will the speakers most likely do next?",
+        "choices": {
+          "A": "Set a release date",
+          "B": "Sign a contract",
+          "C": "Collect customer feedback",
+          "D": "Review some drawings"
+        },
+        "answer": "D",
+        "audio": "E26-T02-56-58.mp3",
+        "transcript": [
+          "M1: Thanks for meeting with us, Ms. Azuma. This is Scott Ajibade, one of our senior project managers.",
+          "M2: I admire your work, Ms. Azuma.",
+          "W: Thank you. I was surprised by your invitation. I typically design jewelry, but your company's known for making computers and mobile phones.",
+          "M1: Scott's team is currently working on a smartwatch. But there's a lot of competition, as you know.",
+          "M2: We're hoping you can create a fresh design that will help our product stand out.",
+          "W: Do you already have an idea of what the watch should look like, or are we starting from scratch?",
+          "M2: I have some preliminary sketches we can look at, but none of them seem quite right."
+        ],
+        "vietnamese_question": "Các diễn giả rất có thể sẽ làm gì tiếp theo?",
+        "vietnamese_choices": {
+          "A": "Đặt ngày phát hành",
+          "B": "Ký hợp đồng",
+          "C": "Thu thập phản hồi của khách hàng",
+          "D": "Nhận xét một số bản vẽ"
+        },
+        "vietnamese_transcript": [
+          "M1: Cảm ơn vì đã gặp chúng tôi, cô Azuma. Đây là Scott Ajibade, một trong những nhà quản lý dự án cấp cao của chúng tôi.",
+          "M2: Tôi ngưỡng mộ công việc của bạn, cô Azuma.",
+          "W: Cảm ơn. Tôi rất ngạc nhiên trước lời mời của bạn. Tôi thường thiết kế đồ trang sức, nhưng công ty của bạn được biết đến với việc sản xuất máy tính và điện thoại di động.",
+          "M1: Nhóm của Scott hiện đang nghiên cứu một chiếc đồng hồ thông minh. Nhưng có rất nhiều sự cạnh tranh, như bạn biết đấy.",
+          "M2: Chúng tôi hy vọng bạn có thể tạo ra một thiết kế mới giúp sản phẩm của chúng tôi nổi bật.",
+          "W: Bạn đã có ý tưởng về chiếc đồng hồ sẽ trông như thế nào chưa, hay chúng ta đang bắt đầu lại từ đầu?",
+          "M2: Tôi có một số bản phác thảo sơ bộ mà chúng ta có thể xem, nhưng không có bản nào trong số đó có vẻ hoàn toàn đúng."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nhận xét một số bản vẽ</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Do you already have an idea of what the watch should look like, or are we starting from scratch?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Bạn đã có ý tưởng về chiếc đồng hồ sẽ trông như thế nào chưa, hay chúng ta đang bắt đầu lại từ đầu?\"</span></div>"
+      },
+      {
+        "slide_index": 2643,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br>What will the woman do next month?",
+        "choices": {
+          "A": "Reorganize a department",
+          "B": "Attend a conference",
+          "C": "Relocate to an overseas office",
+          "D": "Take a vacation"
+        },
+        "answer": "C",
+        "audio": "E26-T04-41-43.mp3",
+        "transcript": [
+          "M: Nisreen? This is Lewis. I heard you're going to be working for our company overseas, in the New Zealand office. What a great opportunity!",
+          "W: Yes, thank you. I start next month, and I'm really excited.",
+          "M: I'm calling to touch base with you about some of our vendor contracts. It's time to renew the contracts, and I wanted to ask you to take care of that before you left.",
+          "W: No problem. I know where those files are located on our shared computer drive. I'll just need the password to access them."
+        ],
+        "vietnamese_question": "Người phụ nữ sẽ làm gì vào tháng tới?",
+        "vietnamese_choices": {
+          "A": "Tổ chức lại bộ phận",
+          "B": "Tham dự một hội nghị",
+          "C": "Chuyển đến văn phòng ở nước ngoài",
+          "D": "Đi nghỉ"
+        },
+        "vietnamese_transcript": [
+          "M: Nisreen? Đây là Lewis. Tôi nghe nói bạn sắp làm việc cho công ty chúng tôi ở nước ngoài, tại văn phòng New Zealand. Thật là một cơ hội tuyệt vời!",
+          "W: Vâng, cảm ơn bạn. Tôi sẽ bắt đầu vào tháng tới và tôi thực sự rất hào hứng.",
+          "M: Tôi gọi điện để trao đổi với bạn về một số hợp đồng với nhà cung cấp của chúng tôi. Đã đến lúc gia hạn hợp đồng và tôi muốn nhờ bạn giải quyết vấn đề đó trước khi rời đi.",
+          "W: Không có gì. Tôi biết những tập tin đó nằm ở đâu trên ổ đĩa máy tính dùng chung của chúng tôi. Tôi chỉ cần mật khẩu để truy cập chúng."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Chuyển đến văn phòng ở nước ngoài</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Nisreen? This is Lewis. I heard you're going to be working for our company overseas, in the New Zealand office. What a great opportunity!\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Nisreen? Đây là Lewis. Tôi nghe nói bạn sắp làm việc cho công ty chúng tôi ở nước ngoài, tại văn phòng New Zealand. Thật là một cơ hội tuyệt vời!\"</span></div>"
       }
     ]
   },
@@ -5002,6 +5512,108 @@
           "M: Tôi hiểu ý cô rồi. Vậy cô đang nghĩ tới hoạt động gì?"
         ],
         "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Cô ấy không muốn lặp lại một hoạt động cũ.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"we could just follow the plans from previous years. Everyone had a lot of fun on those hikes... - That's true, but, we've done that for three years in a row.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"chúng ta cứ theo kế hoạch năm trước leo núi... - Đúng thế, nhưng chúng ta làm vậy ba năm liên tiếp rồi đấy.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Khi người đàn ông muốn tiếp tục đi leo núi như các năm trước, người phụ nữ phản đối khéo bằng cách nhắc rằng việc đó đã làm 3 năm liền, ngụ ý cô muốn đổi mới và không muốn lặp lại hoạt động đó nữa (She does not want to repeat an activity).</p>"
+      },
+      {
+        "slide_index": 2655,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br>What does the woman mean when she says, \"it's supposed to be below freezing tonight\"?",
+        "choices": {
+          "A": "She is surprised by the weather forecast.",
+          "B": "She wants a service to be completed sooner.",
+          "C": "She will move some items indoors.",
+          "D": "She would prefer to park near her apartment."
+        },
+        "answer": "B",
+        "audio": "E26-T01-53-55.mp3",
+        "transcript": [
+          "M: You've reached the maintenance office at Hillview Apartment Complex.",
+          "W: Hi. This is Palavi Sen from unit 35B. I'm calling because the new thermostat in my apartment isn't working. It keeps shutting off and turning on randomly, so my apartment is getting cold.",
+          "M: When did this issue start?",
+          "W: A few hours ago. The thermostat was just installed yesterday.",
+          "M: OK. I can come and take a look at it tomorrow morning.",
+          "W: But it's supposed to be below freezing tonight!"
+        ],
+        "vietnamese_question": "Người phụ nữ có ý gì khi nói \"Tối nay trời có lẽ sẽ lạnh dưới mức đóng băng\"?",
+        "vietnamese_choices": {
+          "A": "Cô ấy ngạc nhiên trước dự báo thời tiết.",
+          "B": "Cô ấy muốn một dịch vụ được hoàn thành sớm hơn.",
+          "C": "Cô ấy sẽ di chuyển một số đồ vật vào trong nhà.",
+          "D": "Cô ấy thích đỗ xe gần căn hộ của mình hơn."
+        },
+        "vietnamese_transcript": [
+          "M: Bạn đã đến văn phòng bảo trì tại Khu chung cư Hillview.",
+          "W: CHÀO. Đây là Palavi Sen từ đơn vị 35B. Tôi gọi điện vì bộ điều nhiệt mới trong căn hộ của tôi không hoạt động. Nó cứ tắt đi bật lại liên tục nên căn hộ của tôi ngày càng lạnh.",
+          "M: Vấn đề này bắt đầu từ khi nào?",
+          "W: Một vài giờ trước. Bộ điều nhiệt vừa được lắp đặt ngày hôm qua.",
+          "M: ĐƯỢC RỒI. Sáng mai tôi có thể đến xem nó.",
+          "W: Nhưng đêm nay nhiệt độ có lẽ sẽ dưới mức đóng băng!"
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Cô ấy muốn một dịch vụ được hoàn thành sớm hơn.</em>).<br><div style='margin-top: 8px; color: var(--text-secondary);'>Giải thích: Dựa vào nội dung cuộc hội thoại, người nói trao đổi thông tin phù hợp với phương án B.</div>"
+      },
+      {
+        "slide_index": 2662,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br>What does the man mean when he says, \"High-quality video can be recorded and edited with a smartphone\"?",
+        "choices": {
+          "A": "A new policy should be established.",
+          "B": "An idea is easy to implement.",
+          "C": "Data security is a concern.",
+          "D": "Some information should be verified."
+        },
+        "answer": "B",
+        "audio": "E26-T01-59-61.mp3",
+        "transcript": [
+          "M: Many of our factory workers have expressed interest in upgrading their skills. I'd like to implement a peer-training program, where learners shadow more-experienced employees and observe how they do their jobs.",
+          "W: I'm afraid that might become a burden for our long-time employees. They'll have to slow down their work to explain what they're doing.",
+          "M: What if we videotaped experienced employees doing specific tasks? High-quality video can be recorded and edited with a smartphone.",
+          "W: I like that idea. It would allow us to capture our workers' expertise without slowing down the production line."
+        ],
+        "vietnamese_question": "Người đàn ông có ý gì khi nói \"Video chất lượng cao có thể được quay và chỉnh sửa bằng điện thoại thông minh\"?",
+        "vietnamese_choices": {
+          "A": "Một chính sách mới nên được thiết lập.",
+          "B": "Một ý tưởng rất dễ thực hiện.",
+          "C": "Bảo mật dữ liệu là một mối quan tâm.",
+          "D": "Một số thông tin cần được xác minh."
+        },
+        "vietnamese_transcript": [
+          "M: Nhiều công nhân nhà máy của chúng tôi đã bày tỏ sự quan tâm đến việc nâng cao kỹ năng của họ. Tôi muốn triển khai một chương trình đào tạo đồng đẳng, trong đó người học theo dõi những nhân viên có kinh nghiệm hơn và quan sát cách họ thực hiện công việc của mình.",
+          "W: Tôi e rằng điều đó có thể trở thành gánh nặng cho những nhân viên lâu năm của chúng tôi. Họ sẽ phải làm chậm lại công việc của mình để giải thích những gì họ đang làm.",
+          "M: Điều gì sẽ xảy ra nếu chúng ta quay video những nhân viên có kinh nghiệm đang thực hiện các nhiệm vụ cụ thể? Video chất lượng cao có thể được ghi và chỉnh sửa bằng điện thoại thông minh.",
+          "W: Tôi thích ý tưởng đó. Nó sẽ cho phép chúng tôi nắm bắt được kiến ​​thức chuyên môn của công nhân mà không làm chậm dây chuyền sản xuất."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Một ý tưởng rất dễ thực hiện.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Many of our factory workers have expressed interest in upgrading their skills. I'd like to implement a peer-training program, where learners shadow more-experienced employees and observe how they do their jobs.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Nhiều công nhân nhà máy của chúng tôi đã bày tỏ sự quan tâm đến việc nâng cao kỹ năng của họ. Tôi muốn triển khai một chương trình đào tạo đồng đẳng, trong đó người học theo dõi những nhân viên có kinh nghiệm hơn và quan sát cách họ thực hiện công việc của mình.\"</span></div>"
+      },
+      {
+        "slide_index": 2672,
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br>Why does the woman say she will contact some companies?",
+        "choices": {
+          "A": "To arrange a loan",
+          "B": "To apply for a permit",
+          "C": "To ask for estimates",
+          "D": "To create a proposal"
+        },
+        "answer": "C",
+        "audio": "E26-T01-68-70.mp3",
+        "transcript": [
+          "M: Good news! We have finally received the go-ahead for our department's project to install bicycle racks at the train station downtown.",
+          "W: At last! So, now we need to decide where to place the racks. How about by the station entrance?",
+          "M: Hmm. If we asked riders, I bet they'd say that the most convenient spot is as close to the platform as possible.",
+          "W: Let's do that. I'll contact some companies for estimates."
+        ],
+        "vietnamese_question": "Tại sao người phụ nữ nói rằng cô ấy sẽ liên hệ với một số công ty?",
+        "vietnamese_choices": {
+          "A": "Để sắp xếp một khoản vay",
+          "B": "Để xin giấy phép",
+          "C": "Để yêu cầu ước tính",
+          "D": "Để tạo một đề xuất"
+        },
+        "vietnamese_transcript": [
+          "M: Tin tốt! Cuối cùng chúng tôi đã nhận được sự chấp thuận cho dự án lắp đặt giá để xe đạp tại ga xe lửa ở trung tâm thành phố.",
+          "W: Cuối cùng! Vì vậy, bây giờ chúng ta cần quyết định nơi đặt giá đỡ. Còn ở lối vào nhà ga thì sao?",
+          "M: Ừm. Nếu chúng tôi hỏi các tay đua, Tôi cá là họ sẽ nói rằng vị trí thuận tiện nhất là càng gần sân ga càng tốt.",
+          "W: Hãy làm điều đó. Tôi sẽ liên hệ với một số công ty để ước tính."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Để yêu cầu ước tính</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Let's do that. I'll contact some companies for estimates.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hãy làm điều đó. Tôi sẽ liên hệ với một số công ty để ước tính.\"</span></div>",
+        "graphic": "data/graphics/ets26_t01_q68_70.png",
+        "image": "data/graphics/ets26_t01_q68_70.png"
       }
     ]
   },
@@ -5088,7 +5700,78 @@
         ]
       }
     ],
-    "examples": [],
+    "examples": [
+      {
+        "slide_index": 2663,
+        "title": "Ví dụ 1",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br>Look at the graphic. When does the woman prefer to meet with an investor?",
+        "choices": {
+          "A": "On Tuesday at Noon",
+          "B": "On Wednesday at 8:00 A.M.",
+          "C": "On Wednesday at 2:00 P.M.",
+          "D": "On Thursday at 2:00 P.M."
+        },
+        "answer": "C",
+        "audio": "E26-T01-62-64.mp3",
+        "transcript": [
+          "W: Hi, Suresh. I'm at the airport waiting for my flight. I want to meet with a potential investor while I'm in Chicago. Her name's Marta Gomez. I can send you her contact information.",
+          "M: OK. Which day would you prefer to meet with her?",
+          "W: How about right after my meeting with the Chicago staff?",
+          "M: OK. By the way, did you see that our company won an award for our contributions to the community? It was just announced this morning."
+        ],
+        "vietnamese_question": "Nhìn vào đồ họa. Khi nào người phụ nữ muốn gặp nhà đầu tư?",
+        "vietnamese_choices": {
+          "A": "Vào trưa thứ ba",
+          "B": "Vào thứ Tư lúc 8 giờ sáng.",
+          "C": "Vào Thứ Tư lúc 2 giờ chiều.",
+          "D": "Vào Thứ Năm lúc 2 giờ chiều."
+        },
+        "vietnamese_transcript": [
+          "W: Chào, Suresh. Tôi đang ở sân bay chờ chuyến bay. Tôi muốn gặp một nhà đầu tư tiềm năng khi tôi ở Chicago. Tên cô ấy là Marta Gomez. Tôi có thể gửi cho bạn thông tin liên lạc của cô ấy.",
+          "M: ĐƯỢC RỒI. Bạn muốn gặp cô ấy vào ngày nào?",
+          "W: Thế còn ngay sau cuộc gặp của tôi với nhân viên Chicago thì sao?",
+          "M: ĐƯỢC RỒI. Nhân tiện, bạn có thấy công ty chúng tôi đã giành được giải thưởng vì những đóng góp của chúng tôi cho cộng đồng không? Nó vừa được công bố sáng nay."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Vào Thứ Tư lúc 2 giờ chiều.</em>).<br><div style='margin-top: 8px; color: var(--text-secondary);'>Giải thích: Dựa vào nội dung cuộc hội thoại, người nói trao đổi thông tin phù hợp với phương án C.</div>",
+        "graphic": "data/graphics/ets26_t01_q62_64.png",
+        "image": "data/graphics/ets26_t01_q62_64.png"
+      },
+      {
+        "slide_index": 2667,
+        "title": "Ví dụ 2",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br>Look at the graphic. Which page on the Web site does the man want to change?",
+        "choices": {
+          "A": "Page 1",
+          "B": "Page 2",
+          "C": "Page 3",
+          "D": "Page 4"
+        },
+        "answer": "A",
+        "audio": "E26-T01-65-67.mp3",
+        "transcript": [
+          "M: Marion, we keep getting calls from people who want to visit the botanical garden but can't find parking information. Isn't it on our Web site?",
+          "W: It is, but you have to click on the \"About Us\" page and scroll to the bottom of that page. Maybe people don't see it.",
+          "M: Oh, I think we should move that information from the \"About Us\" page and make a separate page for directions and parking information. That way, people can find it more easily.",
+          "W: I'd be happy to make that change. But we're in the middle of updating our software, so it'll have to wait until Monday."
+        ],
+        "vietnamese_question": "Nhìn vào đồ họa. Người đàn ông muốn thay đổi trang nào trên trang Web?",
+        "vietnamese_choices": {
+          "A": "Trang 1",
+          "B": "Trang 2",
+          "C": "Trang 3",
+          "D": "Trang 4"
+        },
+        "vietnamese_transcript": [
+          "M: Marion, chúng tôi liên tục nhận được cuộc gọi từ những người muốn đến thăm vườn thực vật nhưng không tìm thấy thông tin bãi đậu xe. Nó không có trên trang web của chúng tôi sao?",
+          "W: Đúng vậy, nhưng bạn phải nhấp vào trang \"Giới thiệu về chúng tôi\" và cuộn xuống cuối trang đó. Có lẽ mọi người không nhìn thấy nó.",
+          "M: Ồ, Tôi nghĩ chúng ta nên chuyển thông tin đó khỏi trang \"Giới thiệu về chúng tôi\" và tạo một trang riêng cho chỉ đường và thông tin đỗ xe. Bằng cách đó, mọi người có thể tìm thấy nó dễ dàng hơn.",
+          "W: Tôi rất vui khi thực hiện sự thay đổi đó. Nhưng chúng tôi đang trong quá trình cập nhật phần mềm nên sẽ phải đợi đến thứ Hai."
+        ],
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Trang 1</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"It is, but you have to click on the \"About Us\" page and scroll to the bottom of that page. Maybe people don't see it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Đúng vậy, nhưng bạn phải nhấp vào trang \"Giới thiệu về chúng tôi\" và cuộn xuống cuối trang đó. Có lẽ mọi người không nhìn thấy nó.\"</span></div>",
+        "graphic": "data/graphics/ets26_t01_q65_67.png",
+        "image": "data/graphics/ets26_t01_q65_67.png"
+      }
+    ],
     "practice": [
       {
         "slide_index": 327,
