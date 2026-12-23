@@ -63,15 +63,15 @@
       {
         "slide_index": 243,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">4. Hãy cố gắng nghe hết đoạn đối thoại rồi mới chọn câu trả lời </span></strong>",
-          "Để tránh bỏ qua các chi tiết quan trọng dẫn đến chọn sai (nói cách khác là trả lời những câu hỏi chi tiết - Detail Questions), bạn cần tập trung nghe kỹ hết đoạn đối thoại rồi mới tiến hành chọn đáp án cho cả 03 câu hỏi. Có thể tham khảo và áp dụng quy tắc bàn tay trái."
+          "<strong><span style=\"color: #FF0000;\">4. Đừng chốt vội ở câu hỏi tổng quát hoặc câu có bẫy đổi ý</span></strong>",
+          "Với <strong>câu hỏi tổng quát (Overview)</strong> hoặc khi người nói có dấu hiệu đổi ý (<em>but, actually, however...</em>), hãy nghe hết đoạn đối thoại rồi mới chốt đáp án cuối cùng. Có thể tham khảo quy tắc bàn tay trái để giữ nhớ nhanh ý chính của cả 3 câu."
         ]
       },
       {
         "slide_index": 244,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">5. Nên vừa nghe vừa giải quyết câu hỏi </span></strong>",
-          "Trong khi nghe đoạn đối thoại, cố gắng tập trung nhìn các từ khoá và chọn đáp án nhanh nhất có thể."
+          "<strong><span style=\"color: #FF0000;\">5. Với câu chi tiết rõ ràng, vừa nghe vừa đánh dấu nhanh</span></strong>",
+          "Khi nghe thấy đúng từ khóa của <strong>câu hỏi chi tiết (Detail)</strong> (tên riêng, con số, địa điểm, hành động cụ thể), hãy đánh dấu nháp ngay trong lúc nghe để kịp đọc trước bộ câu hỏi tiếp theo — sau đó rà lại nhanh nếu phía sau có thông tin điều chỉnh."
         ]
       },
       {
@@ -365,7 +365,7 @@
     "examples": [
       {
         "slide_index": 6,
-        "question": "<strong>EXAMPLE 01 </strong><br><em>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>?</em>",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br><em>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>?</em>",
         "choices": {
           "A": "Health",
           "B": "Traffic",
@@ -394,7 +394,7 @@
       },
       {
         "slide_index": 8,
-        "question": "<strong>EXAMPLE 02 </strong><br><em>What product are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>?</em>",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br><em>What product are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>?</em>",
         "choices": {
           "A": "Electronics",
           "B": "Office furniture",
@@ -425,7 +425,7 @@
     "practice": [
       {
         "slide_index": 11,
-        "question": "<strong>1. What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">main topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">main topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>? </strong>",
         "choices": {
           "A": "A new supervisor",
           "B": "A budget report",
@@ -453,7 +453,7 @@
       },
       {
         "slide_index": 13,
-        "question": "<strong>2. What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">main topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">main topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>? </strong>",
         "choices": {
           "A": "New car designs",
           "B": "The opening of a factory",
@@ -481,7 +481,7 @@
       },
       {
         "slide_index": 15,
-        "question": "<strong>3. What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mainly about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mainly about</strong>? </strong>",
         "choices": {
           "A": "A room reservation",
           "B": "A canceled event",
@@ -509,7 +509,7 @@
       },
       {
         "slide_index": 17,
-        "question": "<strong>4. What type of <strong class=\"question-keyword\" style=\"color: #00B0F0;\">event</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br><strong>What type of <strong class=\"question-keyword\" style=\"color: #00B0F0;\">event</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
         "choices": {
           "A": "A shareholders&#x27; meeting",
           "B": "A press conference",
@@ -537,7 +537,7 @@
       },
       {
         "slide_index": 19,
-        "question": "<strong>5. What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br><strong>What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
         "choices": {
           "A": "An arrival time",
           "B": "A seat assignment",
@@ -565,7 +565,7 @@
       },
       {
         "slide_index": 21,
-        "question": "<strong>6. What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong>What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
         "choices": {
           "A": "A budget",
           "B": "A client survey",
@@ -593,7 +593,7 @@
       },
       {
         "slide_index": 23,
-        "question": "<strong>7. What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 07</span></strong><br><strong>What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
         "choices": {
           "A": "A fund-raiser",
           "B": "A health fair",
@@ -621,7 +621,7 @@
       },
       {
         "slide_index": 25,
-        "question": "<strong>8. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">information</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">information</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
         "choices": {
           "A": "Shipping dates",
           "B": "Product specifications",
@@ -649,7 +649,7 @@
       },
       {
         "slide_index": 27,
-        "question": "<strong>9. What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mainly discussing</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 09</span></strong><br><strong>What are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mainly discussing</strong>? </strong>",
         "choices": {
           "A": "A free trial period",
           "B": "Customer reviews",
@@ -681,7 +681,7 @@
       },
       {
         "slide_index": 29,
-        "question": "<strong>10. What does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">woman</strong> <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 10</span></strong><br><strong>What does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">woman</strong> <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask about</strong>? </strong>",
         "choices": {
           "A": "Making travel arrangements",
           "B": "Leading a workshop",
@@ -1377,7 +1377,7 @@
     "examples": [
       {
         "slide_index": 47,
-        "question": "<strong>EXAMPLE 01 </strong><br><em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> are the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong>?</em>",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br><em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> are the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong>?</em>",
         "choices": {
           "A": "At a train station",
           "B": "At an electronics repair shop",
@@ -1406,7 +1406,7 @@
       },
       {
         "slide_index": 49,
-        "question": "<strong>EXAMPLE 02 </strong><br><em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> most likely are the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong>?</em>",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br><em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> most likely are the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong>?</em>",
         "choices": {
           "A": "At a medical office",
           "B": "At a bank",
@@ -1439,7 +1439,7 @@
     "practice": [
       {
         "slide_index": 52,
-        "question": "<strong>1. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">department</strong> will the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">man work in</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">department</strong> will the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">man work in</strong>? </strong>",
         "choices": {
           "A": "Accounting",
           "B": "Legal",
@@ -1469,7 +1469,7 @@
       },
       {
         "slide_index": 54,
-        "question": "<strong>2. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">take place</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">take place</strong>?</strong>",
         "choices": {
           "A": "At a shopping mall",
           "B": "At a theater",
@@ -1497,7 +1497,7 @@
       },
       {
         "slide_index": 56,
-        "question": "<strong>3. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">work</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">work</strong>?</strong>",
         "choices": {
           "A": "At a law office",
           "B": "At a supermarket",
@@ -1525,7 +1525,7 @@
       },
       {
         "slide_index": 58,
-        "question": "<strong>4. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> <strong class=\"question-keyword\" style=\"color: #00B0F0;\">taking place</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> <strong class=\"question-keyword\" style=\"color: #00B0F0;\">taking place</strong>?</strong>",
         "choices": {
           "A": "In a parking garage",
           "B": "At a car rental agency",
@@ -1555,7 +1555,7 @@
       },
       {
         "slide_index": 60,
-        "question": "<strong>5. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers work</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers work</strong>?</strong>",
         "choices": {
           "A": "At a phone company",
           "B": "At a retail store",
@@ -1583,7 +1583,7 @@
       },
       {
         "slide_index": 62,
-        "question": "<strong>6. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">work</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">work</strong>?</strong>",
         "choices": {
           "A": "At a medical clinic",
           "B": "At a catering company",
@@ -1617,7 +1617,7 @@
       },
       {
         "slide_index": 64,
-        "question": "<strong>7. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">work</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 07</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> do the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">work</strong>?</strong>",
         "choices": {
           "A": "At a movie theater",
           "B": "At a construction firm",
@@ -1649,7 +1649,7 @@
       },
       {
         "slide_index": 66,
-        "question": "<strong>8. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">woman work</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">woman work</strong>?</strong>",
         "choices": {
           "A": "At a hotel",
           "B": "At a cafe",
@@ -1681,7 +1681,7 @@
       },
       {
         "slide_index": 68,
-        "question": "<strong>9. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> most likely are the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 09</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> most likely are the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">speakers</strong>?</strong>",
         "choices": {
           "A": "At a bookstore",
           "B": "At an art supply store",
@@ -1719,7 +1719,7 @@
       },
       {
         "slide_index": 70,
-        "question": "<strong>10. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">take place</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 10</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> does the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong> most likely <strong class=\"question-keyword\" style=\"color: #00B0F0;\">take place</strong>?</strong>",
         "choices": {
           "A": "At a library",
           "B": "At a theater",
@@ -2182,7 +2182,7 @@
     "examples": [
       {
         "slide_index": 77,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>?",
         "choices": {
           "A": "A store cashier",
           "B": "A tour guide",
@@ -2211,7 +2211,7 @@
       },
       {
         "slide_index": 79,
-        "question": "<strong>Example 02 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>?",
         "choices": {
           "A": "A journalist",
           "B": "A musician",
@@ -2240,7 +2240,7 @@
       },
       {
         "slide_index": 81,
-        "question": "<strong>Example 03 </strong><br><strong>Question: </strong>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the man's position</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 03</span></strong><br>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the man's position</strong>?<br><em>(Lưu ý: Nhân vật nam Juan chưa lên tiếng trong đoạn trích này.)</em>",
         "choices": {
           "A": "A maintenance worker",
           "B": "A government official",
@@ -2271,7 +2271,7 @@
     "practice": [
       {
         "slide_index": 84,
-        "question": "<strong>1. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
         "choices": {
           "A": "A journalist",
           "B": "A mechanic",
@@ -2299,7 +2299,7 @@
       },
       {
         "slide_index": 86,
-        "question": "<strong>2. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely are <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the speakers</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely are <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the speakers</strong>? </strong>",
         "choices": {
           "A": "Community organizers",
           "B": "Weather reporters",
@@ -2327,7 +2327,7 @@
       },
       {
         "slide_index": 88,
-        "question": "<strong>3. What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job</strong>? </strong>",
         "choices": {
           "A": "Lab technician",
           "B": "Receptionist",
@@ -2355,7 +2355,7 @@
       },
       {
         "slide_index": 90,
-        "question": "<strong>4. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the man</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the man</strong>? </strong>",
         "choices": {
           "A": "A Web-site designer",
           "B": "A truck driver",
@@ -2383,7 +2383,7 @@
       },
       {
         "slide_index": 92,
-        "question": "<strong>5. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
         "choices": {
           "A": "A workshop instructor",
           "B": "A store clerk",
@@ -2411,7 +2411,7 @@
       },
       {
         "slide_index": 94,
-        "question": "<strong>6. What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job title</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job title</strong>? </strong>",
         "choices": {
           "A": "Custodian",
           "B": "Locksmith",
@@ -2439,7 +2439,7 @@
       },
       {
         "slide_index": 96,
-        "question": "<strong>7. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 07</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
         "choices": {
           "A": "An architect",
           "B": "An interior decorator",
@@ -2467,7 +2467,7 @@
       },
       {
         "slide_index": 98,
-        "question": "<strong>8. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Ken Jacobs</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Ken Jacobs</strong>? </strong>",
         "choices": {
           "A": "An architect",
           "B": "A chef",
@@ -2495,7 +2495,7 @@
       },
       {
         "slide_index": 100,
-        "question": "<strong>9. What is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 09</span></strong><br><strong>What is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job</strong>? </strong>",
         "choices": {
           "A": "Travel agent",
           "B": "Pilot",
@@ -2523,7 +2523,7 @@
       },
       {
         "slide_index": 102,
-        "question": "<strong>10. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 10</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman</strong>? </strong>",
         "choices": {
           "A": "A financial adviser",
           "B": "An art gallery owner",
@@ -2566,7 +2566,7 @@
           "• <em>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man / the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?</em>",
           "• <em>What is the man / woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">worried about</strong>?</em>",
           "• <em>What is the man / woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>?</em>",
-          "• <em>Why is the man / the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">having trouble</strong>?</em>"
+          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man / the woman having <strong class=\"question-keyword\" style=\"color: #00B0F0;\">trouble</strong>?</em> <span style=\"color: var(--text-muted); font-size: 0.9em;\">(liên quan dạng II.2 – Câu hỏi Why)</span>"
         ]
       },
       {
@@ -2580,7 +2580,16 @@
           "o <em>I&#x27;m worried (concerned) about ...</em>",
           "o <em>I noticed ...</em>",
           "o <em>S + isn&#x27;t working / functioning.</em>",
-          "o <em>S + tobe + delayed. </em>"
+          "o <em>S + be + delayed. </em>"
+        ]
+      },
+      {
+        "slide_index": 106,
+        "text": [
+          "<strong>Chiến thuật làm bài:</strong>",
+          "• <strong>Bước 1 — Chú ý từ tín hiệu sự cố:</strong> Vấn đề thường xuất hiện ngay sau các từ như <em>unfortunately, actually, however, I'm sorry, problem, issue, trouble, worry</em>.",
+          "• <strong>Bước 2 — Nghe kỹ người được hỏi:</strong> Nếu đề hỏi <em>the man is concerned about</em>, tập trung vào lời phàn nàn hoặc lo lắng của giọng nam (có thể được paraphrase ở đáp án).",
+          "• <strong>Bước 3 — Phân biệt vấn đề và giải pháp:</strong> Vấn đề thường nằm ở nửa đầu hoặc giữa đoạn; nửa cuối thường chuyển sang hướng giải quyết (dễ bị dùng làm bẫy)."
         ]
       }
     ],
@@ -2670,7 +2679,7 @@
     "examples": [
       {
         "slide_index": 106,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?",
         "choices": {
           "A": "A room is poorly lit.",
           "B": "A machine is too noisy.",
@@ -2699,7 +2708,7 @@
       },
       {
         "slide_index": 108,
-        "question": "<strong>Example 02  </strong><br><strong>Question</strong>: What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?",
         "choices": {
           "A": "Some equipment is not working.",
           "B": "Some documents are missing.",
@@ -2730,7 +2739,7 @@
       },
       {
         "slide_index": 110,
-        "question": "<strong>Example 03  </strong><br><strong>Question: </strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 03</span></strong><br>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?",
         "choices": {
           "A": "Some presenters will be late.",
           "B": "Some equipment is not working.",
@@ -2761,7 +2770,7 @@
     "practice": [
       {
         "slide_index": 113,
-        "question": "<strong>1. What are the men <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What are the men <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
         "choices": {
           "A": "The number of meeting rooms",
           "B": "The amount of storage space",
@@ -2791,7 +2800,7 @@
       },
       {
         "slide_index": 115,
-        "question": "<strong>2. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>? </strong>",
         "choices": {
           "A": "A brochure contains an error.",
           "B": "A shipment is late.",
@@ -2819,7 +2828,7 @@
       },
       {
         "slide_index": 117,
-        "question": "<strong>3. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>? </strong>",
         "choices": {
           "A": "Some paperwork has been lost.",
           "B": "Some equipment is broken.",
@@ -2849,7 +2858,7 @@
       },
       {
         "slide_index": 119,
-        "question": "<strong>4. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mentioned</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mentioned</strong>? </strong>",
         "choices": {
           "A": "A power cord is missing.",
           "B": "A microphone is not functioning properly.",
@@ -2883,7 +2892,7 @@
       },
       {
         "slide_index": 121,
-        "question": "<strong>5. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
         "choices": {
           "A": "A display area is not clean.",
           "B": "An appliance is broken.",
@@ -2911,7 +2920,7 @@
       },
       {
         "slide_index": 123,
-        "question": "<strong>6. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>? </strong>",
         "choices": {
           "A": "A password does not work.",
           "B": "A calculation was incorrect.",
@@ -2941,7 +2950,7 @@
       },
       {
         "slide_index": 125,
-        "question": "<strong>7. What does the man say he is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 07</span></strong><br><strong>What does the man say he is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
         "choices": {
           "A": "Staying under budget",
           "B": "Impressing a client",
@@ -2971,7 +2980,7 @@
       },
       {
         "slide_index": 127,
-        "question": "<strong>8. What is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08</span></strong><br><strong>What is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
         "choices": {
           "A": "How to lower costs",
           "B": "When to hold an event",
@@ -2999,7 +3008,7 @@
       },
       {
         "slide_index": 129,
-        "question": "<strong>9. What does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 09</span></strong><br><strong>What does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
         "choices": {
           "A": "Not being qualified",
           "B": "Not having enough time",
@@ -3029,7 +3038,7 @@
       },
       {
         "slide_index": 131,
-        "question": "<strong>10. What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 10</span></strong><br><strong>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?</strong>",
         "choices": {
           "A": "An invoice is incorrect.",
           "B": "A window is broken.",
@@ -3153,7 +3162,7 @@
     "examples": [
       {
         "slide_index": 136,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">calling</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">calling</strong>?",
         "choices": {
           "A": "To make an appointment",
           "B": "To rent a car",
@@ -3182,7 +3191,7 @@
       },
       {
         "slide_index": 138,
-        "question": "<strong>Example 02 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the man say he is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">busy</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the man say he is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">busy</strong>?",
         "choices": {
           "A": "He is moving into a different office.",
           "B": "He is meeting with some clients.",
@@ -3213,7 +3222,7 @@
     "practice": [
       {
         "slide_index": 141,
-        "question": "<strong>1. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">leaving early</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">leaving early</strong>? </strong>",
         "choices": {
           "A": "He has to catch a flight.",
           "B": "He needs time to eat lunch.",
@@ -3247,7 +3256,7 @@
       },
       {
         "slide_index": 143,
-        "question": "<strong>2. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">late</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">late</strong>? </strong>",
         "choices": {
           "A": "She could not find a tool.",
           "B": "She did not submit a report on time.",
@@ -3275,7 +3284,7 @@
       },
       {
         "slide_index": 145,
-        "question": "<strong>3. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">make an appointment</strong> for the man? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">make an appointment</strong> for the man? </strong>",
         "choices": {
           "A": "He has to take a fitness assessment.",
           "B": "He has to complete some paperwork.",
@@ -3311,7 +3320,7 @@
       },
       {
         "slide_index": 147,
-        "question": "<strong>4. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">at the store</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">at the store</strong>? </strong>",
         "choices": {
           "A": "To interview for a job",
           "B": "To make a delivery",
@@ -3339,7 +3348,7 @@
       },
       {
         "slide_index": 149,
-        "question": "<strong>5. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">apologize</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 05</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">apologize</strong>? </strong>",
         "choices": {
           "A": "She damaged an item.",
           "B": "She arrived late to work.",
@@ -3367,7 +3376,7 @@
       },
       {
         "slide_index": 151,
-        "question": "<strong>6. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">apologize</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">apologize</strong>? </strong>",
         "choices": {
           "A": "He lost the woman&#x27;s phone number.",
           "B": "A coupon has expired.",
@@ -3395,7 +3404,7 @@
       },
       {
         "slide_index": 153,
-        "question": "<strong>7. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">calling</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 07</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">calling</strong>? </strong>",
         "choices": {
           "A": "To complain about a delay",
           "B": "To interview for a job",
@@ -3423,7 +3432,7 @@
       },
       {
         "slide_index": 155,
-        "question": "<strong>8. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> will the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">talk to some cooks</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> will the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">talk to some cooks</strong>? </strong>",
         "choices": {
           "A": "To compliment their work",
           "B": "To ask for some advice",
@@ -3455,7 +3464,7 @@
       },
       {
         "slide_index": 157,
-        "question": "<strong>9. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> did the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">leave her previous job</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 09</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> did the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">leave her previous job</strong>? </strong>",
         "choices": {
           "A": "She began university studies.",
           "B": "Her commute was too long.",
@@ -3487,7 +3496,7 @@
       },
       {
         "slide_index": 159,
-        "question": "<strong>10. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">visiting the city</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 10</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">visiting the city</strong>? </strong>",
         "choices": {
           "A": "To see a museum exhibit",
           "B": "To attend a conference",
@@ -3525,14 +3534,16 @@
         "slide_index": 187,
         "text": [
           "<strong>II.3. CÂU HỎI 'WHAT DOES THE MAN / THE WOMAN SAY...?'</strong>",
-          "<strong>Một số câu hỏi \"What does the man / the woman say ...?\" thường gặp:</strong>",
-          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">he will do</strong>?</em>",
-          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">he needs to purchase</strong>?</em>",
-          "• <em>What does the woman say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">she would prefer to do</strong>?</em>",
-          "• <em>What does the man say <strong class=\"question-keyword\" style=\"color: #00B0F0;\">will take place in 2 weeks</strong>?</em>",
+          "<strong>Một số câu hỏi dạng \"What does the man / the woman say...?\" thường gặp:</strong>",
+          "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say about</strong> the new policy / schedule?</em>",
+          "• <em>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say she needs</strong> to purchase / change?</em>",
+          "• <em>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say she would prefer</strong> to do?</em>",
+          "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say will take place</strong> in two weeks?</em>",
+          "💡 <span style=\"font-size: 0.92em;\"><em>Lưu ý phân biệt:</em> Câu hỏi về hành động kế tiếp (<em>\"What will ... do next?\"</em>) thuộc dạng <strong>IV.1</strong>; còn <strong>II.3</strong> hỏi về <strong>thông tin / nhận định cụ thể</strong> mà người nói đề cập.</span>",
           "<strong>Chiến thuật làm bài:</strong>",
-          "• <em>Tập trung nghe giọng nam hoặc giọng nữ tuỳ theo yêu cầu câu hỏi.</em>",
-          "• <em>Xác định các từ khoá trước khi nghe: tên riêng, địa điểm, ngày tháng, động từ chính.</em>"
+          "• <strong>Xác định đúng giọng nam/nữ</strong> và từ khóa chính trong câu hỏi (tên riêng, địa điểm, thời gian, đối tượng được nhắc tới).",
+          "• <strong>Chú ý paraphrase:</strong> Thông tin người nói phát biểu gần như luôn được viết lại bằng từ đồng nghĩa ở đáp án đúng.",
+          "• <strong>Cẩn thận bẫy thông tin của người còn lại:</strong> Đáp án sai thường lấy đúng chi tiết có thật trong bài nhưng do người kia nói."
         ]
       }
     ],
@@ -3595,7 +3606,7 @@
     "examples": [
       {
         "slide_index": 188,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say will happen soon</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say will happen soon</strong>?",
         "choices": {
           "A": "Some patients will be transferred to another doctor.",
           "B": "Some employees will join a medical practice.",
@@ -3636,7 +3647,7 @@
       },
       {
         "slide_index": 190,
-        "question": "<strong>Example 02</strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say they will need to do</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say they will need to do</strong>?",
         "choices": {
           "A": "Rent storage space",
           "B": "Increase production",
@@ -3667,7 +3678,7 @@
     "practice": [
       {
         "slide_index": 193,
-        "question": "<strong>1. What does the man say he <strong class=\"question-keyword\" style=\"color: #00B0F0;\">would prefer to do</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What does the man say he <strong class=\"question-keyword\" style=\"color: #00B0F0;\">would prefer to do</strong>? </strong>",
         "choices": {
           "A": "Complete a task at a later time",
           "B": "Ask for a meal to be delivered",
@@ -3699,7 +3710,7 @@
       },
       {
         "slide_index": 195,
-        "question": "<strong>2. What does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What does the woman say she is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>? </strong>",
         "choices": {
           "A": "An inconvenient location",
           "B": "A missed deadline",
@@ -3727,7 +3738,7 @@
       },
       {
         "slide_index": 197,
-        "question": "<strong>3. What does the woman say is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">planned for Friday</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What does the woman say is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">planned for Friday</strong>? </strong>",
         "choices": {
           "A": "A product launch",
           "B": "An inspection",
@@ -3776,7 +3787,8 @@
         "text": [
           "• <strong><span style=\"color: #00B0F0;\">Cách thức làm bài</span></strong>",
           "o Tập trung vào giọng nam hoặc nữ tuỳ theo câu hỏi.",
-          "o Xác định từ khoá trước khi nghe: tên riêng, địa điểm, ngày tháng, động từ chính."
+          "o Xác định từ khoá trước khi nghe: tên riêng, địa điểm, ngày tháng, động từ chính.",
+          "o <strong>Phân biệt bẫy:</strong> Dạng <em>According to...</em> luôn hỏi thông tin <strong>theo lời một người cụ thể</strong> (hoặc một tài liệu/báo cáo được nhắc tới), không chọn thông tin do người còn lại đưa ra."
         ]
       }
     ],
@@ -3839,7 +3851,7 @@
     "examples": [
       {
         "slide_index": 201,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what has <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently changed</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what has <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently changed</strong>?",
         "choices": {
           "A": "Office hours",
           "B": "Job requirements",
@@ -3872,7 +3884,7 @@
       },
       {
         "slide_index": 203,
-        "question": "<strong>Example 02 </strong><br><strong>Question: </strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently happened</strong> in her department?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">recently happened</strong> in her department?",
         "choices": {
           "A": "A corporate policy was updated.",
           "B": "A supply order was mishandled.",
@@ -3905,7 +3917,7 @@
     "practice": [
       {
         "slide_index": 206,
-        "question": "<strong>1. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">happened last week</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">happened last week</strong>? </strong>",
         "choices": {
           "A": "An office door would not lock.",
           "B": "A sink was installed incorrectly.",
@@ -3935,7 +3947,7 @@
       },
       {
         "slide_index": 208,
-        "question": "<strong>2. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">caused the problem</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">caused the problem</strong>? </strong>",
         "choices": {
           "A": "Poor maintenance",
           "B": "Weather conditions",
@@ -3965,7 +3977,7 @@
       },
       {
         "slide_index": 210,
-        "question": "<strong>3. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">taking place next week</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">taking place next week</strong>? </strong>",
         "choices": {
           "A": "A career fair",
           "B": "A retirement celebration",
@@ -4083,7 +4095,7 @@
     "examples": [
       {
         "slide_index": 163,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask the man for</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask the man for</strong>?",
         "choices": {
           "A": "Some feedback",
           "B": "Some assistance",
@@ -4112,7 +4124,7 @@
       },
       {
         "slide_index": 165,
-        "question": "<strong>Example 02 </strong><br><strong>Question: </strong>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">request</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">request</strong>?",
         "choices": {
           "A": "Additional office supplies",
           "B": "Extra team members",
@@ -4145,7 +4157,7 @@
     "practice": [
       {
         "slide_index": 168,
-        "question": "<strong>1. What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">inquire about</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">inquire about</strong>? </strong>",
         "choices": {
           "A": "Comparing competitors&#x27; prices",
           "B": "Purchasing new software",
@@ -4175,7 +4187,7 @@
       },
       {
         "slide_index": 170,
-        "question": "<strong>2. What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask the man to do</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask the man to do</strong>? </strong>",
         "choices": {
           "A": "Attend a trade show",
           "B": "Join a leadership council",
@@ -4205,7 +4217,7 @@
       },
       {
         "slide_index": 172,
-        "question": "<strong>3. What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask the woman to do</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">ask the woman to do</strong>? </strong>",
         "choices": {
           "A": "Place an order",
           "B": "Recommend a product",
@@ -4257,7 +4269,9 @@
           "• <em><strong>You'll want to + Vo</strong></em>",
           "• <em><strong>Why don't you + Vo?</strong></em>",
           "• <em><strong>We should + Vo</strong></em>",
-          "💡 <strong>Lưu ý:</strong> Câu hỏi hỏi <strong>người đàn ông gợi ý</strong> làm gì thì tập trung vào <strong>giọng nam</strong> trong bài nghe. Câu hỏi hỏi <strong>người phụ nữ gợi ý</strong> làm gì thì tập trung vào <strong>giọng nữ</strong>."
+          "💡 <strong>Lưu ý:</strong> Câu hỏi hỏi <strong>người đàn ông gợi ý</strong> làm gì thì tập trung vào <strong>giọng nam</strong> trong bài nghe. Câu hỏi hỏi <strong>người phụ nữ gợi ý</strong> làm gì thì tập trung vào <strong>giọng nữ</strong>.",
+          "• <em><strong>How about / What about + V-ing / N?</strong></em>",
+          "• <em><strong>Let's + Vo / I can + Vo</strong> (lời đề nghị giúp đỡ — offer)</em>"
         ]
       }
     ],
@@ -4320,7 +4334,7 @@
     "examples": [
       {
         "slide_index": 176,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest the woman do</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest the woman do</strong>?",
         "choices": {
           "A": "Invite a friend to join her",
           "B": "Try a free class",
@@ -4351,7 +4365,7 @@
       },
       {
         "slide_index": 178,
-        "question": "<strong>Example 02</strong><br><strong>Question: </strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest doing</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest doing</strong>?",
         "choices": {
           "A": "Wearing a jacket",
           "B": "Using a credit card",
@@ -4390,7 +4404,7 @@
     "practice": [
       {
         "slide_index": 181,
-        "question": "<strong>1. What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest the man do</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest the man do</strong>? </strong>",
         "choices": {
           "A": "Check a Web site",
           "B": "Call a taxi",
@@ -4422,7 +4436,7 @@
       },
       {
         "slide_index": 183,
-        "question": "<strong>2. What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest</strong>? </strong>",
         "choices": {
           "A": "Replacing a membership card",
           "B": "Calling back later",
@@ -4450,7 +4464,7 @@
       },
       {
         "slide_index": 185,
-        "question": "<strong>3. What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest</strong>?</strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest</strong>?</strong>",
         "choices": {
           "A": "Going to the train station together",
           "B": "Searching online for an address",
@@ -4507,7 +4521,8 @@
         "text": [
           "<strong>Chiến thuật làm bài:</strong>",
           "• Tập trung nghe <strong>lượt nói cuối cùng</strong> của người đàn ông hoặc người phụ nữ, từ đó suy ra người đó sẽ làm gì tiếp theo.",
-          "• Với dạng câu hỏi này, đặc biệt chú ý nghe các <strong>cụm từ ở thì tương lai</strong> (<em>will, plan to, be going to...</em>)."
+          "• Với dạng câu hỏi này, đặc biệt chú ý nghe các <strong>cụm từ ở thì tương lai</strong> (<em>will, plan to, be going to...</em>).",
+          "• <strong>Bẫy thường gặp:</strong> Đáp án sai thường là việc <em>đã làm xong</em> (quá khứ/hiện tại hoàn thành) hoặc việc của người còn lại trong hội thoại."
         ]
       }
     ],
@@ -4570,7 +4585,7 @@
     "examples": [
       {
         "slide_index": 214,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>What will the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">do next</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br>What will the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">do next</strong>?",
         "choices": {
           "A": "Give a tour",
           "B": "Read a manual",
@@ -4603,7 +4618,7 @@
       },
       {
         "slide_index": 216,
-        "question": "<strong>Example 02</strong><br><strong>Question: </strong>What does the man say he will <strong class=\"question-keyword\" style=\"color: #00B0F0;\">do next</strong>?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br>What does the man say he will <strong class=\"question-keyword\" style=\"color: #00B0F0;\">do next</strong>?",
         "choices": {
           "A": "Speak with a colleague",
           "B": "Conduct an interview",
@@ -4638,7 +4653,7 @@
     "practice": [
       {
         "slide_index": 219,
-        "question": "<strong>1. What will the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">most likely do next</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What will the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">most likely do next</strong>? </strong>",
         "choices": {
           "A": "Check some equipment",
           "B": "Speak with a manager",
@@ -4670,7 +4685,7 @@
       },
       {
         "slide_index": 221,
-        "question": "<strong>2. What will the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">most likely do next</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What will the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">most likely do next</strong>? </strong>",
         "choices": {
           "A": "Postpone a meeting",
           "B": "Follow up on a request",
@@ -4704,7 +4719,7 @@
       },
       {
         "slide_index": 223,
-        "question": "<strong>3. What does the woman say she will <strong class=\"question-keyword\" style=\"color: #00B0F0;\">do next</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What does the woman say she will <strong class=\"question-keyword\" style=\"color: #00B0F0;\">do next</strong>? </strong>",
         "choices": {
           "A": "Taste some samples",
           "B": "Request some maintenance",
@@ -4822,7 +4837,7 @@
     "examples": [
       {
         "slide_index": 227,
-        "question": "<strong>Example 01 </strong><br><strong>Question: </strong>Why does the man say, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">the Number 10 bus stops right outside our building</strong>&quot;?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 01</span></strong><br>Why does the man say, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">the Number 10 bus stops right outside our building</strong>&quot;?",
         "choices": {
           "A": "To recommend that the woman take the bus",
           "B": "To request that a bus route be extended",
@@ -4861,7 +4876,7 @@
       },
       {
         "slide_index": 229,
-        "question": "<strong>Example 02 </strong><br><strong>Question: </strong>Why does the woman say, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">We actually have a new company logo</strong>&quot;?",
+        "question": "<strong><span style=\"color: #FF0000;\">EXAMPLE 02</span></strong><br>Why does the woman say, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">We actually have a new company logo</strong>&quot;?",
         "choices": {
           "A": "To compliment a colleague",
           "B": "To reassure a client",
@@ -4894,7 +4909,7 @@
     "practice": [
       {
         "slide_index": 232,
-        "question": "<strong>1. What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">imply when he says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">I used to work at a hardware store</strong>&quot;? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">imply when he says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">I used to work at a hardware store</strong>&quot;? </strong>",
         "choices": {
           "A": "He can fix a problem.",
           "B": "He has experience in customer service.",
@@ -4926,7 +4941,7 @@
       },
       {
         "slide_index": 234,
-        "question": "<strong>2. What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we&#x27;d really like to fill the position this week</strong>&quot;? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we&#x27;d really like to fill the position this week</strong>&quot;? </strong>",
         "choices": {
           "A": "A candidate should decide quickly.",
           "B": "An alternative plan needs to be approved.",
@@ -4958,7 +4973,7 @@
       },
       {
         "slide_index": 236,
-        "question": "<strong>3. What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we&#x27;ve done that for three years in a row</strong>&quot;? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we&#x27;ve done that for three years in a row</strong>&quot;? </strong>",
         "choices": {
           "A": "She does not have much experience with a task.",
           "B": "She thinks an activity has been popular.",
