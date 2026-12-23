@@ -709,7 +709,8 @@ window.part04Data = [
         ],
         "transcript": [
           "<strong><span style=\"color: #000000;\">W:</span></strong><span style=\"color: #000000;\"> </span><strong><span style=\"color: #FF0000;\">(1) </span></strong><span style=\"color: #000000;\">I&#x27;m glad to see all of our cooks here for this early morning meeting. I have something to tell you about this weekend&#x27;s menu</span><span style=\"color: #000000;\">. </span><strong><span style=\"color: #FF0000;\">(2) </span></strong><span style=\"color: #000000;\">One of our suppliers had a problem with his trucks, so we didn&#x27;t receive our delivery from them. This won&#x27;t affect anything on our menu except for Saturday&#x27;s dinner special</span><span style=\"color: #000000;\">. What I&#x27;d like you all to do is think about another dish you can cook for Saturday evening. There&#x27;s still time to reprint the menu. </span><strong><span style=\"color: #FF0000;\">(3)</span></strong><span style=\"color: #000000;\"> </span><span style=\"color: #000000;\">E-mail me any ideas you have by four p.m. today</span><span style=\"color: #000000;\">. </span>"
-        ]
+        ],
+        "image": "data/graphics/part04/topic2_q88.png"
       },
       {
         "set_index": 4,
@@ -1956,7 +1957,8 @@ window.part04Data = [
         ],
         "transcript": [
           "<strong>W:</strong> Good morning. <strong><span style=\"color: #FF0000;\">(1)</span></strong> We&#x27;re happy you&#x27;ve joined our team at BG Gardening Service. I&#x27;d like to tell you about some of the landscaping you&#x27;ll be responsible for. Our gardening company maintains the outdoor areas at the Delville Shopping Complex, and you&#x27;ll be doing your first job over there today. Look at this map of the shopping complex. <strong><span style=\"color: #FF0000;\">(2)</span></strong> In the lower left, where Elm Road and Main Street meet, there&#x27;s a small building. You&#x27;ll be responsible for the gardens around that building. <strong><span style=\"color: #FF0000;\">(3)</span></strong> I&#x27;ll explain more at the site. Let&#x27;s head over there now so I can show you in person."
-        ]
+        ],
+        "image": "data/graphics/part04/topic5_q253.png"
       },
       {
         "set_index": 5,
@@ -2444,7 +2446,8 @@ window.part04Data = [
         ],
         "transcript": [
           "<strong>W:</strong> Good morning. <strong><span style=\"color: #FF0000;\">(1)</span></strong> I called this staff meeting to discuss the reorganization of our warehouse. On average, each of you spends five minutes finding the products you need to complete an order for shipment. But, I think we can get that number down by making the most popular items easier to find. Here&#x27;s a map of the warehouse. <strong><span style=\"color: #FF0000;\">(2)</span></strong> I&#x27;ve added some new shelving units between the order station and the employee lounge. That&#x27;s where we&#x27;ll place our high-demand products. Now, I&#x27;ll need some people to help rearrange the inventory. So, <strong><span style=\"color: #FF0000;\">(3)</span></strong> if you&#x27;re willing to work a few extra hours, please add your name to the sign-up sheet in my office."
-        ]
+        ],
+        "image": "data/graphics/part04/topic6_q320.png"
       }
     ]
   },

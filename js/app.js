@@ -2285,7 +2285,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 490: "data/graphics/Slide490.png",
                 540: "data/graphics/Slide540.png"
             };
-            const imgSrc = q.graphic || CROPPED_GRAPHICS[q.slide_index] || null;
+            const imgSrc = q.graphic || q.image || CROPPED_GRAPHICS[q.slide_index] || null;
             if (imgSrc) {
                 graphicHtml = `
                     <div class="visual-graphic-container" style="margin: 16px 0; text-align: center; width: 100%;">
@@ -11488,7 +11488,7 @@ document.addEventListener("DOMContentLoaded", () => {
     /* -------------------------------------------------------------
        5.5 TRANSLATION HTML BUILDERS
        ------------------------------------------------------------- */
-    function renderQuestionTextHtml(q, idLabel, textPrefix = "") {
+    function renderQuestionTextHtmlP4(q, idLabel, textPrefix = "") {
         let qText = q.question;
         if (qText) {
             qText = qText.replace(/^(?:<[^>]*>|\s)*Question\s*\d+[\.\:]?(?:<\/[^>]*>|\s)*/i, "");
@@ -11512,22 +11512,18 @@ document.addEventListener("DOMContentLoaded", () => {
                          lowerQViet.includes("nhìn vào sơ đồ");
                          
         if (isVisual) {
-            const CROPPED_GRAPHICS_P4 = {
-                27: "data/graphics/part04/practice2_q2.png"
-            };
-            let imgSrc = `../TOEIC PART 04/Slide${q.slide_index}.png`;
-            if (CROPPED_GRAPHICS_P4[q.slide_index]) {
-                imgSrc = CROPPED_GRAPHICS_P4[q.slide_index];
+            const imgSrc = q.graphic || q.image || null;
+            if (imgSrc) {
+                graphicHtml = `
+                    <div class="visual-graphic-container" style="margin: 16px 0; text-align: center; width: 100%;">
+                        <img class="visual-graphic-img" 
+                             src="${imgSrc}" 
+                             onerror="this.style.display='none';"
+                             style="max-width: 100%; max-height: 450px; border: 2px solid var(--border); border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); display: block; margin: 0 auto;" 
+                             alt="Look at the graphic">
+                    </div>
+                `;
             }
-            graphicHtml = `
-                <div class="visual-graphic-container" style="margin: 16px 0; text-align: center; width: 100%;">
-                    <img class="visual-graphic-img" 
-                         src="${imgSrc}" 
-                         onerror="this.onerror=null; this.src='../TOEIC PART 04/Slide${q.slide_index}.png';"
-                         style="max-width: 100%; max-height: 450px; border: 2px solid var(--border); border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); display: block; margin: 0 auto;" 
-                         alt="Look at the graphic (Slide ${q.slide_index})">
-                </div>
-            `;
         }
 
         if (!qViet) {
@@ -12030,7 +12026,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     qCard.style.marginTop = "16px";
                     
                     const choicesHtml = renderChoicesHtml(q, false);
-                    const questionTextHtml = renderQuestionTextHtml(q, `exset-q-${q.slide_index}`, `<strong>QUESTION ${q.id}:</strong> `);
+                    const questionTextHtml = renderQuestionTextHtmlP4(q, `exset-q-${q.slide_index}`, `<strong>QUESTION ${q.id}:</strong> `);
                     
                     qCard.innerHTML = `
                         ${questionTextHtml}
@@ -12148,7 +12144,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 qCard.style.padding = "24px";
                 
                 const choicesHtml = renderChoicesHtml(ex, false);
-                const questionTextHtml = renderQuestionTextHtml(ex, `ex-single-${ex.slide_index}`, `<strong>EXAMPLE ${exIdx + 1}:</strong> `);
+                const questionTextHtml = renderQuestionTextHtmlP4(ex, `ex-single-${ex.slide_index}`, `<strong>EXAMPLE ${exIdx + 1}:</strong> `);
                 
                 let explanationHtml = "";
                 if (ex.explanation) {
@@ -12324,7 +12320,7 @@ document.addEventListener("DOMContentLoaded", () => {
         qCard.style.padding = "24px";
         
         const choicesHtml = renderChoicesHtml(q, false);
-        const questionTextHtml = renderQuestionTextHtml(q, `pr-${q.slide_index}`, `<strong>QUESTION:</strong> `);
+        const questionTextHtml = renderQuestionTextHtmlP4(q, `pr-${q.slide_index}`, `<strong>QUESTION:</strong> `);
         
         let explanationHtml = "";
         if (q.explanation) {
@@ -12564,7 +12560,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 `<span style="color: var(--success); margin-left: 10px; font-size: 0.9rem; font-weight: 700;">✔️ ĐÚNG</span>` : 
                 `<span style="color: var(--danger); margin-left: 10px; font-size: 0.85rem; font-weight: 700;">❌ SAI (Chọn ${userAnswer || "Trống"})</span>`;
             
-            const questionTextHtml = renderQuestionTextHtml(q, `rev-q-${q.slide_index}`, `<strong>QUESTION ${idx + 1}:</strong> `);
+            const questionTextHtml = renderQuestionTextHtmlP4(q, `rev-q-${q.slide_index}`, `<strong>QUESTION ${idx + 1}:</strong> `);
             
             let explanationHtml = "";
             if (q.explanation) {
@@ -12755,7 +12751,7 @@ document.addEventListener("DOMContentLoaded", () => {
             
             const savedAns = state.setQuiz.answers[q.slide_index];
             const choicesHtml = renderChoicesHtml(q, setAlreadySubmitted, savedAns);
-            const questionTextHtml = renderQuestionTextHtml(q, `set-q-${q.slide_index}`, `<strong>QUESTION ${q.id}:</strong> `);
+            const questionTextHtml = renderQuestionTextHtmlP4(q, `set-q-${q.slide_index}`, `<strong>QUESTION ${q.id}:</strong> `);
             
             qCard.innerHTML = `
                 ${questionTextHtml}
@@ -13180,7 +13176,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 imgDiv.style.textAlign = "center";
                 imgDiv.style.marginTop = "20px";
                 imgDiv.style.marginBottom = "20px";
-                imgDiv.innerHTML = `<img src="data/graphics/part04/${set.image}" alt="Graphic for Set ${set.set_index}" style="max-width: 100%; max-height: 400px; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">`;
+                const imgSrc = set.image.startsWith("http") || set.image.startsWith("data/") || set.image.startsWith("media/")
+                    ? set.image
+                    : `data/graphics/part04/${set.image}`;
+                imgDiv.innerHTML = `<img src="${imgSrc}" alt="Graphic for Set ${set.set_index}" style="max-width: 100%; max-height: 400px; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">`;
                 setWrapper.appendChild(imgDiv);
             }
             
@@ -13200,7 +13199,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     `<span style="color: var(--success); margin-left: 10px; font-size: 0.85rem; font-weight: 700;">✔️ ĐÚNG</span>` : 
                     `<span style="color: var(--danger); margin-left: 10px; font-size: 0.85rem; font-weight: 700;">❌ SAI (Chọn ${savedAns || "Trống"})</span>`;
                 
-                const questionTextHtml = renderQuestionTextHtml(q, `rev-set-q-${q.slide_index}`, `<strong>QUESTION ${q.id}:</strong> `);
+                const questionTextHtml = renderQuestionTextHtmlP4(q, `rev-set-q-${q.slide_index}`, `<strong>QUESTION ${q.id}:</strong> `);
                 
                 qCard.innerHTML = `
                     <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom: 10px; width:100%;">
