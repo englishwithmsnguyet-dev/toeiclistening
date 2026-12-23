@@ -227,7 +227,8 @@ window.part02Data = [
             "ipa": "/ˌsiː ef ˈəʊ/",
             "vi": "GIÁM ĐỐC TÀI CHÍNH"
           }
-        ]
+        ],
+        "title": "1.2. TỪ VỰNG CHỈ CHỨC VỤ"
       },
       {
         "type": "example",
@@ -370,7 +371,8 @@ window.part02Data = [
             "ipa": "/ˌɑːr ən ˈdiː dɪˈpɑːrtmənt /",
             "vi": "PHÒNG NGHIÊN CỨU & PHÁT TRIỂN"
           }
-        ]
+        ],
+        "title": "1.3. TỪ VỰNG CHỈ PHÒNG BAN"
       },
       {
         "type": "example",
@@ -438,7 +440,8 @@ window.part02Data = [
             "ipa": "/ˈnəʊ wʌn/ - /ˈnəʊbədi/",
             "vi": "KHÔNG AI"
           }
-        ]
+        ],
+        "title": "1.4. ĐẠI TỪ BẤT ĐỊNH"
       },
       {
         "type": "table",
@@ -733,7 +736,8 @@ window.part02Data = [
             "ipa": "/tuː ðə pəʊst ˈɒfɪs/",
             "vi": "TỚI BƯU ĐIỆN"
           }
-        ]
+        ],
+        "title": "2.1. CỤM GIỚI TỪ CHỈ NƠI CHỐN"
       },
       {
         "type": "theory",
