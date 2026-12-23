@@ -5299,3 +5299,59 @@ body:not(.light-mode) .dict-item-play-btn {
     background: var(--accent-soft) !important;
     border-color: var(--accent) !important;
 }
+
+/* Clean 3-row collapsible sidebar group (matching TOEIC Reading Part 5) */
+.sidebar-part-group {
+    margin: 4px 4px 8px 14px;
+    padding: 8px 8px 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: rgba(95, 154, 139, 0.04);
+}
+.sidebar-sub-link,
+.sidebar-accordion-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 10px;
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    color: var(--text-muted);
+    font-family: var(--font-heading) !important;
+    font-size: 0.78rem;
+    font-weight: 700 !important;
+    letter-spacing: 0.03em;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+.sidebar-sub-link:hover,
+.sidebar-accordion-btn:hover,
+.sidebar-accordion-btn.open,
+.sidebar-sub-link.active {
+    color: var(--accent-ink);
+    background: var(--accent-soft);
+}
+.sidebar-sub-link svg,
+.sidebar-accordion-btn svg {
+    flex-shrink: 0;
+    opacity: 0.9;
+}
+.sidebar-accordion-btn .acc-chevron {
+    margin-left: auto;
+    opacity: 0.7;
+    transition: transform 0.2s ease;
+}
+.sidebar-accordion-btn.open .acc-chevron {
+    transform: rotate(90deg);
+}
+.sidebar-accordion-body {
+    margin: 4px 0 6px 10px !important;
+    padding-left: 8px !important;
+    border-left: 1px solid var(--border) !important;
+}
+.sidebar.collapsed .sidebar-part-group {
+    display: none !important;
+}

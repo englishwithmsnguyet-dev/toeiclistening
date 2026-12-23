@@ -1158,22 +1158,47 @@ document.addEventListener("DOMContentLoaded", () => {
     function togglePart3Submenu(expand) {
         if (expand) {
             part3SubmenuContainer.style.display = "block";
-            part3ExpandIcon.innerHTML = icons.chevronUp;
+            part3ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>`;
         } else {
             part3SubmenuContainer.style.display = "none";
-            part3ExpandIcon.innerHTML = icons.chevronDown;
+            part3ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
         }
     }
 
     function togglePart4Submenu(expand) {
         if (expand) {
             part4SubmenuContainer.style.display = "block";
-            part4ExpandIcon.innerHTML = icons.chevronUp;
+            part4ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>`;
         } else {
             part4SubmenuContainer.style.display = "none";
-            part4ExpandIcon.innerHTML = icons.chevronDown;
+            part4ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
         }
     }
+
+    // Wire 3-row sidebar accordions & TỔNG QUAN links (Parts 01–04)
+    document.querySelectorAll(".sidebar-accordion-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const target = document.getElementById(btn.getAttribute("data-target"));
+            if (!target) return;
+            const isOpen = target.style.display === "flex";
+            target.style.display = isOpen ? "none" : "flex";
+            btn.classList.toggle("open", !isOpen);
+        });
+    });
+    document.querySelectorAll(".sidebar-sub-link[data-overview-part]").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const p = btn.getAttribute("data-overview-part");
+            if (isContentLocked(Number(p))) { switchView("part" + p); return; }
+            document.querySelectorAll(".sidebar-sub-link, .submenu-item").forEach(el => el.classList.remove("active"));
+            btn.classList.add("active");
+            if (p === "1") { switchView("part1"); loadSectionP1("overview"); }
+            else if (p === "2") { switchView("part2"); loadSectionP2("overview"); }
+            else if (p === "3") { switchView("part3"); loadSection("overview"); }
+            else if (p === "4") { switchView("part4"); loadSectionP4("overview"); }
+        });
+    });
 
     function switchView(viewName) {
         if (viewName === "part2" && isContentLocked(2)) {
@@ -1676,6 +1701,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Render Dạng câu hỏi (concepts) using the category tree
         categoryTree.forEach(node => {
+            if (node.id === "overview") return;
             if (node.type === "item") {
                 const submenuItem = document.createElement("div");
                 submenuItem.className = "submenu-item";
@@ -1838,6 +1864,7 @@ document.addEventListener("DOMContentLoaded", () => {
         part1TopicsNavList.innerHTML = "";
 
         categoryTreeP1.forEach(node => {
+            if (node.id === "overview") return;
             if (node.type === "item") {
                 const submenuItem = document.createElement("div");
                 submenuItem.className = "submenu-item";
@@ -1939,6 +1966,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Render Dạng câu hỏi (concepts) using the category tree P4
         categoryTreeP4.forEach(node => {
+            if (node.id === "overview") return;
             if (node.type === "item") {
                 const submenuItem = document.createElement("div");
                 submenuItem.className = "submenu-item";
@@ -6477,6 +6505,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (typeof categoryTreeP2 !== "undefined") {
             categoryTreeP2.forEach(node => {
+                if (node.id === "overview") return;
                 if (node.type === "item") {
                     const submenuItem = document.createElement("div");
                     submenuItem.className = "submenu-item";
