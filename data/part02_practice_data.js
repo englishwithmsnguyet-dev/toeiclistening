@@ -4,7 +4,7 @@
 window.part02PracticeData = [
   {
     "id": "test_01",
-    "title": "TEST 01",
+    "title": "ETS 2024 - TEST 01",
     "type": "practice_test",
     "audio": "media/part02_practice/test_01.mp3",
     "total_questions": 25,
@@ -951,7 +951,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_02",
-    "title": "TEST 02",
+    "title": "ETS 2024 - TEST 02",
     "type": "practice_test",
     "audio": "media/part02_practice/test_02.mp3",
     "total_questions": 25,
@@ -1706,7 +1706,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_03",
-    "title": "TEST 03",
+    "title": "ETS 2024 - TEST 03",
     "type": "practice_test",
     "audio": "media/part02_practice/test_03.mp3",
     "total_questions": 25,
@@ -2497,7 +2497,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_04",
-    "title": "TEST 04",
+    "title": "ETS 2024 - TEST 04",
     "type": "practice_test",
     "audio": "media/part02_practice/test_04.mp3",
     "total_questions": 25,
@@ -3234,7 +3234,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_05",
-    "title": "TEST 05",
+    "title": "ETS 2024 - TEST 05",
     "type": "practice_test",
     "audio": "media/part02_practice/test_05.mp3",
     "total_questions": 25,
@@ -3971,7 +3971,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_06",
-    "title": "TEST 06",
+    "title": "ETS 2024 - TEST 06",
     "type": "practice_test",
     "audio": "media/part02_practice/test_06.mp3",
     "total_questions": 25,
@@ -4738,7 +4738,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_07",
-    "title": "TEST 07",
+    "title": "ETS 2024 - TEST 07",
     "type": "practice_test",
     "audio": "media/part02_practice/test_07.mp3",
     "total_questions": 25,
@@ -5523,7 +5523,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_08",
-    "title": "TEST 08",
+    "title": "ETS 2024 - TEST 08",
     "type": "practice_test",
     "audio": "media/part02_practice/test_08.mp3",
     "total_questions": 25,
@@ -6278,7 +6278,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_09",
-    "title": "TEST 09",
+    "title": "ETS 2024 - TEST 09",
     "type": "practice_test",
     "audio": "media/part02_practice/test_09.mp3",
     "total_questions": 25,
@@ -7039,7 +7039,7 @@ window.part02PracticeData = [
   },
   {
     "id": "test_10",
-    "title": "TEST 10",
+    "title": "ETS 2024 - TEST 10",
     "type": "practice_test",
     "audio": "media/part02_practice/test_10.mp3",
     "total_questions": 25,

@@ -2565,7 +2565,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <p>Mỗi đoạn hội thoại gồm 03 câu hỏi đi kèm. Nội dung thường xoay quanh các tình huống trong công việc và đời sống hàng ngày như họp hành, mua sắm, dịch vụ...</p>
                     </div>
                     <div class="rule-card">
-                        <div class="rule-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a5 5 0 0 0-5 5v3.18a3 3 0 0 0-.58 1.7l1 5A3 3 0 0 0 10.38 18h3.24a3 3 0 0 0 3-2.12l1-5a3 3 0 0 0-.58-1.7V6a5 5 0 0 0-5-5z"/></svg></div>
+                        <div class="rule-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
                         <h4>Chỉ Được Nghe 1 Lần</h4>
                         <p>Thí sinh không được nghe lại lần thứ hai. Hãy tập trung cao độ ngay khi âm thanh bắt đầu phát và không phân tâm khi bỏ lỡ từ khóa.</p>
                     </div>
@@ -11719,7 +11719,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <p>Mỗi bài nói chuyện ngắn gồm 03 câu hỏi đi kèm. Nội dung thường xoay quanh các thông báo trong công việc, tin tức, diễn văn, và đời sống hàng ngày...</p>
                     </div>
                     <div class="rule-card">
-                        <div class="rule-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a5 5 0 0 0-5 5v3.18a3 3 0 0 0-.58 1.7l1 5A3 3 0 0 0 10.38 18h3.24a3 3 0 0 0 3-2.12l1-5a3 3 0 0 0-.58-1.7V6a5 5 0 0 0-5-5z"/></svg></div>
+                        <div class="rule-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
                         <h4>Chỉ Được Nghe 1 Lần</h4>
                         <p>Thí sinh không được nghe lại lần thứ hai. Hãy tập trung cao độ ngay khi âm thanh bắt đầu phát và không phân tâm khi bỏ lỡ từ khóa.</p>
                     </div>

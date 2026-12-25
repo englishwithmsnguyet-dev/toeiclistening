@@ -5406,6 +5406,104 @@ body:not(.light-mode) .dict-item-play-btn {
         white-space: normal;
     }
 }
+
+/* Harmonize Part 02 cards, vocab, audio buttons & semantic inline colors (Light + Dark) */
+.p2-hero {
+    background: linear-gradient(135deg, #0d2522 0%, #164b42 62%, #2d6f62 100%) !important;
+    border: 1px solid rgba(167, 206, 194, 0.22) !important;
+    color: #f3f7f5 !important;
+    border-radius: 22px !important;
+}
+.p2-hero-title { color: #f3f7f5 !important; }
+.p2-hero-subtitle { color: rgba(241, 245, 249, 0.88) !important; }
+
+.p2-theory-card,
+.p2-table-card,
+.p2-vocab-box,
+.p2-ex-card {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 18px !important;
+    box-shadow: var(--shadow-card) !important;
+}
+.p2-theory-title .p2-title-text,
+.p2-text-line,
+.p2-vocab-vi,
+.p2-ex-q-text {
+    color: var(--text-main) !important;
+}
+.p2-theory-title .icon {
+    background: var(--accent-soft) !important;
+    color: var(--accent-ink) !important;
+    border-color: var(--border) !important;
+}
+.p2-vocab-item {
+    background: rgba(95, 154, 139, 0.05) !important;
+    border: 1px solid var(--border) !important;
+}
+.p2-vocab-item:hover {
+    background: var(--accent-soft) !important;
+    border-color: var(--border-hover) !important;
+}
+.p2-vocab-en {
+    color: var(--accent-ink) !important;
+}
+.p2-vocab-ipa {
+    color: var(--text-muted) !important;
+}
+.p2-ex-badge {
+    background: var(--accent-soft) !important;
+    color: var(--accent-ink) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 999px !important;
+}
+.p2-play-btn {
+    background: linear-gradient(135deg, #164b42 0%, #2d6f62 100%) !important;
+    color: #ffffff !important;
+    border-radius: 999px !important;
+    box-shadow: 0 6px 16px rgba(22, 75, 66, 0.26) !important;
+}
+body:not(.light-mode) .p2-play-btn {
+    background: linear-gradient(135deg, #a7cec2 0%, #5f9a8b 100%) !important;
+    color: #0d2522 !important;
+}
+.p2-interactive-btn {
+    background: var(--bg-card) !important;
+    border: 1.5px solid var(--border-hover) !important;
+    color: var(--text-main) !important;
+}
+.p2-interactive-btn:hover {
+    background: var(--accent-soft) !important;
+    border-color: var(--accent) !important;
+    color: var(--accent-ink) !important;
+}
+.p2-subheading-line {
+    background: var(--accent-soft) !important;
+    border-left: 4px solid var(--accent) !important;
+    color: var(--accent-ink) !important;
+}
+.p2-text-highlight {
+    background: rgba(226, 177, 91, 0.1) !important;
+    border-left: 4px solid var(--color-gold) !important;
+    color: var(--text-main) !important;
+}
+.p2-table-header {
+    background: var(--accent-soft) !important;
+    color: var(--accent-ink) !important;
+}
+/* Harmonize legacy inline semantic colors (#0284c7 / #7c3aed / #dc2626) inside P2 theory cards */
+.p2-theory-card [style*="color: #0284c7"],
+.p2-theory-card [style*="color:#0284c7"] {
+    color: var(--accent-ink) !important;
+}
+.p2-theory-card [style*="color: #7c3aed"],
+.p2-theory-card [style*="color:#7c3aed"] {
+    color: var(--color-gold) !important;
+}
+body:not(.light-mode) .p2-theory-card [style*="color: #dc2626"],
+body:not(.light-mode) .p2-theory-card [style*="color:#dc2626"] {
+    color: #fda4af !important;
+}
 .app-header h1 {
     letter-spacing: 0.03em !important;
 }

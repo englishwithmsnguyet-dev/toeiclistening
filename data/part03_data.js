@@ -377,7 +377,7 @@ window.part03Data = [
         "title": "Ví dụ 1",
         "transcript": [
           "<strong>W: </strong>In <strong><span style=\"color: #FF0000;\">sports</span></strong> news, our own Easton Jaguars won today’s <strong><span style=\"color: #FF0000;\">soccer match</span></strong><strong> </strong>against the Portville Lions. Here to tell us about the game is Aaron Parker, the <strong><span style=\"color: #FF0000;\">goalkeeper</span></strong> for the Jaguars. Mr. Parker, thanks for joining us.",
-          "<strong>M: </strong>Thanks for having me. Today&#x27;s game was challenging - it started to rain early on, and the storm didn&#x27;t let up for nearly an hour. There were several times when we lost control of <strong><span style=\"color: #FF0000;\">the ball</span></strong><strong> </strong>because <strong><span style=\"color: #FF0000;\">the field</span></strong><strong> </strong>was so wet and slippery."
+          "<strong>M: </strong>Thanks for having me. Today's game was challenging - it started to rain early on, and the storm didn't let up for nearly an hour. There were several times when we lost control of <strong><span style=\"color: #FF0000;\">the ball</span></strong><strong> </strong>because <strong><span style=\"color: #FF0000;\">the field</span></strong><strong> </strong>was so wet and slippery."
         ],
         "vietnamese_question": "Chủ đề của cuộc trò chuyện là gì?",
         "vietnamese_choices": {
@@ -405,8 +405,8 @@ window.part03Data = [
         "audio": "part03/media2.mp3",
         "title": "Ví dụ 2",
         "transcript": [
-          "<strong>M: </strong>All right, let&#x27;s start the meeting. <strong><span style=\"color: #FF0000;\">How were our clothing sales for June?</span></strong>",
-          "<strong>W:</strong> Well, sales went up three percent from last month. But <span style=\"color: #FF0000;\">customers</span> didn&#x27;t respond as well as usual to our big semiannual sale."
+          "<strong>M: </strong>All right, let's start the meeting. <strong><span style=\"color: #FF0000;\">How were our clothing sales for June?</span></strong>",
+          "<strong>W:</strong> Well, sales went up three percent from last month. But <span style=\"color: #FF0000;\">customers</span> didn't respond as well as usual to our big semiannual sale."
         ],
         "vietnamese_question": "Những người nói đang thảo luận về sản phẩm nào?",
         "vietnamese_choices": {
@@ -435,8 +435,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media3.mp3",
         "transcript": [
-          "<strong>M:</strong> Hi. Ms. Larson. <strong><span style=\"color: #FF0000;\">Thanks for agreeing to review the budget report that I prepared</span></strong>. I wanted to make sure that I did it correctly since it&#x27;s my first time.",
-          "<strong>W:</strong> Yes, Jason, it looked very good overall. The only thing I&#x27;ll need you to do is to add more details to the expenditures list. We like to have every office supply itemized."
+          "<strong>M:</strong> Hi. Ms. Larson. <strong><span style=\"color: #FF0000;\">Thanks for agreeing to review the budget report that I prepared</span></strong>. I wanted to make sure that I did it correctly since it's my first time.",
+          "<strong>W:</strong> Yes, Jason, it looked very good overall. The only thing I'll need you to do is to add more details to the expenditures list. We like to have every office supply itemized."
         ],
         "vietnamese_question": "Chủ đề chính của cuộc trò chuyện là gì?",
         "vietnamese_choices": {
@@ -463,8 +463,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media4.mp3",
         "transcript": [
-          "<strong>W:</strong> Thank you for agreeing to meet me for this interview. <strong><span style=\"color: #FF0000;\">The readers of Auto World Magazine are eager to hear about your company&#x27;s plans for a new car manufacturing plant</span></strong>.",
-          "<strong>M:</strong> Yes, we&#x27;ll be opening a facility in Indonesia soon. We currently have two plants in this country, so we&#x27;re looking forward to expanding our production capabilities overseas."
+          "<strong>W:</strong> Thank you for agreeing to meet me for this interview. <strong><span style=\"color: #FF0000;\">The readers of Auto World Magazine are eager to hear about your company's plans for a new car manufacturing plant</span></strong>.",
+          "<strong>M:</strong> Yes, we'll be opening a facility in Indonesia soon. We currently have two plants in this country, so we're looking forward to expanding our production capabilities overseas."
         ],
         "vietnamese_question": "Chủ đề chính của cuộc trò chuyện là gì?",
         "vietnamese_choices": {
@@ -492,7 +492,7 @@ window.part03Data = [
         "audio": "part03/media5.mp3",
         "transcript": [
           "<strong>W:</strong> Hello, welcome to the Klineston Hotel. How can I help you?",
-          "<strong>M:</strong> Hi, I&#x27;m Kris Wattana from Trouville Development Corporation. <strong><span style=\"color: #FF0000;\">I reserved your large meeting room for this afternoon. My colleague and I want to get everything in order before the three o&#x27;clock start time</span></strong>."
+          "<strong>M:</strong> Hi, I'm Kris Wattana from Trouville Development Corporation. <strong><span style=\"color: #FF0000;\">I reserved your large meeting room for this afternoon. My colleague and I want to get everything in order before the three o'clock start time</span></strong>."
         ],
         "vietnamese_question": "Cuộc trò chuyện chủ yếu nói về điều gì?",
         "vietnamese_choices": {
@@ -511,7 +511,7 @@ window.part03Data = [
         "slide_index": 17,
         "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 04</span></strong><br><strong>What type of <strong class=\"question-keyword\" style=\"color: #00B0F0;\">event</strong> are the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discussing</strong>? </strong>",
         "choices": {
-          "A": "A shareholders&#x27; meeting",
+          "A": "A shareholders' meeting",
           "B": "A press conference",
           "C": "A job fair",
           "D": "A product demonstration"
@@ -519,8 +519,8 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media6.mp3",
         "transcript": [
-          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Hi, </span></strong><strong><span style=\"color: #FF0000;\">Haruto</span></strong><strong><span style=\"color: #FF0000;\">, have you picked the caterer for the shareholders&#x27; meeting?</span></strong><strong> </strong>We want everything to go smoothly.",
-          "<strong>M:</strong> I haven&#x27;t decided yet, but I&#x27;ve got quotes from a few local caterers. Our budget&#x27;s pretty tight so I&#x27;m leaning toward Star Restaurant. They have the least expensive lunch service."
+          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Hi, </span></strong><strong><span style=\"color: #FF0000;\">Haruto</span></strong><strong><span style=\"color: #FF0000;\">, have you picked the caterer for the shareholders' meeting?</span></strong><strong> </strong>We want everything to go smoothly.",
+          "<strong>M:</strong> I haven't decided yet, but I've got quotes from a few local caterers. Our budget's pretty tight so I'm leaning toward Star Restaurant. They have the least expensive lunch service."
         ],
         "vietnamese_question": "Người nói đang thảo luận về loại sự kiện nào?",
         "vietnamese_choices": {
@@ -547,8 +547,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media7.mp3",
         "transcript": [
-          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Excuse me, sir, but I think you&#x27;re in my seat, 14-A?</span></strong>",
-          "<strong>M:</strong> Let me take a look at my ticket.…hmm, no, it seems I&#x27;m in the right place. My ticket says 14-A as well."
+          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Excuse me, sir, but I think you're in my seat, 14-A?</span></strong>",
+          "<strong>M:</strong> Let me take a look at my ticket.…hmm, no, it seems I'm in the right place. My ticket says 14-A as well."
         ],
         "vietnamese_question": "Hai người đang thảo luận về điều gì?",
         "vietnamese_choices": {
@@ -576,7 +576,7 @@ window.part03Data = [
         "audio": "part03/media8.mp3",
         "transcript": [
           "<strong>M1:</strong> <strong><span style=\"color: #FF0000;\">Susan, thanks for watching us practice our presentation about this new marketing campaign</span></strong>.",
-          "<strong>M2:</strong> Yes, we really appreciate it. Now that we&#x27;ve finished, do you have any comments? We&#x27;re showing it to our client next week, so your feedback will be really helpful."
+          "<strong>M2:</strong> Yes, we really appreciate it. Now that we've finished, do you have any comments? We're showing it to our client next week, so your feedback will be really helpful."
         ],
         "vietnamese_question": "Hai người đang thảo luận về điều gì?",
         "vietnamese_choices": {
@@ -603,8 +603,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media9.mp3",
         "transcript": [
-          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Takumi, I&#x27;m planning to attend the company health fair on Monday</span></strong>. Would you be interested in going together?",
-          "<strong>M:</strong> Oh, I&#x27;m on vacation next week. I did go last year-it was really great. I learned some exercises and stretches that are helpful for office workers like us. I still do them every day."
+          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Takumi, I'm planning to attend the company health fair on Monday</span></strong>. Would you be interested in going together?",
+          "<strong>M:</strong> Oh, I'm on vacation next week. I did go last year-it was really great. I learned some exercises and stretches that are helpful for office workers like us. I still do them every day."
         ],
         "vietnamese_question": "Hai người đang thảo luận về điều gì?",
         "vietnamese_choices": {
@@ -632,7 +632,7 @@ window.part03Data = [
         "audio": "part03/media10.mp3",
         "transcript": [
           "<strong>W:</strong> Good morning, Tushar. <strong><span style=\"color: #FF0000;\">Have you seen the marketing report for our furniture business?</span></strong>",
-          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Not yet. How do the data look?</span></strong><strong> </strong>Did we get a profile of who&#x27;s shopping at our stores?"
+          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Not yet. How do the data look?</span></strong><strong> </strong>Did we get a profile of who's shopping at our stores?"
         ],
         "vietnamese_question": "Người nói đang thảo luận về thông tin gì?",
         "vietnamese_choices": {
@@ -659,8 +659,8 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media11.mp3",
         "transcript": [
-          "<strong>W:</strong> Welcome to Shana&#x27;s Gym! Do you have your member card?",
-          "<strong>M:</strong> I&#x27;m actually not a member yet. I&#x27;m new to the area, and I&#x27;m trying to decide on a gym to join.",
+          "<strong>W:</strong> Welcome to Shana's Gym! Do you have your member card?",
+          "<strong>M:</strong> I'm actually not a member yet. I'm new to the area, and I'm trying to decide on a gym to join.",
           "<strong>W:</strong> Well, welcome to town! <strong><span style=\"color: #FF0000;\">We actually offer a weeklong free trial period for first-time customers</span></strong>. That way you can see if you like the gym before you sign a contract.",
           "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">That sounds perfect! Does the free trial include the fitness classes?</span></strong>"
         ],
@@ -693,7 +693,7 @@ window.part03Data = [
         "transcript": [
           "<strong>W:</strong> Hi, Roger. <strong><span style=\"color: #FF0000;\">I have a question about my trip to the conference next month</span></strong>.",
           "<strong>M:</strong> Oh, the one in Chicago? Sure, what is it?",
-          "<strong>W: </strong><strong><span style=\"color: #FF0000;\">It&#x27;s about booking my flight. I was planning to fly home right after the conference ends</span></strong>. But I noticed that flights for the next day are 400 dollars cheaper."
+          "<strong>W: </strong><strong><span style=\"color: #FF0000;\">It's about booking my flight. I was planning to fly home right after the conference ends</span></strong>. But I noticed that flights for the next day are 400 dollars cheaper."
         ],
         "vietnamese_question": "Người phụ nữ hỏi về điều gì?",
         "vietnamese_choices": {
@@ -1389,7 +1389,7 @@ window.part03Data = [
         "title": "Ví dụ 1",
         "transcript": [
           "<strong>M: </strong>Excuse me. My mobile phone is out of power. <strong><span style=\"color: #FF0000;\">Are there any tables here at the café that are near a wall socket, so I can charge my phone while I have some coffee?</span></strong>",
-          "<strong>W:</strong> Well, we only have a few outlets. And it looks like all the tables near them are occupied. I&#x27;m sorry about that."
+          "<strong>W:</strong> Well, we only have a few outlets. And it looks like all the tables near them are occupied. I'm sorry about that."
         ],
         "vietnamese_question": "Những người nói đang ở đâu?",
         "vietnamese_choices": {
@@ -1418,7 +1418,7 @@ window.part03Data = [
         "title": "Ví dụ 2",
         "transcript": [
           "<strong>W:</strong> OK, Mr. Patel. <strong><span style=\"color: #FF0000;\">Did the doctor want you to make another appointment?</span></strong>",
-          "<strong>M:</strong> Yes, but I&#x27;ll have to check my work calendar.",
+          "<strong>M:</strong> Yes, but I'll have to check my work calendar.",
           "<strong>W:</strong> You can now make appointments on our Web site if you have an account. Just log on and view available times online."
         ],
         "vietnamese_question": "Nhiều khả năng những người nói đang ở đâu?",
@@ -1449,9 +1449,9 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media15.mp3",
         "transcript": [
-          "<strong>W:</strong> Welcome to Metropolitan TV! My name&#x27;s Naomi and I&#x27;m in charge of your new employee orientation here at the television studio. I&#x27;ll show you around and then introduce you to your manager.",
-          "<strong>M:</strong> Thanks. I&#x27;m excited to work in the entertainment industry. This is a whole new aspect of accounting for me.",
-          "<strong>W:</strong> Great! <strong><span style=\"color: #FF0000;\">Now, this is where you&#x27;ll be working. All of the other accountants work in offices in this hall, too, as do the directors of the shows</span></strong>."
+          "<strong>W:</strong> Welcome to Metropolitan TV! My name's Naomi and I'm in charge of your new employee orientation here at the television studio. I'll show you around and then introduce you to your manager.",
+          "<strong>M:</strong> Thanks. I'm excited to work in the entertainment industry. This is a whole new aspect of accounting for me.",
+          "<strong>W:</strong> Great! <strong><span style=\"color: #FF0000;\">Now, this is where you'll be working. All of the other accountants work in offices in this hall, too, as do the directors of the shows</span></strong>."
         ],
         "vietnamese_question": "Người đàn ông sẽ làm việc ở bộ phận nào?",
         "vietnamese_choices": {
@@ -1480,7 +1480,7 @@ window.part03Data = [
         "audio": "part03/media16.mp3",
         "transcript": [
           "<strong>M:</strong> Wow, look at all these people! <strong><span style=\"color: #FF0000;\">Is this train always so crowded?</span></strong>",
-          "<strong>W:</strong> Not usually. The football championship is this afternoon... <strong><span style=\"color: #FF0000;\">Let&#x27;s walk to the back of the train... should be a lot of empty seats there</span></strong>."
+          "<strong>W:</strong> Not usually. The football championship is this afternoon... <strong><span style=\"color: #FF0000;\">Let's walk to the back of the train... should be a lot of empty seats there</span></strong>."
         ],
         "vietnamese_question": "Cuộc trò chuyện rất có thể đang diễn ra ở đâu?",
         "vietnamese_choices": {
@@ -1535,9 +1535,9 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media18.mp3",
         "transcript": [
-          "<strong>W: </strong>Excuse me, sir, but I think you&#x27;re in my seat, 14-A?",
-          "<strong>M: </strong>Let me take a look at my ticket……hmm, no, it seems I&#x27;m in the right place. My ticket says 14-A as well.",
-          "<strong>W: </strong><strong><span style=\"color: #FF0000;\">Well ... this is train car five. Are you sure you&#x27;re in the right car?</span></strong>"
+          "<strong>W: </strong>Excuse me, sir, but I think you're in my seat, 14-A?",
+          "<strong>M: </strong>Let me take a look at my ticket……hmm, no, it seems I'm in the right place. My ticket says 14-A as well.",
+          "<strong>W: </strong><strong><span style=\"color: #FF0000;\">Well ... this is train car five. Are you sure you're in the right car?</span></strong>"
         ],
         "vietnamese_question": "Cuộc trò chuyện đang diễn ra ở đâu?",
         "vietnamese_choices": {
@@ -1565,8 +1565,8 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media19.mp3",
         "transcript": [
-          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Jackie, some of our hotel guests would like to see the symphony orchestra perform tomorrow night</span></strong>. I&#x27;ve called the box office a couple of times to book tickets for them, but I just get a recording.",
-          "<strong>W: </strong>Well, I&#x27;ve got a brochure about another classical music performance happening tomorrow night at a different venue. Why don&#x27;t you ask our guests if they&#x27;d be interested in seeing that show instead?"
+          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Jackie, some of our hotel guests would like to see the symphony orchestra perform tomorrow night</span></strong>. I've called the box office a couple of times to book tickets for them, but I just get a recording.",
+          "<strong>W: </strong>Well, I've got a brochure about another classical music performance happening tomorrow night at a different venue. Why don't you ask our guests if they'd be interested in seeing that show instead?"
         ],
         "vietnamese_question": "Những người nói làm việc ở đâu?",
         "vietnamese_choices": {
@@ -1593,11 +1593,11 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media20.mp3",
         "transcript": [
-          "<strong>M:</strong> Hey, Sunisa. <strong><span style=\"color: #FF0000;\">We&#x27;re about to leave to cater the event at Kimball Medical Foundation, but there aren&#x27;t enough cups</span></strong>. Do you know where I can find some?",
-          "<strong>W:</strong> Oh no. I ordered some from our supplier two days ago, but they still haven&#x27;t delivered them. This isn&#x27;t the first time this has happened.",
-          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Well, we&#x27;re supposed to start setting up our tables at Kimball Medical by nine-thirty, so what do you suggest? </span></strong>I don&#x27;t have time to stop by a store on the way.",
-          "<strong>W:</strong> OK, I can help out. I&#x27;ll go buy more and bring them to you.",
-          "<strong>M:</strong> Thanks. I&#x27;ll text you when we get there, so you know where to find us."
+          "<strong>M:</strong> Hey, Sunisa. <strong><span style=\"color: #FF0000;\">We're about to leave to cater the event at Kimball Medical Foundation, but there aren't enough cups</span></strong>. Do you know where I can find some?",
+          "<strong>W:</strong> Oh no. I ordered some from our supplier two days ago, but they still haven't delivered them. This isn't the first time this has happened.",
+          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Well, we're supposed to start setting up our tables at Kimball Medical by nine-thirty, so what do you suggest? </span></strong>I don't have time to stop by a store on the way.",
+          "<strong>W:</strong> OK, I can help out. I'll go buy more and bring them to you.",
+          "<strong>M:</strong> Thanks. I'll text you when we get there, so you know where to find us."
         ],
         "vietnamese_question": "Những người nói rất có thể làm việc ở đâu?",
         "vietnamese_choices": {
@@ -1627,10 +1627,10 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media21.mp3",
         "transcript": [
-          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Ms. Chin, Ms. Frankel, I&#x27;m sorry that the gallery hasn&#x27;t been looking very tidy lately</span></strong>. I&#x27;ve been so busy with all the artwork that we&#x27;ve been receiving that I haven&#x27;t had time to focus on cleaning.",
-          "<strong>W:</strong> Oh, I know. <strong><span style=\"color: #FF0000;\">The gallery&#x27;s been so busy that it&#x27;s hard to keep up with sweeping and dusting the main display area</span></strong>. Why don&#x27;t we hire a cleaning service?",
+          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Ms. Chin, Ms. Frankel, I'm sorry that the gallery hasn't been looking very tidy lately</span></strong>. I've been so busy with all the artwork that we've been receiving that I haven't had time to focus on cleaning.",
+          "<strong>W:</strong> Oh, I know. <strong><span style=\"color: #FF0000;\">The gallery's been so busy that it's hard to keep up with sweeping and dusting the main display area</span></strong>. Why don't we hire a cleaning service?",
           "<strong>M:</strong> Sure. I can call a few local cleaning services to get some prices.",
-          "<strong>W:</strong> That&#x27;d be great. Thanks for bringing this up."
+          "<strong>W:</strong> That'd be great. Thanks for bringing this up."
         ],
         "vietnamese_question": "Những người nói rất có thể làm việc ở đâu?",
         "vietnamese_choices": {
@@ -1659,10 +1659,10 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media22.mp3",
         "transcript": [
-          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Excuse me, I&#x27;m ready to check out of the hotel</span></strong>.",
+          "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Excuse me, I'm ready to check out of the hotel</span></strong>.",
           "<strong>W:</strong> I can help you with that. How was your stay?",
           "<strong>M:</strong> The room was very nice, but the parking garage is so small. There were never any available parking spots, so I ended up having to pay to park on the street.",
-          "<strong>W:</strong> I&#x27;m sorry about that. The good news is, we&#x27;re scheduled to begin construction next week to expand the parking garage. Next time you won&#x27;t have that problem."
+          "<strong>W:</strong> I'm sorry about that. The good news is, we're scheduled to begin construction next week to expand the parking garage. Next time you won't have that problem."
         ],
         "vietnamese_question": "Người phụ nữ làm việc ở đâu?",
         "vietnamese_choices": {
@@ -1692,11 +1692,11 @@ window.part03Data = [
         "audio": "part03/media23.mp3",
         "transcript": [
           "<strong>M:</strong> <strong><span style=\"color: #FF0000;\">Hi, welcome to Gold Pyramid Clothing</span></strong>.",
-          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Hi, I bought a shirt here for my son, but unfortunately, he doesn&#x27;t like the color</span></strong>. What&#x27;s your return policy?",
-          "<strong>M: </strong>As long as it hasn&#x27;t been more than 30 days since you purchased the item, and you have a receipt, you can receive a full refund.",
+          "<strong>W:</strong> <strong><span style=\"color: #FF0000;\">Hi, I bought a shirt here for my son, but unfortunately, he doesn't like the color</span></strong>. What's your return policy?",
+          "<strong>M: </strong>As long as it hasn't been more than 30 days since you purchased the item, and you have a receipt, you can receive a full refund.",
           "<strong>W:</strong> Hmm, actually, I seem to have lost my receipt.",
-          "<strong>M:</strong> Well, then I can&#x27;t give you a refund. But you can exchange it for a different color.",
-          "<strong>W:</strong> OK. I&#x27;ll do that then.",
+          "<strong>M:</strong> Well, then I can't give you a refund. But you can exchange it for a different color.",
+          "<strong>W:</strong> OK. I'll do that then.",
           "<strong>M:</strong> Sure! I think we have that shirt in stock in black and green."
         ],
         "vietnamese_question": "Những người nói rất có thể đang ở đâu?",
@@ -1729,12 +1729,12 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media24.mp3",
         "transcript": [
-          "<strong>W: </strong><strong><span style=\"color: #FF0000;\">Hi, Jorge, How&#x27;s preparation coming along for the new sculpture exhibit?</span></strong>",
-          "<strong>M:</strong> Well, we&#x27;re a little bit behind actually... <strong><span style=\"color: #FF0000;\">the Museum of Plastic Arts is loaning us several sculptures, but the shipment&#x27;s been delayed</span></strong>.",
+          "<strong>W: </strong><strong><span style=\"color: #FF0000;\">Hi, Jorge, How's preparation coming along for the new sculpture exhibit?</span></strong>",
+          "<strong>M:</strong> Well, we're a little bit behind actually... <strong><span style=\"color: #FF0000;\">the Museum of Plastic Arts is loaning us several sculptures, but the shipment's been delayed</span></strong>.",
           "<strong>W:</strong> Oh, no. Is there any way I can help?",
           "<strong>M:</strong> Well... the rest of the sculptures should be here this afternoon, and this is the list of things that still need to get done.",
-          "<strong>W:</strong> Hmm... how about you finish setting up the final pieces, and I&#x27;ll upload photographs of the completed displays to our Web site?",
-          "<strong>M:</strong> That&#x27;d be great - thanks!"
+          "<strong>W:</strong> Hmm... how about you finish setting up the final pieces, and I'll upload photographs of the completed displays to our Web site?",
+          "<strong>M:</strong> That'd be great - thanks!"
         ],
         "vietnamese_question": "Cuộc trò chuyện rất có thể đang diễn ra ở đâu?",
         "vietnamese_choices": {
@@ -2193,7 +2193,7 @@ window.part03Data = [
         "audio": "part03/media25.mp3",
         "title": "Ví dụ 1",
         "transcript": [
-          "<strong>W: </strong>Hi, if you&#x27;re ready to <span style=\"color: #FF0000;\">check out</span>, I can help you at <span style=\"color: #FF0000;\">register</span> two.",
+          "<strong>W: </strong>Hi, if you're ready to <span style=\"color: #FF0000;\">check out</span>, I can help you at <span style=\"color: #FF0000;\">register</span> two.",
           "<strong>M</strong>: Thanks. By the way, I saw a sign in front of the grocery store about a new delivery service?"
         ],
         "vietnamese_question": "Người phụ nữ nhiều khả năng là ai?",
@@ -2223,7 +2223,7 @@ window.part03Data = [
         "title": "Ví dụ 2",
         "transcript": [
           "<strong>M</strong>: Ms. Batra, how does the <span style=\"color: #FF0000;\">stage</span> look to you? Is the <span style=\"color: #FF0000;\">piano</span> in the right place?",
-          "<strong>W</strong>: The stage arrangement is fine. But can we make sure that there&#x27;ll be enough background lighting? I want all the members of <span style=\"color: #FF0000;\">my band </span>to be visible."
+          "<strong>W</strong>: The stage arrangement is fine. But can we make sure that there'll be enough background lighting? I want all the members of <span style=\"color: #FF0000;\">my band </span>to be visible."
         ],
         "vietnamese_question": "Người phụ nữ nhiều khả năng là ai?",
         "vietnamese_choices": {
@@ -2251,8 +2251,8 @@ window.part03Data = [
         "audio": "part03/media27.mp3",
         "title": "Ví dụ 3",
         "transcript": [
-          "<strong>W1:</strong> Hi Juan, welcome to your first day at TKZ <span style=\"color: #FF0000;\">Accounting</span>. I&#x27;m Kate, from the training division of <span style=\"color: #FF0000;\">Human Resources</span>.",
-          "<strong>W2:</strong> And I&#x27;m Rachel Goldberg. We organize new-hire training for all the <span style=\"color: #FF0000;\">accountants</span>, so we&#x27;ll be working with you closely over the next week."
+          "<strong>W1:</strong> Hi Juan, welcome to your first day at TKZ <span style=\"color: #FF0000;\">Accounting</span>. I'm Kate, from the training division of <span style=\"color: #FF0000;\">Human Resources</span>.",
+          "<strong>W2:</strong> And I'm Rachel Goldberg. We organize new-hire training for all the <span style=\"color: #FF0000;\">accountants</span>, so we'll be working with you closely over the next week."
         ],
         "vietnamese_question": "Nhiều khả năng vị trí công việc của người đàn ông là gì?",
         "vietnamese_choices": {
@@ -2281,8 +2281,8 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media28.mp3",
         "transcript": [
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Thank you for agreeing to meet me for this interview</span>. The readers of Auto World Magazine are eager to hear about your company&#x27;s plans for a new car manufacturing plant.",
-          "<strong>M</strong>: Yes, we&#x27;ll be opening a facility in Indonesia soon. We currently have two plants in this country, so we&#x27;re looking forward to expanding our production capabilities overseas."
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Thank you for agreeing to meet me for this interview</span>. The readers of Auto World Magazine are eager to hear about your company's plans for a new car manufacturing plant.",
+          "<strong>M</strong>: Yes, we'll be opening a facility in Indonesia soon. We currently have two plants in this country, so we're looking forward to expanding our production capabilities overseas."
         ],
         "vietnamese_question": "Người phụ nữ rất có thể là ai?",
         "vietnamese_choices": {
@@ -2309,8 +2309,8 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media29.mp3",
         "transcript": [
-          "<strong>M</strong>: <span style=\"color: #FF0000;\">I think the restaurant&#x27;s going to get some nice publicity by being in the community festival this weekend</span>. It&#x27;ll be a great way to get customers interested in our food.",
-          "<strong>W</strong>: It&#x27;s definitely good advertising. Aren&#x27;t you working the first day of the festival?"
+          "<strong>M</strong>: <span style=\"color: #FF0000;\">I think the restaurant's going to get some nice publicity by being in the community festival this weekend</span>. It'll be a great way to get customers interested in our food.",
+          "<strong>W</strong>: It's definitely good advertising. Aren't you working the first day of the festival?"
         ],
         "vietnamese_question": "Những người nói rất có thể là ai?",
         "vietnamese_choices": {
@@ -2327,7 +2327,7 @@ window.part03Data = [
       },
       {
         "slide_index": 88,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman's job</strong>? </strong>",
         "choices": {
           "A": "Lab technician",
           "B": "Receptionist",
@@ -2337,8 +2337,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media30.mp3",
         "transcript": [
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi, Mr. Lin, I&#x27;m calling from Central Dentistry. You have an appointment with Dr. Sumner on June eighth at two P.M</span>. I was wondering if we&#x27;d be able to move your appointment to three o&#x27;clock.",
-          "<strong>M</strong>: Well, I have a sales call scheduled that morning, but I think three o&#x27;clock would be all right."
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi, Mr. Lin, I'm calling from Central Dentistry. You have an appointment with Dr. Sumner on June eighth at two P.M</span>. I was wondering if we'd be able to move your appointment to three o'clock.",
+          "<strong>M</strong>: Well, I have a sales call scheduled that morning, but I think three o'clock would be all right."
         ],
         "vietnamese_question": "Công việc của người phụ nữ rất có thể là gì?",
         "vietnamese_choices": {
@@ -2366,7 +2366,7 @@ window.part03Data = [
         "audio": "part03/media31.mp3",
         "transcript": [
           "<strong>M</strong>: <span style=\"color: #FF0000;\">Crocker Sporting Goods, how may I help you</span>?",
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hello, I have to change the delivery address of a package I ordered from your Web site</span>. It&#x27;s being sent to my new home in Chicago, but my move-in date got delayed, so I won&#x27;t be there. Can my package be sent to my current address instead?"
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hello, I have to change the delivery address of a package I ordered from your Web site</span>. It's being sent to my new home in Chicago, but my move-in date got delayed, so I won't be there. Can my package be sent to my current address instead?"
         ],
         "vietnamese_question": "Người đàn ông rất có thể là ai?",
         "vietnamese_choices": {
@@ -2394,7 +2394,7 @@ window.part03Data = [
         "audio": "part03/media32.mp3",
         "transcript": [
           "<strong>W</strong>: <span style=\"color: #FF0000;\">Welcome to Woodford Electronics! How may I help you?</span>",
-          "<strong>M</strong>: <span style=\"color: #FF0000;\">Well, I purchased this digital camera yesterday from your store</span> - but when I try to preview the photos I&#x27;ve taken, an error code displays on the screen."
+          "<strong>M</strong>: <span style=\"color: #FF0000;\">Well, I purchased this digital camera yesterday from your store</span> - but when I try to preview the photos I've taken, an error code displays on the screen."
         ],
         "vietnamese_question": "Người phụ nữ rất có thể là ai?",
         "vietnamese_choices": {
@@ -2411,7 +2411,7 @@ window.part03Data = [
       },
       {
         "slide_index": 94,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job title</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong>What most likely is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman's job title</strong>? </strong>",
         "choices": {
           "A": "Custodian",
           "B": "Locksmith",
@@ -2421,8 +2421,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media33.mp3",
         "transcript": [
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Good afternoon, I&#x27;m from Star Locksmiths</span>. I&#x27;m here about a door that isn&#x27;t locking properly.",
-          "<strong>M</strong>: Thank you for coming so quickly. It&#x27;s a major security concern that one of our doors doesn&#x27;t lock."
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Good afternoon, I'm from Star Locksmiths</span>. I'm here about a door that isn't locking properly.",
+          "<strong>M</strong>: Thank you for coming so quickly. It's a major security concern that one of our doors doesn't lock."
         ],
         "vietnamese_question": "Chức danh công việc của người phụ nữ rất có thể là gì?",
         "vietnamese_choices": {
@@ -2449,7 +2449,7 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media34.mp3",
         "transcript": [
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi, I&#x27;m Rebecca from Howard Property Management</span>. I&#x27;m glad both of you could make it today. Let me show you around the office space available for lease here.",
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi, I'm Rebecca from Howard Property Management</span>. I'm glad both of you could make it today. Let me show you around the office space available for lease here.",
           "<strong>M</strong>: Wow, this office is really nice. What do you think, Brian?"
         ],
         "vietnamese_question": "Người phụ nữ rất có thể là ai?",
@@ -2477,8 +2477,8 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media35.mp3",
         "transcript": [
-          "<strong>M</strong>: <span style=\"color: #FF0000;\">Deborah, I want to introduce Ken Jacobs. He&#x27;s the architect who&#x27;ll be doing the remodeling plans for the restaurant</span>.",
-          "<strong>W</strong>: Oh, nice to meet you, Mr. Jacobs. We&#x27;re excited about the remodeling. One of our main priorities is to increase our seating capacity."
+          "<strong>M</strong>: <span style=\"color: #FF0000;\">Deborah, I want to introduce Ken Jacobs. He's the architect who'll be doing the remodeling plans for the restaurant</span>.",
+          "<strong>W</strong>: Oh, nice to meet you, Mr. Jacobs. We're excited about the remodeling. One of our main priorities is to increase our seating capacity."
         ],
         "vietnamese_question": "Ken Jacobs là ai?",
         "vietnamese_choices": {
@@ -2495,7 +2495,7 @@ window.part03Data = [
       },
       {
         "slide_index": 100,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 09</span></strong><br><strong>What is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman&#x27;s job</strong>? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 09</span></strong><br><strong>What is <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the woman's job</strong>? </strong>",
         "choices": {
           "A": "Travel agent",
           "B": "Pilot",
@@ -2505,8 +2505,8 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media36.mp3",
         "transcript": [
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi. This is Thalia Rosen from Transport Today Magazine. I&#x27;m calling about the article I&#x27;m working on</span>. Can I speak with Jorgen Schmidt, please?",
-          "<strong>M</strong>: This is Jorgen. It&#x27;s nice to hear from you again. Did you enjoy the tour of our assembly plant last week?"
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi. This is Thalia Rosen from Transport Today Magazine. I'm calling about the article I'm working on</span>. Can I speak with Jorgen Schmidt, please?",
+          "<strong>M</strong>: This is Jorgen. It's nice to hear from you again. Did you enjoy the tour of our assembly plant last week?"
         ],
         "vietnamese_question": "Công việc của người phụ nữ là gì?",
         "vietnamese_choices": {
@@ -2533,8 +2533,8 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media37.mp3",
         "transcript": [
-          "<strong>W</strong>: Mr. Potter? My name is Aki Kimura. <span style=\"color: #FF0000;\">I manage the Pine Street Apartments, and I&#x27;m calling to see whether you&#x27;ve made a decision about renting the unit I showed you last week</span>.",
-          "<strong>M</strong>: Actually, I&#x27;m still thinking about it. I really like the updated kitchen -plus, it&#x27;s close to my work. But the apartment isn&#x27;t very big. I have a lot of furniture, and I don&#x27;t think all of it will fit in that apartment."
+          "<strong>W</strong>: Mr. Potter? My name is Aki Kimura. <span style=\"color: #FF0000;\">I manage the Pine Street Apartments, and I'm calling to see whether you've made a decision about renting the unit I showed you last week</span>.",
+          "<strong>M</strong>: Actually, I'm still thinking about it. I really like the updated kitchen -plus, it's close to my work. But the apartment isn't very big. I have a lot of furniture, and I don't think all of it will fit in that apartment."
         ],
         "vietnamese_question": "Người phụ nữ là ai?",
         "vietnamese_choices": {
@@ -2573,13 +2573,13 @@ window.part03Data = [
         "slide_index": 105,
         "text": [
           "<strong><span style=\"color: #00B0F0;\">Một số dấu hiệu, từ vựng báo hiệu vấn đề </span></strong>",
-          "o <em>I&#x27;m sorry but ...</em>",
+          "o <em>I'm sorry but ...</em>",
           "o <em>Unfortunately, / Actually, / However, / But ... </em>",
-          "o <em>Here&#x27;s the problem (issue).</em>",
-          "o <em>We&#x27;re having trouble + </em><em><strong>V-ing</strong></em><em>.</em>",
-          "o <em>I&#x27;m worried (concerned) about ...</em>",
+          "o <em>Here's the problem (issue).</em>",
+          "o <em>We're having trouble + </em><em><strong>V-ing</strong></em><em>.</em>",
+          "o <em>I'm worried (concerned) about ...</em>",
           "o <em>I noticed ...</em>",
-          "o <em>S + isn&#x27;t working / functioning.</em>",
+          "o <em>S + isn't working / functioning.</em>",
           "o <em>S + be + delayed. </em>"
         ]
       },
@@ -2690,8 +2690,8 @@ window.part03Data = [
         "audio": "part03/media38.mp3",
         "title": "Ví dụ 1",
         "transcript": [
-          "<strong>W</strong>: Mr. Potter? My name is Aki Kimura. I manage the Pine Street Apartments, and I&#x27;m calling to see whether you&#x27;ve made a decision about renting the unit I showed you last week?",
-          "<strong>M</strong>: Actually, I&#x27;m still thinking about it. I really like the <span style=\"color: #FF0000;\">updated kitchen </span>- plus, it&#x27;s close to my work. But the apartment <span style=\"color: #FF0000;\">isn&#x27;t</span> very <span style=\"color: #FF0000;\">big</span>. I have a lot of furniture, and <span style=\"color: #FF0000;\">I don&#x27;t think </span>all of it will fit in that apartment."
+          "<strong>W</strong>: Mr. Potter? My name is Aki Kimura. I manage the Pine Street Apartments, and I'm calling to see whether you've made a decision about renting the unit I showed you last week?",
+          "<strong>M</strong>: Actually, I'm still thinking about it. I really like the <span style=\"color: #FF0000;\">updated kitchen </span>- plus, it's close to my work. But the apartment <span style=\"color: #FF0000;\">isn't</span> very <span style=\"color: #FF0000;\">big</span>. I have a lot of furniture, and <span style=\"color: #FF0000;\">I don't think </span>all of it will fit in that apartment."
         ],
         "vietnamese_question": "Người đàn ông đề cập đến vấn đề gì?",
         "vietnamese_choices": {
@@ -2721,7 +2721,7 @@ window.part03Data = [
         "transcript": [
           "<strong>W</strong>: Hi, Makoto. Sorry to bother you, but <span style=\"color: #FF0000;\">where</span> will our department <span style=\"color: #FF0000;\">meeting</span> be this afternoon?",
           "<strong>M</strong>: I <span style=\"color: #FF0000;\">scheduled</span> it in the conference room on the first <span style=\"color: #FF0000;\">floor</span>, Room 176.",
-          "W: Oh, but ... the <span style=\"color: #FF0000;\">projector</span> in that room isn&#x27;t working."
+          "W: Oh, but ... the <span style=\"color: #FF0000;\">projector</span> in that room isn't working."
         ],
         "vietnamese_question": "Người phụ nữ đề cập đến vấn đề gì?",
         "vietnamese_choices": {
@@ -2751,7 +2751,7 @@ window.part03Data = [
         "title": "Ví dụ 3",
         "transcript": [
           "<strong>M</strong>: Eun-Mi, the new employees will be here in just a few minutes. Is everything set up for their training?",
-          "<strong>W</strong>: Mostly-all of the manuals and training binders are ready to go, and I have the presentation slides on my computer. But there&#x27;s one problem... I just tried to <span style=\"color: #FF0000;\">turn on </span>the projector, but it isn&#x27;t <span style=\"color: #FF0000;\">working</span>."
+          "<strong>W</strong>: Mostly-all of the manuals and training binders are ready to go, and I have the presentation slides on my computer. But there's one problem... I just tried to <span style=\"color: #FF0000;\">turn on </span>the projector, but it isn't <span style=\"color: #FF0000;\">working</span>."
         ],
         "vietnamese_question": "Người phụ nữ đề cập đến vấn đề gì?",
         "vietnamese_choices": {
@@ -2780,9 +2780,9 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media41.mp3",
         "transcript": [
-          "<strong>W:</strong> Hi, I&#x27;m Rebecca from Howard Property Management. I&#x27;m glad both of you could make it today. Let me show you around the office space available for lease here.",
+          "<strong>W:</strong> Hi, I'm Rebecca from Howard Property Management. I'm glad both of you could make it today. Let me show you around the office space available for lease here.",
           "<strong>M1:</strong> Wow, this office is really nice. What do you think, Brian?",
-          "<strong>M2:</strong> Well, it is nice, but most of our time is spent in meetings. <span style=\"color: #FF0000;\">I think we&#x27;d need more meeting rooms than this space has</span>."
+          "<strong>M2:</strong> Well, it is nice, but most of our time is spent in meetings. <span style=\"color: #FF0000;\">I think we'd need more meeting rooms than this space has</span>."
         ],
         "vietnamese_question": "Những người đàn ông lo ngại về điều gì?",
         "vietnamese_choices": {
@@ -2810,8 +2810,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media42.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, Jorge. How&#x27;s preparation coming along for the new sculpture exhibit?",
-          "<strong>M</strong>: Well, we&#x27;re a little bit behind actually ... <span style=\"color: #FF0000;\">the Museum of Plastic Arts is loaning us several sculptures, but the shipment&#x27;s been delayed</span>."
+          "<strong>W</strong>: Hi, Jorge. How's preparation coming along for the new sculpture exhibit?",
+          "<strong>M</strong>: Well, we're a little bit behind actually ... <span style=\"color: #FF0000;\">the Museum of Plastic Arts is loaning us several sculptures, but the shipment's been delayed</span>."
         ],
         "vietnamese_question": "Người đàn ông đề cập đến vấn đề gì?",
         "vietnamese_choices": {
@@ -2839,8 +2839,8 @@ window.part03Data = [
         "audio": "part03/media43.mp3",
         "transcript": [
           "<strong>M</strong>: Hi, Leticia. I wanted to update you about the discussion I had yesterday with our legal team about the company merger.",
-          "<strong>W</strong>: OK. I heard we&#x27;re still on track to complete the merger by the end of the year.",
-          "<strong>M</strong>: Right. Well, there&#x27;s a problem. We&#x27;re having trouble agreeing on what the logo for the new company should be when we merge. <span style=\"color: #FF0000;\">They rejected the designs that you and your marketing team proposed</span>."
+          "<strong>W</strong>: OK. I heard we're still on track to complete the merger by the end of the year.",
+          "<strong>M</strong>: Right. Well, there's a problem. We're having trouble agreeing on what the logo for the new company should be when we merge. <span style=\"color: #FF0000;\">They rejected the designs that you and your marketing team proposed</span>."
         ],
         "vietnamese_question": "Người đàn ông đề cập đến vấn đề gì?",
         "vietnamese_choices": {
@@ -2868,10 +2868,10 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media44.mp3",
         "transcript": [
-          "<strong>M1:</strong> Good morning, everyone, I&#x27;ve scheduled this conference call to discuss the advertising campaign we&#x27;re developing for Denson Hotels-more specifically, the television commercial. Holly will be sharing some preliminary ideas for that. And Carter is joining us by video call from our Tokyo office. Carter, are you there?",
-          "<strong>M2:</strong> Hello. Yes, I&#x27;m here.",
+          "<strong>M1:</strong> Good morning, everyone, I've scheduled this conference call to discuss the advertising campaign we're developing for Denson Hotels-more specifically, the television commercial. Holly will be sharing some preliminary ideas for that. And Carter is joining us by video call from our Tokyo office. Carter, are you there?",
+          "<strong>M2:</strong> Hello. Yes, I'm here.",
           "<strong>M1:</strong> Great. Holly, you can begin.",
-          "<strong>W:</strong> OK, so I&#x27;ve been working on developing ideas for the commercial-you know, the concept, the setting, and-",
+          "<strong>W:</strong> OK, so I've been working on developing ideas for the commercial-you know, the concept, the setting, and-",
           "<strong>M2:</strong> Hey guys, this is Carter again. <span style=\"color: #FF0000;\">Sorry to interrupt, but the audio suddenly went quiet</span>. Were you saying something?"
         ],
         "vietnamese_question": "Vấn đề nào được đề cập?",
@@ -2902,8 +2902,8 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media45.mp3",
         "transcript": [
-          "<strong>M</strong>: Ms. Chin, Ms. Frankel, <span style=\"color: #FF0000;\">I</span><span style=\"color: #FF0000;\">&#x27;m sorry that the gallery hasn&#x27;t been looking very tidy lately</span>. I&#x27;ve been so busy with all the artwork that we&#x27;ve been receiving that <span style=\"color: #FF0000;\">I haven&#x27;t had time to focus on cleaning</span>.",
-          "<strong>W</strong>: Oh, I know. <span style=\"color: #FF0000;\">The gallery&#x27;s been so busy that it&#x27;s hard to keep up with sweeping and dusting the main display area</span>."
+          "<strong>M</strong>: Ms. Chin, Ms. Frankel, <span style=\"color: #FF0000;\">I</span><span style=\"color: #FF0000;\">'m sorry that the gallery hasn't been looking very tidy lately</span>. I've been so busy with all the artwork that we've been receiving that <span style=\"color: #FF0000;\">I haven't had time to focus on cleaning</span>.",
+          "<strong>W</strong>: Oh, I know. <span style=\"color: #FF0000;\">The gallery's been so busy that it's hard to keep up with sweeping and dusting the main display area</span>."
         ],
         "vietnamese_question": "Hai người nói đang thảo luận về vấn đề gì?",
         "vietnamese_choices": {
@@ -2930,9 +2930,9 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media46.mp3",
         "transcript": [
-          "<strong>W</strong>: Hello Jun-Young, this is Sandra. I wanted to let you know that although I have the raw numbers needed to generate the quarterly sales reports, I&#x27;m having a problem with the software program.",
-          "<strong>M</strong>: What&#x27;s the problem? We&#x27;d like to receive those reports here in Accounting by this afternoon.",
-          "<strong>W</strong>: Well, we use a secure software program to create the reports, and... <span style=\"color: #FF0000;\">my password isn&#x27;t working</span>. I&#x27;m completely locked out of the system. This problem may delay getting you the reports."
+          "<strong>W</strong>: Hello Jun-Young, this is Sandra. I wanted to let you know that although I have the raw numbers needed to generate the quarterly sales reports, I'm having a problem with the software program.",
+          "<strong>M</strong>: What's the problem? We'd like to receive those reports here in Accounting by this afternoon.",
+          "<strong>W</strong>: Well, we use a secure software program to create the reports, and... <span style=\"color: #FF0000;\">my password isn't working</span>. I'm completely locked out of the system. This problem may delay getting you the reports."
         ],
         "vietnamese_question": "Người phụ nữ đề cập đến vấn đề gì?",
         "vietnamese_choices": {
@@ -2960,9 +2960,9 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media47.mp3",
         "transcript": [
-          "<strong>M</strong>: Hi, Sunisa. I just finished the final cut of the TV commercial we produced for the Denton Company. Do you have time to take a look at it? I&#x27;d love to know what you think.",
-          "<strong>W</strong>: To be honest, TV ads aren&#x27;t really my specialty. Now...I know he&#x27;s only been at our company for a few months, but Rashid has worked in television for years. And I think he&#x27;s in his office right now.",
-          "<strong>M</strong>: Oh? Well, I&#x27;ll check with him. <span style=\"color: #FF0000;\">We&#x27;re presenting this to the Denton Company on Thursday and I really want to make sure they&#x27;re not disappointed</span>."
+          "<strong>M</strong>: Hi, Sunisa. I just finished the final cut of the TV commercial we produced for the Denton Company. Do you have time to take a look at it? I'd love to know what you think.",
+          "<strong>W</strong>: To be honest, TV ads aren't really my specialty. Now...I know he's only been at our company for a few months, but Rashid has worked in television for years. And I think he's in his office right now.",
+          "<strong>M</strong>: Oh? Well, I'll check with him. <span style=\"color: #FF0000;\">We're presenting this to the Denton Company on Thursday and I really want to make sure they're not disappointed</span>."
         ],
         "vietnamese_question": "Người đàn ông nói anh ấy lo ngại về điều gì?",
         "vietnamese_choices": {
@@ -2990,8 +2990,8 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media48.mp3",
         "transcript": [
-          "<strong>W</strong>: Mehdi, I&#x27;ve been working on the design for the new library. I put the floor plans on your desk this morning. Did you have a chance to look at them?",
-          "<strong>M</strong>: Yes, I like what you did, but there&#x27;s one problem. <span style=\"color: #FF0000;\">In your plan, the computer lab is located on the second floor, and I thought it was supposed to be on the first floor next to the elevator</span>."
+          "<strong>W</strong>: Mehdi, I've been working on the design for the new library. I put the floor plans on your desk this morning. Did you have a chance to look at them?",
+          "<strong>M</strong>: Yes, I like what you did, but there's one problem. <span style=\"color: #FF0000;\">In your plan, the computer lab is located on the second floor, and I thought it was supposed to be on the first floor next to the elevator</span>."
         ],
         "vietnamese_question": "Người đàn ông lo ngại về điều gì?",
         "vietnamese_choices": {
@@ -3018,9 +3018,9 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media49.mp3",
         "transcript": [
-          "<strong>M1:</strong> Hey Sue. Hector and I are going to lunch at Antonio&#x27;s Restaurant. Would you like to join us?",
-          "<strong>M2:</strong> A few others from the office are coming as well. It&#x27;ll be a good chance for you to socialize with your new colleagues.",
-          "<strong>W:</strong> Thanks for inviting me, but isn&#x27;t that a bit far away to go for lunch? <span style=\"color: #FF0000;\">It would take us twenty minutes just to get there, so we wouldn&#x27;t have enough time to eat</span>."
+          "<strong>M1:</strong> Hey Sue. Hector and I are going to lunch at Antonio's Restaurant. Would you like to join us?",
+          "<strong>M2:</strong> A few others from the office are coming as well. It'll be a good chance for you to socialize with your new colleagues.",
+          "<strong>W:</strong> Thanks for inviting me, but isn't that a bit far away to go for lunch? <span style=\"color: #FF0000;\">It would take us twenty minutes just to get there, so we wouldn't have enough time to eat</span>."
         ],
         "vietnamese_question": "Người phụ nữ nói cô ấy lo ngại về điều gì?",
         "vietnamese_choices": {
@@ -3048,7 +3048,7 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media50.mp3",
         "transcript": [
-          "<strong>W</strong>: Thanks for this follow-up visit, Mr. Kessler. Your team did a nice job installing the parking area for my office building. It&#x27;s smooth and even. However, as you can see, behind the building, the work was never finished. Only a few of the white stripes that mark the individual parking spots have been painted.",
+          "<strong>W</strong>: Thanks for this follow-up visit, Mr. Kessler. Your team did a nice job installing the parking area for my office building. It's smooth and even. However, as you can see, behind the building, the work was never finished. Only a few of the white stripes that mark the individual parking spots have been painted.",
           "<strong>M</strong>: Hmm...Yes, I see. <span style=\"color: #FF0000;\">My team was supposed to paint that final section on Tuesday, but all the rain last week put us behind schedule</span>."
         ],
         "vietnamese_question": "Người phụ nữ đề cập đến vấn đề gì?",
@@ -3174,7 +3174,7 @@ window.part03Data = [
         "title": "Ví dụ 1",
         "transcript": [
           "<strong>M</strong>: Thanks for calling Riverside Auto Repair, How can I help you?",
-          "<strong>W</strong>: Hi. I got my car repaired last week and used your shuttle service to get a ride back to my office. Can you tell me why there&#x27;s a <span style=\"color: #FF0000;\">service charge</span> on my invoice for using the shuttle? I&#x27;ve <span style=\"color: #FF0000;\">never </span>had to pay that before."
+          "<strong>W</strong>: Hi. I got my car repaired last week and used your shuttle service to get a ride back to my office. Can you tell me why there's a <span style=\"color: #FF0000;\">service charge</span> on my invoice for using the shuttle? I've <span style=\"color: #FF0000;\">never </span>had to pay that before."
         ],
         "vietnamese_question": "Tại sao người phụ nữ lại gọi điện?",
         "vietnamese_choices": {
@@ -3202,7 +3202,7 @@ window.part03Data = [
         "audio": "part03/media52.mp3",
         "title": "Ví dụ 2",
         "transcript": [
-          "<strong>W</strong>: Pablo, I heard about your promotion. That&#x27;s great news! When do you start your new position?",
+          "<strong>W</strong>: Pablo, I heard about your promotion. That's great news! When do you start your new position?",
           "<strong>M</strong>: Thanks very much; I start on Monday. Things are a little busy at the moment, though, <span style=\"color: #FF0000;\">because </span>my new office is on a <span style=\"color: #FF0000;\">different</span> floor, and I have to <span style=\"color: #FF0000;\">move</span> all my personal belongings there."
         ],
         "vietnamese_question": "Tại sao người đàn ông nói rằng anh ấy đang bận?",
@@ -3232,11 +3232,11 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media53.mp3",
         "transcript": [
-          "<strong>M</strong>: Hi Monica, I just wanted to let you know I&#x27;m about to leave for the trade show.",
-          "<strong>W</strong>: Sounds good. I&#x27;ll help you load the product samples into your car.",
-          "<strong>M</strong>: It&#x27;s just one small bag.",
-          "<strong>W</strong>: Oh, OK. You&#x27;re not leaving right now, though, are you? I thought the show didn&#x27;t start until three o&#x27;clock.",
-          "<strong>M</strong>: You&#x27;re right. <span style=\"color: #FF0000;\">But I worry that the traffic on the highway will be really bad, so I thought I&#x27;d give myself extra time</span>."
+          "<strong>M</strong>: Hi Monica, I just wanted to let you know I'm about to leave for the trade show.",
+          "<strong>W</strong>: Sounds good. I'll help you load the product samples into your car.",
+          "<strong>M</strong>: It's just one small bag.",
+          "<strong>W</strong>: Oh, OK. You're not leaving right now, though, are you? I thought the show didn't start until three o'clock.",
+          "<strong>M</strong>: You're right. <span style=\"color: #FF0000;\">But I worry that the traffic on the highway will be really bad, so I thought I'd give myself extra time</span>."
         ],
         "vietnamese_question": "Tại sao người đàn ông lại rời đi sớm?",
         "vietnamese_choices": {
@@ -3266,8 +3266,8 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media54.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, I&#x27;m the technician from Tilson&#x27;s Electrical Service. Sorry I&#x27;m late. <span style=\"color: #FF0000;\">I couldn&#x27;t find a parking space nearby, so I had to park my car several blocks from here</span>. Are you the owner of the business?",
-          "<strong>M</strong>: Yes. I hope you didn&#x27;t walk too far. So... I called you because the lights in this room aren&#x27;t functioning. The lights should turn on automatically when people walk into the room."
+          "<strong>W</strong>: Hi, I'm the technician from Tilson's Electrical Service. Sorry I'm late. <span style=\"color: #FF0000;\">I couldn't find a parking space nearby, so I had to park my car several blocks from here</span>. Are you the owner of the business?",
+          "<strong>M</strong>: Yes. I hope you didn't walk too far. So... I called you because the lights in this room aren't functioning. The lights should turn on automatically when people walk into the room."
         ],
         "vietnamese_question": "Tại sao người phụ nữ lại đến muộn?",
         "vietnamese_choices": {
@@ -3294,12 +3294,12 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media55.mp3",
         "transcript": [
-          "<strong>M</strong>: Hello. I&#x27;m calling about becoming a member of your fitness center. I&#x27;m a flight attendant, and I&#x27;ve just started working a route to and from this city.",
-          "<strong>W</strong>: So you don&#x27;t live in this city?",
-          "<strong>M</strong>: No, I stay at a hotel, I&#x27;m only here on Saturdays and Sundays, between flights.",
+          "<strong>M</strong>: Hello. I'm calling about becoming a member of your fitness center. I'm a flight attendant, and I've just started working a route to and from this city.",
+          "<strong>W</strong>: So you don't live in this city?",
+          "<strong>M</strong>: No, I stay at a hotel, I'm only here on Saturdays and Sundays, between flights.",
           "<strong>W</strong>: OK. Do you have any specific fitness goals in mind?",
-          "<strong>M</strong>: Actually, yes. I&#x27;m interested in working with a personal trainer.",
-          "<strong>W</strong>: No problem. We have a trainer who&#x27;s here on those days. <span style=\"color: #FF0000;\">I&#x27;ll set up an appointment for you to fill out the membership forms</span>."
+          "<strong>M</strong>: Actually, yes. I'm interested in working with a personal trainer.",
+          "<strong>W</strong>: No problem. We have a trainer who's here on those days. <span style=\"color: #FF0000;\">I'll set up an appointment for you to fill out the membership forms</span>."
         ],
         "vietnamese_question": "Tại sao người phụ nữ lại đặt lịch hẹn cho người đàn ông?",
         "vietnamese_choices": {
@@ -3331,7 +3331,7 @@ window.part03Data = [
         "audio": "part03/media56.mp3",
         "transcript": [
           "<strong>W</strong>: Welcome to Granger Furniture. How can I help you?",
-          "<strong>M</strong>: <span style=\"color: #FF0000;\">I&#x27;m looking for an adjustable desk</span>. I want one that I can either stand at or sit at. Do you carry those?"
+          "<strong>M</strong>: <span style=\"color: #FF0000;\">I'm looking for an adjustable desk</span>. I want one that I can either stand at or sit at. Do you carry those?"
         ],
         "vietnamese_question": "Tại sao người đàn ông lại có mặt tại cửa hàng?",
         "vietnamese_choices": {
@@ -3358,8 +3358,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media57.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, Roberto, <span style=\"color: #FF0000;\">I&#x27;m sorry I&#x27;m late. I got stuck in heavy traffic</span>. How&#x27;s everything going here at the reception desk?",
-          "<strong>M</strong>: Fine. Most of the hotel guests have already checked out. By the way, the maintenance workers came by. I gave them today&#x27;s list of maintenance tasks."
+          "<strong>W</strong>: Hi, Roberto, <span style=\"color: #FF0000;\">I'm sorry I'm late. I got stuck in heavy traffic</span>. How's everything going here at the reception desk?",
+          "<strong>M</strong>: Fine. Most of the hotel guests have already checked out. By the way, the maintenance workers came by. I gave them today's list of maintenance tasks."
         ],
         "vietnamese_question": "Tại sao người phụ nữ lại xin lỗi?",
         "vietnamese_choices": {
@@ -3378,7 +3378,7 @@ window.part03Data = [
         "slide_index": 151,
         "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 06</span></strong><br><strong><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">apologize</strong>? </strong>",
         "choices": {
-          "A": "He lost the woman&#x27;s phone number.",
+          "A": "He lost the woman's phone number.",
           "B": "A coupon has expired.",
           "C": "An item is out of stock.",
           "D": "A delivery is delayed"
@@ -3386,8 +3386,8 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media58.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, this is Megumi Sato. I&#x27;m waiting for a delivery of windows that I purchased from your company. They were supposed to be here at nine o&#x27;clock. I&#x27;m at the house that&#x27;s under construction on Tulane Road.",
-          "<strong>M</strong>: Yes, Ms. Sato, <span style=\"color: #FF0000;\">I&#x27;m sorry, but the truck that&#x27;s delivering the windows got stuck in the mud at a different work site</span>. It doesn&#x27;t look like we&#x27;ll make it out to your house today. We can be there first thing tomorrow morning."
+          "<strong>W</strong>: Hi, this is Megumi Sato. I'm waiting for a delivery of windows that I purchased from your company. They were supposed to be here at nine o'clock. I'm at the house that's under construction on Tulane Road.",
+          "<strong>M</strong>: Yes, Ms. Sato, <span style=\"color: #FF0000;\">I'm sorry, but the truck that's delivering the windows got stuck in the mud at a different work site</span>. It doesn't look like we'll make it out to your house today. We can be there first thing tomorrow morning."
         ],
         "vietnamese_question": "Tại sao người đàn ông lại xin lỗi?",
         "vietnamese_choices": {
@@ -3415,7 +3415,7 @@ window.part03Data = [
         "audio": "part03/media59.mp3",
         "transcript": [
           "<strong>W</strong>: Good morning, this is Human Resources. How can I help you?",
-          "<strong>M</strong>: Hi, this is Shinji Ito. I&#x27;m a delivery truck driver in the Shipping Department. <span style=\"color: #FF0000;\">I have some questions about our company&#x27;s retirement program</span>."
+          "<strong>M</strong>: Hi, this is Shinji Ito. I'm a delivery truck driver in the Shipping Department. <span style=\"color: #FF0000;\">I have some questions about our company's retirement program</span>."
         ],
         "vietnamese_question": "Tại sao người đàn ông lại gọi điện thoại?",
         "vietnamese_choices": {
@@ -3445,7 +3445,7 @@ window.part03Data = [
           "<strong>W</strong>: Oh, Jason - the people at table two asked for an order of French fries. They said they forgot to tell you when you took their order.",
           "<strong>M</strong>: Is that a small or large order of fries?",
           "<strong>W</strong>: Small.",
-          "<strong>M</strong>: Thanks for letting me know. <span style=\"color: #FF0000;\">I&#x27;ll go tell the cooks to add it to their order</span>."
+          "<strong>M</strong>: Thanks for letting me know. <span style=\"color: #FF0000;\">I'll go tell the cooks to add it to their order</span>."
         ],
         "vietnamese_question": "Tại sao người đàn ông sẽ đi nói chuyện với các đầu bếp?",
         "vietnamese_choices": {
@@ -3474,8 +3474,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media61.mp3",
         "transcript": [
-          "<strong>M</strong>: Hello. I&#x27;m Ron Wells, the hiring manager here at Douglas Fashions. Thank you for coming in to interview for the sales associate position.",
-          "<strong>W</strong>: Of course. I&#x27;m excited about the possibility of working here. This is my favorite clothing shop.",
+          "<strong>M</strong>: Hello. I'm Ron Wells, the hiring manager here at Douglas Fashions. Thank you for coming in to interview for the sales associate position.",
+          "<strong>W</strong>: Of course. I'm excited about the possibility of working here. This is my favorite clothing shop.",
           "<strong>M</strong>: Great. So, tell me about your previous sales experience.",
           "<strong>W</strong>: Well, for the last six months I worked at a store in Fountain Mall. <span style=\"color: #FF0000;\">I really enjoyed it, but I quit because it took me over an hour to commute there</span>."
         ],
@@ -3506,8 +3506,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media62.mp3",
         "transcript": [
-          "<strong>W</strong>: Excuse me. <span style=\"color: #FF0000;\">I don&#x27;t live in the city, but I&#x27;m here for a conference</span>. Can you tell me which bus goes to the conference center at forty-first and Stockton Street?",
-          "<strong>M</strong>: That&#x27;s the number eight bus. The conference center is just two stops down."
+          "<strong>W</strong>: Excuse me. <span style=\"color: #FF0000;\">I don't live in the city, but I'm here for a conference</span>. Can you tell me which bus goes to the conference center at forty-first and Stockton Street?",
+          "<strong>M</strong>: That's the number eight bus. The conference center is just two stops down."
         ],
         "vietnamese_question": "Tại sao người phụ nữ nói cô ấy đến thăm thành phố này?",
         "vietnamese_choices": {
@@ -3617,14 +3617,14 @@ window.part03Data = [
         "audio": "part03/media73.mp3",
         "title": "Ví dụ 1",
         "transcript": [
-          "<strong>M</strong>: Mary? I&#x27;m working on the bill for one of Dr. Singh&#x27;s patients, and I keep getting an error message for the code I&#x27;m using.",
+          "<strong>M</strong>: Mary? I'm working on the bill for one of Dr. Singh's patients, and I keep getting an error message for the code I'm using.",
           "<strong>W</strong>: Oh! The billing codes recently changed. You must be referring to the old list.",
           "<strong>M</strong>: Do you have the updated one?",
           "<strong>W</strong>: Yes, right here. Which procedure is it?",
           "<strong>M</strong>: A blood test.",
-          "<strong>W</strong>: All right... Here&#x27;s the code you should use.",
+          "<strong>W</strong>: All right... Here's the code you should use.",
           "<strong>M</strong>: Thanks! Could I get a copy of that list?",
-          "<strong>W</strong>: Sure. But I heard they&#x27;ll be <span style=\"color: #FF0000;\">adding</span> the codes to our billing software <span style=\"color: #FF0000;\">soon</span>, so we won&#x27;t need to deal with paper lists anymore."
+          "<strong>W</strong>: Sure. But I heard they'll be <span style=\"color: #FF0000;\">adding</span> the codes to our billing software <span style=\"color: #FF0000;\">soon</span>, so we won't need to deal with paper lists anymore."
         ],
         "vietnamese_question": "Người phụ nữ nói điều gì sẽ sớm xảy ra?",
         "vietnamese_choices": {
@@ -3658,8 +3658,8 @@ window.part03Data = [
         "audio": "part03/media74.mp3",
         "title": "Ví dụ 2",
         "transcript": [
-          "<strong>W</strong>: Pedro, there&#x27;s a lot of interest in our new line of women&#x27;s dresses planned for the spring. It looks like there will be a lot of <span style=\"color: #FF0000;\">demand</span>, so we&#x27;d better <span style=\"color: #FF0000;\">increase</span> production to be sure we have a supply of all garment sizes.",
-          "<strong>M</strong>: In that case, I suggest we let the human resources department know that we&#x27;ll need more workers."
+          "<strong>W</strong>: Pedro, there's a lot of interest in our new line of women's dresses planned for the spring. It looks like there will be a lot of <span style=\"color: #FF0000;\">demand</span>, so we'd better <span style=\"color: #FF0000;\">increase</span> production to be sure we have a supply of all garment sizes.",
+          "<strong>M</strong>: In that case, I suggest we let the human resources department know that we'll need more workers."
         ],
         "vietnamese_question": "Người phụ nữ nói họ sẽ cần phải làm gì?",
         "vietnamese_choices": {
@@ -3689,9 +3689,9 @@ window.part03Data = [
         "audio": "part03/media75.mp3",
         "transcript": [
           "<strong>M</strong>: Ms. Batra, how does the stage look to you? Is the piano in the right place?",
-          "<strong>W</strong>: The stage arrangement is fine. But can we make sure that there&#x27;ll be enough background lighting? I want all the members of my band to be visible.",
-          "<strong>M</strong>: Of course. But I&#x27;d rather do it when the rest of your band is here so I can be sure the lighting is right.",
-          "<strong>W</strong>: OK. <span style=\"color: #FF0000;\">I&#x27;m meeting them for lunch and then we&#x27;re coming back here to rehearse together this afternoon</span>. We&#x27;ll see you then."
+          "<strong>W</strong>: The stage arrangement is fine. But can we make sure that there'll be enough background lighting? I want all the members of my band to be visible.",
+          "<strong>M</strong>: Of course. But I'd rather do it when the rest of your band is here so I can be sure the lighting is right.",
+          "<strong>W</strong>: OK. <span style=\"color: #FF0000;\">I'm meeting them for lunch and then we're coming back here to rehearse together this afternoon</span>. We'll see you then."
         ],
         "vietnamese_question": "Người đàn ông nói anh ấy muốn làm gì hơn?",
         "vietnamese_choices": {
@@ -3720,8 +3720,8 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media76.mp3",
         "transcript": [
-          "<strong>M</strong>: Mina, I was thinking about our travel plans for the industry conference we&#x27;re going to in Boston. It&#x27;s only two weeks away.",
-          "<strong>W</strong>: Well, the three of us are all taking the same flight, so maybe we could ride together from the office to the airport. <span style=\"color: #FF0000;\">But, we&#x27;ll be gone for several days, so the cost of parking would really add up</span>."
+          "<strong>M</strong>: Mina, I was thinking about our travel plans for the industry conference we're going to in Boston. It's only two weeks away.",
+          "<strong>W</strong>: Well, the three of us are all taking the same flight, so maybe we could ride together from the office to the airport. <span style=\"color: #FF0000;\">But, we'll be gone for several days, so the cost of parking would really add up</span>."
         ],
         "vietnamese_question": "Người phụ nữ nói cô ấy lo ngại về điều gì?",
         "vietnamese_choices": {
@@ -3748,8 +3748,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media77.mp3",
         "transcript": [
-          "<strong>M</strong>: Hi, Ms. Chen. I&#x27;m calling from Industry Ovens Incorporated. I apologize, but the oven you had ordered was accidentally left off of this morning&#x27;s delivery schedule. We caught the oversight after the trucks had departed on their routes.",
-          "<strong>W</strong>: This is not good news. <span style=\"color: #FF0000;\">Two days from now, on Friday, my bakery&#x27;s going to be visited by a safety inspector</span>. The new oven must be installed in time."
+          "<strong>M</strong>: Hi, Ms. Chen. I'm calling from Industry Ovens Incorporated. I apologize, but the oven you had ordered was accidentally left off of this morning's delivery schedule. We caught the oversight after the trucks had departed on their routes.",
+          "<strong>W</strong>: This is not good news. <span style=\"color: #FF0000;\">Two days from now, on Friday, my bakery's going to be visited by a safety inspector</span>. The new oven must be installed in time."
         ],
         "vietnamese_question": "Người phụ nữ nói điều gì đã được lên kế hoạch vào thứ Sáu?",
         "vietnamese_choices": {
@@ -3957,9 +3957,9 @@ window.part03Data = [
         "title": "Ví dụ 1",
         "transcript": [
           "<strong>M</strong>: Thanks for calling Riverside Auto Repair, How can I help you?",
-          "<strong>W</strong>: Hi. I got my car <span style=\"color: #FF0000;\">repaired</span> last week and used your shuttle service to get a ride back to my office. Can you tell me why there&#x27;s a <span style=\"color: #FF0000;\">service charge </span>on my invoice for using the shuttle? I&#x27;ve never had to pay that before.",
+          "<strong>W</strong>: Hi. I got my car <span style=\"color: #FF0000;\">repaired</span> last week and used your shuttle service to get a ride back to my office. Can you tell me why there's a <span style=\"color: #FF0000;\">service charge </span>on my invoice for using the shuttle? I've never had to pay that before.",
           "<strong>M</strong>: Yes, unfortunately the <span style=\"color: #FF0000;\">cost </span>of auto fuel has <span style=\"color: #FF0000;\">risen</span> quite a bit, so the company now requires us to charge for the shuttle.",
-          "W: Well, I wasn&#x27;t expecting that."
+          "W: Well, I wasn't expecting that."
         ],
         "vietnamese_question": "Theo người đàn ông, điều gì gần đây đã thay đổi?",
         "vietnamese_choices": {
@@ -3990,7 +3990,7 @@ window.part03Data = [
         "title": "Ví dụ 2",
         "transcript": [
           "<strong>W</strong>: Hi Paul, I know we were planning to work at the trade show together next week, but something has come up. Do you think you could find someone else to go in my place?",
-          "<strong>M</strong>: Sure, that can probably be arranged. Can I ask why you&#x27;re unable to go?",
+          "<strong>M</strong>: Sure, that can probably be arranged. Can I ask why you're unable to go?",
           "<strong>W</strong>: My department <span style=\"color: #FF0000;\">recently</span> hired several new people, and I want to be here to <span style=\"color: #FF0000;\">make sure </span>that their training goes smoothly."
         ],
         "vietnamese_question": "Theo người phụ nữ, điều gì gần đây đã xảy ra trong phòng ban của cô ấy?",
@@ -4022,7 +4022,7 @@ window.part03Data = [
         "audio": "part03/media80.mp3",
         "transcript": [
           "<strong>M</strong>: Hi, Siba. Do you need help taking those files up to our office? It looks like you have your hands full.",
-          "<strong>W</strong>: If you don&#x27;t mind, that&#x27;d be great. <span style=\"color: #FF0000;\">The elevator is still out of order, so we&#x27;ll have to use the stairs</span>.",
+          "<strong>W</strong>: If you don't mind, that'd be great. <span style=\"color: #FF0000;\">The elevator is still out of order, so we'll have to use the stairs</span>.",
           "M: But that <span style=\"color: #FF0000;\">broke</span> last week-the maintenance crew should have repaired that by now."
         ],
         "vietnamese_question": "Theo người đàn ông, điều gì đã xảy ra vào tuần trước?",
@@ -4051,9 +4051,9 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media81.mp3",
         "transcript": [
-          "<strong>W</strong>: Thanks for this follow-up visit, Mr. Kessler. Your team did a nice job installing the parking area for my office building. It&#x27;s smooth and even. However, as you can see, behind the building, the work was never finished. Only a few of the white stripes that mark the individual parking spots have been painted.",
+          "<strong>W</strong>: Thanks for this follow-up visit, Mr. Kessler. Your team did a nice job installing the parking area for my office building. It's smooth and even. However, as you can see, behind the building, the work was never finished. Only a few of the white stripes that mark the individual parking spots have been painted.",
           "<strong>M</strong>: Hmm.…Yes, I see. <span style=\"color: #FF0000;\">My team was supposed to paint that final section on Tuesday, but all the rain last week put us behind schedule</span>.",
-          "<strong>W</strong>: I hope you&#x27;ll be able to take care of this soon."
+          "<strong>W</strong>: I hope you'll be able to take care of this soon."
         ],
         "vietnamese_question": "Theo người đàn ông, nguyên nhân nào gây ra vấn đề?",
         "vietnamese_choices": {
@@ -4081,8 +4081,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media82.mp3",
         "transcript": [
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi Richard, I just saw the catering order for Satoshi Kato&#x27;s retirement party next week</span>.",
-          "<strong>M</strong>: Yeah, the restaurant said they&#x27;d deliver the food around 11:45. That should give us plenty of time to set up for lunch."
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Hi Richard, I just saw the catering order for Satoshi Kato's retirement party next week</span>.",
+          "<strong>M</strong>: Yeah, the restaurant said they'd deliver the food around 11:45. That should give us plenty of time to set up for lunch."
         ],
         "vietnamese_question": "Theo người phụ nữ, sự kiện gì sẽ diễn ra vào tuần tới?",
         "vietnamese_choices": {
@@ -4298,8 +4298,8 @@ window.part03Data = [
         "audio": "part03/media63.mp3",
         "title": "Ví dụ 1",
         "transcript": [
-          "<strong>W</strong>: Hello, Dan, You&#x27;ve been <span style=\"color: #FF0000;\">training</span> with us for a couple of months now--as your mentor, I&#x27;d like to <span style=\"color: #FF0000;\">hear</span> how your apprenticeship&#x27;s been going.",
-          "<strong>M</strong>: It&#x27;s been going well. I&#x27;ve enjoyed learning the different techniques for metal welding, and I like seeing the finished products."
+          "<strong>W</strong>: Hello, Dan, You've been <span style=\"color: #FF0000;\">training</span> with us for a couple of months now--as your mentor, I'd like to <span style=\"color: #FF0000;\">hear</span> how your apprenticeship's been going.",
+          "<strong>M</strong>: It's been going well. I've enjoyed learning the different techniques for metal welding, and I like seeing the finished products."
         ],
         "vietnamese_question": "Người phụ nữ yêu cầu người đàn ông điều gì?",
         "vietnamese_choices": {
@@ -4327,8 +4327,8 @@ window.part03Data = [
         "audio": "part03/media64.mp3",
         "title": "Ví dụ 2",
         "transcript": [
-          "<strong>M</strong>: Hi, Ms. Larson. Thanks for agreeing to review the <span style=\"color: #FF0000;\">budget report</span> that I prepared. I wanted to make sure that I did it correctly since it&#x27;s my first time.",
-          "<strong>W</strong>: Yes, Jason, it looked very good overall. The only thing I&#x27;ll need you to do is to add more details to the expenditures list. We like to have every office supply itemized.",
+          "<strong>M</strong>: Hi, Ms. Larson. Thanks for agreeing to review the <span style=\"color: #FF0000;\">budget report</span> that I prepared. I wanted to make sure that I did it correctly since it's my first time.",
+          "<strong>W</strong>: Yes, Jason, it looked very good overall. The only thing I'll need you to do is to add more details to the expenditures list. We like to have every office supply itemized.",
           "<strong>M</strong>: Oh, OK, sure. I’ll work on getting those details this afternoon. It would be helpful to see how it was done in the past. ls there an <span style=\"color: #FF0000;\">example</span> of a report that I can <span style=\"color: #FF0000;\">look at</span>?"
         ],
         "vietnamese_question": "Người đàn ông yêu cầu điều gì?",
@@ -4351,7 +4351,7 @@ window.part03Data = [
         "slide_index": 168,
         "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 01</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">inquire about</strong>? </strong>",
         "choices": {
-          "A": "Comparing competitors&#x27; prices",
+          "A": "Comparing competitors' prices",
           "B": "Purchasing new software",
           "C": "Postponing a training session",
           "D": "Arranging a teleconference"
@@ -4360,7 +4360,7 @@ window.part03Data = [
         "audio": "part03/media65.mp3",
         "transcript": [
           "<strong>W</strong>: Hi, Bob, I received your e-mail about the software training at two P.M. this Friday. But I have to meet with the marketing director of J. Alderman and Sons at that time.",
-          "<strong>M</strong>: Oh, I&#x27;m sorry; I completely forgot that you had a client meeting. How long do you think it’ll take?",
+          "<strong>M</strong>: Oh, I'm sorry; I completely forgot that you had a client meeting. How long do you think it’ll take?",
           "<strong>W</strong>: Probably thirty to forty-five minutes. I have to review a contract with him. <span style=\"color: #FF0000;\">Is there any way that you could start the training later in the day?</span>"
         ],
         "vietnamese_question": "Người phụ nữ hỏi/yêu cầu về điều gì?",
@@ -4389,9 +4389,9 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media66.mp3",
         "transcript": [
-          "<strong>W</strong>: To sum up, Jamal, you&#x27;ve had another very good year here with us. You&#x27;re a valuable member of the team, which is why you consistently receive outstanding performance reviews from other staff members.",
-          "<strong>M</strong>: I&#x27;ve certainly enjoyed the opportunities that I&#x27;ve had while working here.",
-          "<strong>W</strong>: Which is great to hear, because we&#x27;d like you to take on more responsibility. <span style=\"color: #FF0000;\">We&#x27;re opening an office in Denver in a few months, and we&#x27;d like you to manage it</span>."
+          "<strong>W</strong>: To sum up, Jamal, you've had another very good year here with us. You're a valuable member of the team, which is why you consistently receive outstanding performance reviews from other staff members.",
+          "<strong>M</strong>: I've certainly enjoyed the opportunities that I've had while working here.",
+          "<strong>W</strong>: Which is great to hear, because we'd like you to take on more responsibility. <span style=\"color: #FF0000;\">We're opening an office in Denver in a few months, and we'd like you to manage it</span>."
         ],
         "vietnamese_question": "Người phụ nữ yêu cầu người đàn ông làm gì?",
         "vietnamese_choices": {
@@ -4419,8 +4419,8 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media67.mp3",
         "transcript": [
-          "<strong>M</strong>: Excuse me. I&#x27;m looking for a video camera. <span style=\"color: #FF0000;\">I&#x27;ve never bought one before, and I&#x27;m wondering if you could make some suggestions</span>.",
-          "<strong>W</strong>: Sure. It&#x27;ll help, though, to know what your specific needs are and how much you&#x27;d like to spend."
+          "<strong>M</strong>: Excuse me. I'm looking for a video camera. <span style=\"color: #FF0000;\">I've never bought one before, and I'm wondering if you could make some suggestions</span>.",
+          "<strong>W</strong>: Sure. It'll help, though, to know what your specific needs are and how much you'd like to spend."
         ],
         "vietnamese_question": "Người đàn ông yêu cầu người phụ nữ làm gì?",
         "vietnamese_choices": {
@@ -4642,8 +4642,8 @@ window.part03Data = [
         "title": "Ví dụ 1",
         "transcript": [
           "<strong>W</strong>: Hello. Welcome to Baldwin Fitness Club. How can I help you?",
-          "<strong>M</strong>: Hi. I have a question. I&#x27;m not a member here, but I&#x27;m interested in taking some dance classes, like jazz or hip-hop. <span style=\"color: #FF0000;\">Can I</span> take dance classes <span style=\"color: #FF0000;\">without</span> joining the club?",
-          "<strong>W</strong>: Sure. Anyone can take our classes. But, if you plan to go to them regularly, it&#x27;s actually cheaper to get a membership instead of paying for each class."
+          "<strong>M</strong>: Hi. I have a question. I'm not a member here, but I'm interested in taking some dance classes, like jazz or hip-hop. <span style=\"color: #FF0000;\">Can I</span> take dance classes <span style=\"color: #FF0000;\">without</span> joining the club?",
+          "<strong>W</strong>: Sure. Anyone can take our classes. But, if you plan to go to them regularly, it's actually cheaper to get a membership instead of paying for each class."
         ],
         "vietnamese_question": "Người phụ nữ gợi ý điều gì?",
         "vietnamese_choices": {
@@ -4672,12 +4672,12 @@ window.part03Data = [
         "audio": "part03/media69.mp3",
         "title": "Ví dụ 2",
         "transcript": [
-          "<strong>M</strong>: I&#x27;d like to book two tickets for tonight&#x27;s city bus tour.",
+          "<strong>M</strong>: I'd like to book two tickets for tonight's city bus tour.",
           "W: Sure, we still have seats on the bus. This tour will stop at five different sites and end up at the Seven Stars Restaurant.",
-          "<strong>M</strong>: Oh. That sounds good. A friend of mine is visiting from out of town. He&#x27;ll like that.",
+          "<strong>M</strong>: Oh. That sounds good. A friend of mine is visiting from out of town. He'll like that.",
           "<strong>W</strong>: Yes, but we have to put in the order for the restaurant in advance. You have a choice between the chicken with vegetables or the beef with rice.",
-          "<strong>M</strong>: We&#x27;ll both have the chicken.",
-          "<strong>W</strong>: Here are your tickets. And by the way, we&#x27;re expecting clear skies tonight. You&#x27;ll definitely <span style=\"color: #FF0000;\">want to </span>bring your camera. You won&#x27;t want to miss taking photos of the city&#x27;s skyline."
+          "<strong>M</strong>: We'll both have the chicken.",
+          "<strong>W</strong>: Here are your tickets. And by the way, we're expecting clear skies tonight. You'll definitely <span style=\"color: #FF0000;\">want to </span>bring your camera. You won't want to miss taking photos of the city's skyline."
         ],
         "vietnamese_question": "Người phụ nữ gợi ý làm điều gì?",
         "vietnamese_choices": {
@@ -4711,9 +4711,9 @@ window.part03Data = [
         "audio": "part03/media70.mp3",
         "transcript": [
           "<strong>M</strong>: Excuse me. My mobile phone is out of power. Are there any tables here at the café that are near a wall socket, so I can charge my phone while I have some coffee?",
-          "<strong>W</strong>: Well, we only have a few outlets. And it looks like all the tables near them are occupied. I&#x27;m sorry about that.",
+          "<strong>W</strong>: Well, we only have a few outlets. And it looks like all the tables near them are occupied. I'm sorry about that.",
           "<strong>M</strong>: Hmm. <span style=\"color: #FF0000;\">In that case, can you suggest anywhere nearby where I might be able to sit for a few minutes and charge my phone, then</span>?",
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">You know, the public library would be perfect for that, and it&#x27;s just a block up the hill</span>. You&#x27;ll see it on the corner of Willow Street."
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">You know, the public library would be perfect for that, and it's just a block up the hill</span>. You'll see it on the corner of Willow Street."
         ],
         "vietnamese_question": "Người phụ nữ gợi ý người đàn ông làm gì?",
         "vietnamese_choices": {
@@ -4742,8 +4742,8 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media71.mp3",
         "transcript": [
-          "<strong>W</strong>: Hello. I&#x27;m calling about my subscription to TV Trivia Magazine. I moved a few months ago, and I called to give you my new address at that time. But I&#x27;ve only received one issue since then. I&#x27;m wondering what the problem is. The name is Fernandez.",
-          "<strong>M</strong>: OK, let me check ... Oh yes, I see. <span style=\"color: #FF0000;\">Your subscription expired last month. Why don&#x27;t you sign up for our online version of the magazine?</span> We&#x27;re running a promotional sale for 20 percent off digital subscriptions right now."
+          "<strong>W</strong>: Hello. I'm calling about my subscription to TV Trivia Magazine. I moved a few months ago, and I called to give you my new address at that time. But I've only received one issue since then. I'm wondering what the problem is. The name is Fernandez.",
+          "<strong>M</strong>: OK, let me check ... Oh yes, I see. <span style=\"color: #FF0000;\">Your subscription expired last month. Why don't you sign up for our online version of the magazine?</span> We're running a promotional sale for 20 percent off digital subscriptions right now."
         ],
         "vietnamese_question": "Người đàn ông gợi ý điều gì?",
         "vietnamese_choices": {
@@ -4770,12 +4770,12 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media72.mp3",
         "transcript": [
-          "<strong>W</strong>: Hey Ben, will you be attending the regional directors&#x27; meeting in Paris next Monday?",
+          "<strong>W</strong>: Hey Ben, will you be attending the regional directors' meeting in Paris next Monday?",
           "<strong>M</strong>: Yes, I will. You too?",
-          "<strong>W</strong>: I am, but...how do I board the train without a paper ticket? I just received the e-mail confirmation for my trip, but I&#x27;m not sure how to retrieve the ticket.",
+          "<strong>W</strong>: I am, but...how do I board the train without a paper ticket? I just received the e-mail confirmation for my trip, but I'm not sure how to retrieve the ticket.",
           "<strong>M</strong>: When you get to the station, look for the self-serve kiosks. Make sure you have the reservation number with you, and follow the instructions to print out the paper ticket.",
-          "<strong>W</strong>: OK. I&#x27;m on the four o&#x27;clock train, so I’ll make sure I leave the office a bit early to do that.",
-          "<strong>M</strong>: <span style=\"color: #FF0000;\">I&#x27;ll actually be on the same train. We should share a taxi to the train station</span>."
+          "<strong>W</strong>: OK. I'm on the four o'clock train, so I’ll make sure I leave the office a bit early to do that.",
+          "<strong>M</strong>: <span style=\"color: #FF0000;\">I'll actually be on the same train. We should share a taxi to the train station</span>."
         ],
         "vietnamese_question": "Người đàn ông gợi ý điều gì?",
         "vietnamese_choices": {
@@ -4826,7 +4826,7 @@ window.part03Data = [
           "M: Vậy có lẽ chúng ta nên cân nhắc việc bán loại dạng sợi nhỏ sẽ dễ tan chảy khi nấu chín.",
           "W: Tôi chắc chắn chúng tôi có thể làm được điều đó. Tôi sẽ liên lạc với giám đốc sản xuất về yêu cầu đó."
         ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Cung cấp các tùy chọn bổ sung</em>).<br><div style='margin-top: 8px; color: var(--text-secondary);'>Giải thích: Dựa vào nội dung cuộc hội thoại, người nói trao đổi thông tin phù hợp với phương án D.</div>"
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Cung cấp thêm lựa chọn</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"So maybe we should consider selling a shredded version that would melt easily when cooked.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Vậy có lẽ chúng ta nên cân nhắc bán thêm loại phô mai bào sẵn để dễ tan khi nấu.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Người đàn ông gợi ý ra mắt thêm phiên bản bào sợi để khách dễ nấu → tương ứng \"Offering additional options\".</p>"
       },
       {
         "slide_index": 2644,
@@ -4896,7 +4896,7 @@ window.part03Data = [
           "M: Tôi đã kiểm tra lại vấn đề bằng cách sử dụng bộ điều khiển khác. Vấn đề tương tự đã xảy ra.",
           "W: Ồ. Tôi nghĩ Pauline gặp vấn đề tương tự với trò chơi mà cô ấy đã thử nghiệm. Có lẽ bạn nên hỏi cô ấy về điều đó."
         ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tư vấn đồng nghiệp</em>).<br><div style='margin-top: 8px; color: var(--text-secondary);'>Giải thích: Dựa vào nội dung cuộc hội thoại, người nói trao đổi thông tin phù hợp với phương án A.</div>"
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Hỏi ý kiến đồng nghiệp</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I think Pauline had a similar problem with a game she tested. Maybe you should ask her about it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi nghĩ Pauline từng gặp lỗi tương tự với trò chơi cô ấy kiểm thử. Có lẽ bạn nên hỏi cô ấy.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> \"ask her (Pauline) about it\" → tương ứng \"Consulting a colleague\".</p>"
       }
     ]
   },
@@ -4998,8 +4998,8 @@ window.part03Data = [
         "transcript": [
           "<strong>M</strong>: Evelyn, I know you just started working at Star Botanical Gardens. Have you given any tours of the grounds yet?",
           "<strong>W</strong>: Not yet, but I just received my tour leader certificate yesterday. Would you like me to lead a tour of the gardens today?",
-          "<strong>M</strong>: Yes, if you don&#x27;t mind. A group just came in, and I have an important meeting to go to.",
-          "<strong>W</strong>: Of course, <span style=\"color: #FF0000;\">I&#x27;ll</span> go meet them now and start the tour. I&#x27;m <span style=\"color: #FF0000;\">looking forward </span>to leading my first group through the gardens."
+          "<strong>M</strong>: Yes, if you don't mind. A group just came in, and I have an important meeting to go to.",
+          "<strong>W</strong>: Of course, <span style=\"color: #FF0000;\">I'll</span> go meet them now and start the tour. I'm <span style=\"color: #FF0000;\">looking forward </span>to leading my first group through the gardens."
         ],
         "vietnamese_question": "Người phụ nữ sẽ làm gì tiếp theo?",
         "vietnamese_choices": {
@@ -5030,9 +5030,9 @@ window.part03Data = [
         "title": "Ví dụ 2",
         "transcript": [
           "<strong>W</strong>: Hi Paul, I know we were planning to work at the trade show together next week, but something has come up. Do you think you could find someone else to go in my place?",
-          "<strong>M</strong>: Sure, that can probably be arranged. Can I ask why you&#x27;re unable to go?",
+          "<strong>M</strong>: Sure, that can probably be arranged. Can I ask why you're unable to go?",
           "<strong>W</strong>: My department recently hired several new people, and I want to be here to make sure that their training goes smoothly.",
-          "<strong>M</strong>: I understand. <span style=\"color: #FF0000;\">I&#x27;ll</span> call Ramona and ask her if she&#x27;d be able to attend the show instead."
+          "<strong>M</strong>: I understand. <span style=\"color: #FF0000;\">I'll</span> call Ramona and ask her if she'd be able to attend the show instead."
         ],
         "vietnamese_question": "Người đàn ông nói anh ấy sẽ làm gì tiếp theo?",
         "vietnamese_choices": {
@@ -5063,9 +5063,9 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media85.mp3",
         "transcript": [
-          "<strong>M</strong>: Hey, Sunisa. We&#x27;re about to leave to cater the event at Kimball Medical Foundation, but there aren&#x27;t enough cups. Do you know where I can find some?",
-          "<strong>W</strong>: Oh no. I ordered some from our supplier two days ago, but they still haven&#x27;t delivered them. This isn&#x27;t the first time this has happened.",
-          "<strong>M</strong>: Well, we&#x27;re supposed to start setting up our tables at Kimball Medical by nine-thirty, so what do you suggest? <span style=\"color: #FF0000;\">I don&#x27;t have time to stop by a store on the way</span>.",
+          "<strong>M</strong>: Hey, Sunisa. We're about to leave to cater the event at Kimball Medical Foundation, but there aren't enough cups. Do you know where I can find some?",
+          "<strong>W</strong>: Oh no. I ordered some from our supplier two days ago, but they still haven't delivered them. This isn't the first time this has happened.",
+          "<strong>M</strong>: Well, we're supposed to start setting up our tables at Kimball Medical by nine-thirty, so what do you suggest? <span style=\"color: #FF0000;\">I don't have time to stop by a store on the way</span>.",
           "<strong>W</strong>: <span style=\"color: #FF0000;\">OK, I can help out. I’ll go buy more and bring them to you</span>."
         ],
         "vietnamese_question": "Người phụ nữ rất có thể sẽ làm gì tiếp theo?",
@@ -5095,11 +5095,11 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media86.mp3",
         "transcript": [
-          "<strong>M</strong>: Hi, Nadia, our department manager mentioned you&#x27;re training our new hires.",
-          "<strong>W</strong>: Yeah, I still have a lot to do, and the training starts Monday. I&#x27;ve been so busy updating the training documents, I haven&#x27;t had time to do anything else.",
+          "<strong>M</strong>: Hi, Nadia, our department manager mentioned you're training our new hires.",
+          "<strong>W</strong>: Yeah, I still have a lot to do, and the training starts Monday. I've been so busy updating the training documents, I haven't had time to do anything else.",
           "<strong>M</strong>: Well... I finished my project early.... What do you need?",
-          "<strong>W</strong>: Thank you so much. Could you check with the Security Office about the badges for the new employees? <span style=\"color: #FF0000;\">I sent them a request last week, but I haven&#x27;t heard back yet</span>.",
-          "<strong>M</strong>: <span style=\"color: #FF0000;\">No problem, I&#x27;ll take care of that right away</span>."
+          "<strong>W</strong>: Thank you so much. Could you check with the Security Office about the badges for the new employees? <span style=\"color: #FF0000;\">I sent them a request last week, but I haven't heard back yet</span>.",
+          "<strong>M</strong>: <span style=\"color: #FF0000;\">No problem, I'll take care of that right away</span>."
         ],
         "vietnamese_question": "Người đàn ông rất có thể sẽ làm gì tiếp theo?",
         "vietnamese_choices": {
@@ -5130,9 +5130,9 @@ window.part03Data = [
         "audio": "part03/media87.mp3",
         "transcript": [
           "<strong>M</strong>: Good afternoon, Ms. Dembo. I have some concerns-can I show you the report on our pasta production this week?",
-          "<strong>W</strong>: Sure. What&#x27;s the problem exactly?",
+          "<strong>W</strong>: Sure. What's the problem exactly?",
           "<strong>M</strong>: Well, according to page two of the report, the pasta-cutting machine in our production line was working at less than 50 percent capacity yesterday. We were not getting as much output as we usually do.",
-          "<strong>W</strong>: I see. Let&#x27;s shut down that machine right away. <span style=\"color: #FF0000;\">And I’ll have a technician look at the motor and blade immediately</span>. We have to fill a large order of pasta this week-that machine must be working well so that we can produce the order on time."
+          "<strong>W</strong>: I see. Let's shut down that machine right away. <span style=\"color: #FF0000;\">And I’ll have a technician look at the motor and blade immediately</span>. We have to fill a large order of pasta this week-that machine must be working well so that we can produce the order on time."
         ],
         "vietnamese_question": "Người phụ nữ nói cô ấy sẽ làm gì tiếp theo?",
         "vietnamese_choices": {
@@ -5354,12 +5354,12 @@ window.part03Data = [
         "audio": "part03/media88.mp3",
         "title": "Ví dụ 1",
         "transcript": [
-          "<strong>M</strong>: Good morning, you&#x27;ve reached Taylor Dental. How can I help you?",
-          "<strong>W</strong>: Hi. This is Susan Walker, one of Dr. Taylor&#x27;s patients. I&#x27;d like to schedule an appointment for a teeth cleaning this Friday. Will that be possible?",
-          "<strong>M</strong>: Unfortunately, we&#x27;re all booked this week. But if someone cancels and an appointment opens up, I could contact you",
+          "<strong>M</strong>: Good morning, you've reached Taylor Dental. How can I help you?",
+          "<strong>W</strong>: Hi. This is Susan Walker, one of Dr. Taylor's patients. I'd like to schedule an appointment for a teeth cleaning this Friday. Will that be possible?",
+          "<strong>M</strong>: Unfortunately, we're all booked this week. But if someone cancels and an appointment opens up, I could contact you",
           "<strong>W</strong>: Sure, thanks.",
-          "<strong>M</strong>: I should let you know, in case you do get an appointment, that our parking area is under construction this week, so you can&#x27;t park there.",
-          "<strong>W</strong>: Oh no - I don&#x27;t know of any other parking areas nearby.",
+          "<strong>M</strong>: I should let you know, in case you do get an appointment, that our parking area is under construction this week, so you can't park there.",
+          "<strong>W</strong>: Oh no - I don't know of any other parking areas nearby.",
           "<strong>M</strong>: Well, the Number 10 bus stops right outside our building."
         ],
         "vietnamese_question": "Tại sao người đàn ông lại nói: \"xe buýt số 10 dừng ngay bên ngoài tòa nhà của chúng tôi\"?",
@@ -5393,7 +5393,7 @@ window.part03Data = [
         "audio": "part03/media89.mp3",
         "title": "Ví dụ 2",
         "transcript": [
-          "<strong>M</strong>: Hi, this is Takumi from Color Printing Solutions. I e-mailed you the mock-up of your company&#x27;s flyer this morning. Have you had time to review it?",
+          "<strong>M</strong>: Hi, this is Takumi from Color Printing Solutions. I e-mailed you the mock-up of your company's flyer this morning. Have you had time to review it?",
           "<strong>W</strong>: Oh hi, Takumi. I just saw your draft of the flyer and was about to call you myself. We actually have a new company logo.",
           "<strong>M</strong>: OK, no problem. Can you send it to me before lunch? That way I can be sure to finish the print job by the end of today as promised."
         ],
@@ -5425,10 +5425,10 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media90.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, Jin-Sung. Oh, I was wondering...have you noticed how cold it&#x27;s been here in the coffee shop lately?",
-          "<strong>M</strong>: Actually, yes. I wonder if it&#x27;s because the side door hasn&#x27;t been closing properly- that door should close automatically. Maybe a hinge is broken or needs to be adjusted",
-          "<strong>W</strong>: Well, I&#x27;m really concerned about the temperature. Our customers don&#x27;t want to sit in a cold coffee shop! <span style=\"color: #FF0000;\">I&#x27;ll try to get a repair person to come and fix it today</span>.",
-          "<strong>M</strong>: <span style=\"color: #FF0000;\">Actually... you don&#x27;t need to call. I used to work at a hardware store</span>."
+          "<strong>W</strong>: Hi, Jin-Sung. Oh, I was wondering...have you noticed how cold it's been here in the coffee shop lately?",
+          "<strong>M</strong>: Actually, yes. I wonder if it's because the side door hasn't been closing properly- that door should close automatically. Maybe a hinge is broken or needs to be adjusted",
+          "<strong>W</strong>: Well, I'm really concerned about the temperature. Our customers don't want to sit in a cold coffee shop! <span style=\"color: #FF0000;\">I'll try to get a repair person to come and fix it today</span>.",
+          "<strong>M</strong>: <span style=\"color: #FF0000;\">Actually... you don't need to call. I used to work at a hardware store</span>."
         ],
         "vietnamese_question": "Người đàn ông ngụ ý điều gì khi nói: \"Tôi từng làm việc ở một cửa hàng bán đồ kim khí / ngũ kim\"?",
         "vietnamese_choices": {
@@ -5447,7 +5447,7 @@ window.part03Data = [
       },
       {
         "slide_index": 234,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we&#x27;d really like to fill the position this week</strong>&quot;? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we'd really like to fill the position this week</strong>&quot;? </strong>",
         "choices": {
           "A": "A candidate should decide quickly.",
           "B": "An alternative plan needs to be approved.",
@@ -5457,9 +5457,9 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media91.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, Charlie. This is Cora from Thomasville Marketing. <span style=\"color: #FF0000;\">We&#x27;re impressed with your qualifications, and we&#x27;d like to offer you the position at our Chicago office</span>.",
-          "<strong>M</strong>: Thank you. That&#x27;s exciting news. Moving to Chicago would be a big decision for me, though, so I&#x27;ll need to think about it.",
-          "<strong>W</strong>: <span style=\"color: #FF0000;\">Well, we&#x27;d really like to fill the position this week</span>.",
+          "<strong>W</strong>: Hi, Charlie. This is Cora from Thomasville Marketing. <span style=\"color: #FF0000;\">We're impressed with your qualifications, and we'd like to offer you the position at our Chicago office</span>.",
+          "<strong>M</strong>: Thank you. That's exciting news. Moving to Chicago would be a big decision for me, though, so I'll need to think about it.",
+          "<strong>W</strong>: <span style=\"color: #FF0000;\">Well, we'd really like to fill the position this week</span>.",
           "<strong>M</strong>: OK, I understand."
         ],
         "vietnamese_question": "Người phụ nữ có ý gì khi nói: \"Chúng tôi thực sự muốn tuyển người vào vị trí này ngay trong tuần này\"?",
@@ -5479,7 +5479,7 @@ window.part03Data = [
       },
       {
         "slide_index": 236,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we&#x27;ve done that for three years in a row</strong>&quot;? </strong>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 03</span></strong><br><strong>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when she says</strong>, &quot;<strong class=\"question-keyword\" style=\"color: #00B0F0;\">we've done that for three years in a row</strong>&quot;? </strong>",
         "choices": {
           "A": "She does not have much experience with a task.",
           "B": "She thinks an activity has been popular.",
@@ -5489,9 +5489,9 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media92.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, Ricardo. Thanks for meeting with me. Since we&#x27;re in charge of planning this year&#x27;s summer outing for the staff, we&#x27;d better get started. It&#x27;s only a few months away!",
+          "<strong>W</strong>: Hi, Ricardo. Thanks for meeting with me. Since we're in charge of planning this year's summer outing for the staff, we'd better get started. It's only a few months away!",
           "<strong>M</strong>: Right. But <span style=\"color: #FF0000;\">we could just follow the plans from previous years. Everyone had a lot of fun on those hikes in the mountains</span>.",
-          "<strong>W</strong>: That&#x27;s true, but, <span style=\"color: #FF0000;\">we&#x27;ve done that for three years in a row</span>.",
+          "<strong>W</strong>: That's true, but, <span style=\"color: #FF0000;\">we've done that for three years in a row</span>.",
           "<strong>M</strong>: I see what you mean. So what were you thinking?"
         ],
         "vietnamese_question": "Người phụ nữ có ý gì khi nói: \"Chúng ta đã làm điều đó ba năm liên tiếp rồi\"?",
@@ -5543,7 +5543,7 @@ window.part03Data = [
           "M: ĐƯỢC RỒI. Sáng mai tôi có thể đến xem nó.",
           "W: Nhưng đêm nay nhiệt độ có lẽ sẽ dưới mức đóng băng!"
         ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Cô ấy muốn một dịch vụ được hoàn thành sớm hơn.</em>).<br><div style='margin-top: 8px; color: var(--text-secondary);'>Giải thích: Dựa vào nội dung cuộc hội thoại, người nói trao đổi thông tin phù hợp với phương án B.</div>"
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Cô ấy muốn việc sửa chữa được hoàn thành sớm hơn</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"OK. I can come and take a look at it tomorrow morning. / But it's supposed to be below freezing tonight!\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Được rồi, sáng mai tôi có thể qua xem. / Nhưng tối nay dự báo nhiệt độ xuống dưới mức đóng băng!\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Bộ điều nhiệt hỏng mà tối nay trời rét cóng nên cô ấy muốn nhân viên bảo trì đến sửa sớm hơn (ngay hôm nay thay vì sáng mai).</p>"
       },
       {
         "slide_index": 2662,
@@ -5779,10 +5779,10 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media105.mp3",
         "transcript": [
-          "<strong>M</strong>: Michelle, (1) thanks for agreeing to lead this afternoon's meeting with me. One topic I think we should discuss with the staff is factory productivity. We haven't met our quotas for lightbulbs for a few months.",
-          "<strong>W</strong>: I know. Productivity hasn't been stable recently. (2) We had a month of strong production, but the next month was the lowest we've had in a year!",
-          "<strong>M</strong>: Right... (2) So at today's meeting, let's focus on the month when productivity was very low.",
-          "<strong>W</strong>: I know that (3) our bulb manufacturing machines broke down several times that month. We should probably have all of them inspected.",
+          "<strong>M</strong>: Michelle, thanks for agreeing to lead this afternoon's meeting with me. One topic I think we should discuss with the staff is factory productivity. We haven't met our quotas for lightbulbs for a few months.",
+          "<strong>W</strong>: I know. Productivity hasn't been stable recently. We had a month of strong production, but the next month was the lowest we've had in a year!",
+          "<strong>M</strong>: Right... So at today's meeting, let's focus on the month when productivity was very low.",
+          "<strong>W</strong>: I know that our bulb manufacturing machines broke down several times that month. We should probably have all of them inspected.",
           "<strong>M</strong>: I agree. What else should we discuss at the staff meeting?"
         ],
         "vietnamese_question": "Nhìn vào biểu đồ. Hai người nói đồng ý thảo luận về tháng nào?",
@@ -5806,10 +5806,10 @@ window.part03Data = [
         "slide_index": 336,
         "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 02 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Where</strong> will the speakers probably <strong class=\"question-keyword\" style=\"color: #00B0F0;\">have lunch</strong>?</span>",
         "choices": {
-          "A": "At Nico&#x27;s Italian Trattoria",
-          "B": "At Kim&#x27;s Korean Grill",
-          "C": "At Ana&#x27;s Steakhouse",
-          "D": "At Aruna&#x27;s Indian Buffet"
+          "A": "At Nico's Italian Trattoria",
+          "B": "At Kim's Korean Grill",
+          "C": "At Ana's Steakhouse",
+          "D": "At Aruna's Indian Buffet"
         },
         "answer": "D",
         "audio": "part03/media106.mp3",
@@ -5817,7 +5817,7 @@ window.part03Data = [
           "<strong>M</strong>: The workshop starts in an hour, so we'd better get lunch now if we want to get back in time.",
           "<strong>W</strong>: Well, I found some dining options for the area in this guidebook. Korean food is my favorite, but I think Main Street is a bit far from here.",
           "<strong>M</strong>: Hmm... we're on Lord Street now.",
-          "<strong>W</strong>: (3) Oh, the guidebook lists a restaurant on Lord Street. It should be on this block. (3) Let's eat there.",
+          "<strong>W</strong>: Oh, the guidebook lists a restaurant on Lord Street. It should be on this block. Let's eat there.",
           "<strong>M</strong>: OK."
         ],
         "vietnamese_question": "Nhìn vào hình ảnh thông tin. Hai người nói có thể sẽ ăn trưa ở đâu?",
@@ -5849,12 +5849,12 @@ window.part03Data = [
         "answer": "B",
         "audio": "part03/media121.mp3",
         "transcript": [
-          "<strong>M</strong>: Ms. Parker, (1) would you still like me to book a flight for you to Hawaii?",
-          "<strong>W</strong>: Yes, I would. (1) The new branch office there is finally opening, and I want to be there for the first week to make sure everything goes smoothly.",
+          "<strong>M</strong>: Ms. Parker, would you still like me to book a flight for you to Hawaii?",
+          "<strong>W</strong>: Yes, I would. The new branch office there is finally opening, and I want to be there for the first week to make sure everything goes smoothly.",
           "<strong>M</strong>: OK. When do you want to leave?",
-          "<strong>W</strong>: (2) Are there any flights on June fifteenth?",
-          "<strong>M</strong>: Let me check online now. Hmm, (2) all flights on that day are sold out. But there's one flight with availability on June fourteenth.",
-          "<strong>W</strong>: (2) That date will work for me. (3) I'd prefer a window seat, if there is one.",
+          "<strong>W</strong>: Are there any flights on June fifteenth?",
+          "<strong>M</strong>: Let me check online now. Hmm, all flights on that day are sold out. But there's one flight with availability on June fourteenth.",
+          "<strong>W</strong>: That date will work for me. I'd prefer a window seat, if there is one.",
           "<strong>M</strong>: There's just one seat available by a window. I'll book that for you now."
         ],
         "vietnamese_question": "Nhìn vào sơ đồ chỗ ngồi. Người phụ nữ yêu cầu chọn ghế ngồi nào?",
@@ -5888,9 +5888,9 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media122.mp3",
         "transcript": [
-          "<strong>W</strong>: Hi, José. It's Lea. (1) Are you at the airport yet? I'm still about fifteen minutes away. The traffic is terrible. I'm worried that I'll miss the flight-and the next one's not until tomorrow.",
-          "<strong>M</strong>: Don't worry. I just got here and saw that (2) our flight's been delayed an hour. I'm sure you'll make it.",
-          "<strong>W</strong>: Oh, that's a relief. But (3) can you call the conference organizers? We should let them know that we'll be late for the conference reception tonight."
+          "<strong>W</strong>: Hi, José. It's Lea. Are you at the airport yet? I'm still about fifteen minutes away. The traffic is terrible. I'm worried that I'll miss the flight-and the next one's not until tomorrow.",
+          "<strong>M</strong>: Don't worry. I just got here and saw that our flight's been delayed an hour. I'm sure you'll make it.",
+          "<strong>W</strong>: Oh, that's a relief. But can you call the conference organizers? We should let them know that we'll be late for the conference reception tonight."
         ],
         "vietnamese_question": "Nhìn vào bảng thông tin chuyến bay. Hai người nói đang chuẩn bị đi đâu?",
         "vietnamese_choices": {
@@ -5919,10 +5919,10 @@ window.part03Data = [
         "answer": "D",
         "audio": "part03/media124.mp3",
         "transcript": [
-          "<strong>W</strong>: Hello. (1) I'd like to exchange these headphones for a different pair. I purchased them yesterday, but when I tried them on at home, I just didn't like them.",
+          "<strong>W</strong>: Hello. I'd like to exchange these headphones for a different pair. I purchased them yesterday, but when I tried them on at home, I just didn't like them.",
           "<strong>M</strong>: Sure, I can help you with that. Tell me more about what you're looking for so I can recommend a different pair.",
-          "<strong>W</strong>: Well, (3) I want the kind of headphones that you wear on your head. And I'd like the ones that reduce noise. (2) I'm an electrical engineer, and there's a lot of noise on job sites. It makes it hard to focus.",
-          "<strong>M</strong>: OK, that helps. (3) Matphase Electronics makes great headphones. I'd recommend this model here. They're the best at reducing noise, and I think you'll like them.",
+          "<strong>W</strong>: Well, I want the kind of headphones that you wear on your head. And I'd like the ones that reduce noise. I'm an electrical engineer, and there's a lot of noise on job sites. It makes it hard to focus.",
+          "<strong>M</strong>: OK, that helps. Matphase Electronics makes great headphones. I'd recommend this model here. They're the best at reducing noise, and I think you'll like them.",
           "<strong>W</strong>: Great. Thanks for your help."
         ],
         "vietnamese_question": "Nhìn vào bảng sản phẩm. Người đàn ông khuyên nên chọn mẫu tai nghe nào?",
@@ -5954,12 +5954,12 @@ window.part03Data = [
         "answer": "C",
         "audio": "part03/media128.mp3",
         "transcript": [
-          "<strong>M</strong>: Excuse me. I was here in your store yesterday, and (1) I need to return this item.",
+          "<strong>M</strong>: Excuse me. I was here in your store yesterday, and I need to return this item.",
           "<strong>W</strong>: OK. Are there any problems with it?",
-          "<strong>M</strong>: Yes. When I got home, I went to put it away and (1) realized that there's a large stain right here. See?",
-          "<strong>W</strong>: I'm sorry about that. OK. (2) So, it looks like you spent 32 dollars on the item.",
+          "<strong>M</strong>: Yes. When I got home, I went to put it away and realized that there's a large stain right here. See?",
+          "<strong>W</strong>: I'm sorry about that. OK. So, it looks like you spent 32 dollars on the item.",
           "<strong>M</strong>: Right, and I used my credit card for the purchase.",
-          "<strong>W</strong>: Well, (3) I can certainly refund the amount to your credit card. Would you like me to do that?",
+          "<strong>W</strong>: Well, I can certainly refund the amount to your credit card. Would you like me to do that?",
           "<strong>M</strong>: That sounds good."
         ],
         "vietnamese_question": "Nhìn vào hóa đơn. Người đàn ông muốn trả lại món đồ nào?",
@@ -5994,11 +5994,11 @@ window.part03Data = [
         "audio": "part03/media129.mp3",
         "transcript": [
           "<strong>M</strong>: Joe's Pizza House. What would you like to order?",
-          "<strong>W</strong>: Hi, Joe. It's Vanessa. I'm on Mill Street by the bus stop right now. (1) I'm almost finished delivering the food orders. (2) But this last one doesn't have an address on it.",
+          "<strong>W</strong>: Hi, Joe. It's Vanessa. I'm on Mill Street by the bus stop right now. I'm almost finished delivering the food orders. But this last one doesn't have an address on it.",
           "<strong>M</strong>: Hmm... No address? Is there a name?",
           "<strong>W</strong>: Uh... it's Dan Smith.",
-          "<strong>M</strong>: OK. Let me look that up... (3) The Smith order needs to be delivered to the Hazelton apartment building - apartment twelve.",
-          "<strong>W</strong>: Oh yes, (3) on Durham Road-directly across from the park. Thanks!"
+          "<strong>M</strong>: OK. Let me look that up... The Smith order needs to be delivered to the Hazelton apartment building - apartment twelve.",
+          "<strong>W</strong>: Oh yes, on Durham Road-directly across from the park. Thanks!"
         ],
         "vietnamese_question": "Nhìn vào bản đồ. Người phụ nữ sẽ đi đến đâu tiếp theo?",
         "vietnamese_choices": {
@@ -6020,7 +6020,7 @@ window.part03Data = [
       },
       {
         "slide_index": 540,
-        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman&#x27;s ticket <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discounted</strong>?</span>",
+        "question": "<strong><span style=\"color: #FF0000;\">PRACTICE 08 </span></strong><br><span>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman's ticket <strong class=\"question-keyword\" style=\"color: #00B0F0;\">discounted</strong>?</span>",
         "choices": {
           "A": "It is a Monday.",
           "B": "It is after 5 P.M.",
@@ -6030,12 +6030,12 @@ window.part03Data = [
         "answer": "A",
         "audio": "part03/media137.mp3",
         "transcript": [
-          "<strong>M</strong>: Good morning, (1) welcome to the Grafton Art Museum. How can I help you?",
-          "<strong>W</strong>: I'll take one regular ticket, please. I'm here in the city on a business trip. I thought (2) I'd stop by before my meetings to see your portrait collection.",
-          "<strong>M</strong>: OK - (2) that'll be five dollars.",
+          "<strong>M</strong>: Good morning, welcome to the Grafton Art Museum. How can I help you?",
+          "<strong>W</strong>: I'll take one regular ticket, please. I'm here in the city on a business trip. I thought I'd stop by before my meetings to see your portrait collection.",
+          "<strong>M</strong>: OK - that'll be five dollars.",
           "<strong>W</strong>: Hmm... I thought it would be more ... Oh, I see.",
-          "<strong>M</strong>: Right. And if you're interested, (3) we have a guest speaker talking about art restoration in the auditorium. It's just about to start.",
-          "<strong>W</strong>: Great, (3) I'll go there now. Where's the auditorium?",
+          "<strong>M</strong>: Right. And if you're interested, we have a guest speaker talking about art restoration in the auditorium. It's just about to start.",
+          "<strong>W</strong>: Great, I'll go there now. Where's the auditorium?",
           "<strong>M</strong>: It's just at the end of this hallway."
         ],
         "vietnamese_question": "Nhìn vào bảng giá vé. Tại sao vé của người phụ nữ lại được giảm giá?",
@@ -6088,7 +6088,7 @@ window.part03Data = [
               "C": "Người gây quỹ",
               "D": "Chuyến dã ngoại của công ty"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chuyến dã ngoại của công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"wW-Am Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"wW-Am Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Chuyến dã ngoại của công ty) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ đề cập đến sự kiện nào?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Chuyến dã ngoại của công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Thank you so much for organizing the annual company picnic, Jingdao. Everybody seemed to enjoy it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Cảm ơn bạn rất nhiều vì đã tổ chức buổi dã ngoại thường niên của công ty, Jingdao. Mọi người đều có vẻ rất thích.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Chuyến dã ngoại của công ty) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ đề cập đến sự kiện nào?\".</p>"
           },
           {
             "id": 33,
@@ -6216,7 +6216,7 @@ window.part03Data = [
           "<strong>W:</strong> Well, Sour policy is for employees to stay at a hotel that's on our list of approved accommodations. This one isn't on the list.",
           "<strong>M:</strong> Who submitted the receipt?",
           "<strong>W:</strong> Moritz Ziegler, one of our sales representatives.",
-          "<strong>M:</strong> Hmm. He's a new employee and may have forgotten the policy. 3' As a supervisor, I can approve the expense this one time. et Ol St SIAL Au] SA AAS Obese soe, aE BAIA 2 B8ul He MF YEE Ch stig?"
+          "<strong>M:</strong> Hmm. He's a new employee and may have forgotten the policy. As a supervisor, I can approve the expense this one time."
         ],
         "vietnamese_transcript": [
           "M: 35{'d like to finish calculating the company's expense reports for the month. Have you finished reviewing the travel reimbursement forms from all the departments?",
@@ -6225,7 +6225,7 @@ window.part03Data = [
           "W: Theo chính sách của Sour, nhân viên phải ở tại một khách sạn có trong danh sách chỗ ở được phê duyệt của chúng tôi. Khách sạn này không có trong danh sách.",
           "M: Ai đã nộp biên lai đó?",
           "W: Moritz Ziegler, một trong những nhân viên kinh doanh của chúng tôi.",
-          "M: Hmm. Anh ấy là nhân viên mới và có thể đã quên chính sách. 3' Với tư cách là người giám sát, tôi có thể phê duyệt khoản chi phí này một lần này thôi. et Ol St SIAL Au] SA AAS Obese soe, aE BAIA 2 B8ul He MF YEE Ch stig?"
+          "M: Hmm. Anh ấy là nhân viên mới và có thể đã quên chính sách. Với tư cách là người giám sát, tôi có thể phê duyệt khoản chi phí này một lần này thôi."
         ]
       },
       {
@@ -6270,7 +6270,7 @@ window.part03Data = [
               "C": "Điều kiện thời tiết xấu.",
               "D": "Một số nhân viên vắng mặt."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Điều kiện thời tiết xấu.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yeah, me too. 9°The ship won't be able to leave until the weather improves.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yeah, me too. 9°The ship won't be able to leave until the weather improves.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Điều kiện thời tiết xấu.) là đáp án chính xác nhất trả lời cho câu hỏi \"Nguyên nhân của sự chậm trễ là gì?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Điều kiện thời tiết xấu.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yeah, me too. The ship won't be able to leave until the weather improves.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Ừ, tôi cũng vậy. Con tàu sẽ không thể rời bến cho đến khi thời tiết cải thiện.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Điều kiện thời tiết xấu.) là đáp án chính xác nhất trả lời cho câu hỏi \"Nguyên nhân của sự chậm trễ là gì?\".</p>"
           },
           {
             "id": 40,
@@ -6305,8 +6305,8 @@ window.part03Data = [
           "M: Chào buổi sáng, Damilola. Tình hình ở boong trên này thế nào?",
           "W: Chào Pedro. Đêm qua không có gì đáng kể và 38 tàu chở hàng của chúng ta vẫn chưa di chuyển.",
           "M: Hmm, tôi hy vọng sương mù trên cảng sẽ sớm tan.",
-          "W: Yeah, me too. 9°The ship won't be able to leave until the weather improves.",
-          "M: I hope we won't get too far behind schedule. *°I'll be sure to call the port authority soon for an update on when we'll be cleared to leave.",
+          "W: Yeah, me too. 9The ship won't be able to leave until the weather improves.",
+          "M: I hope we won't get too far behind schedule. *I'll be sure to call the port authority soon for an update on when we'll be cleared to leave.",
           "W: Nghe hay đấy."
         ]
       },
@@ -6332,7 +6332,7 @@ window.part03Data = [
               "C": "Để gặp gỡ một số khách hàng",
               "D": "Để viết một bài viết"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Để gặp gỡ một số khách hàng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hi.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Để gặp gỡ một số khách hàng) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người phụ nữ lại có mặt ở nhà hàng?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>Để gặp gỡ một số khách hàng</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Welcome to our hotel! How can I help you?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào mừng quý khách đến khách sạn của chúng tôi! Tôi có thể giúp gì cho quý khách?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (Để gặp gỡ một số khách hàng) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người phụ nữ lại có mặt ở nhà hàng?\".</p>"
           },
           {
             "id": 42,
@@ -6352,7 +6352,7 @@ window.part03Data = [
               "C": "Một cuộc họp sẽ sớm kết thúc.",
               "D": "Cô ấy muốn thay đổi yêu cầu về chỗ ngồi."
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hi.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ có ý gì khi nói “hôm nay trời rất nóng”?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"We're hosting a business conference here this weekend, and I'd like to check the setup in the conference room.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chúng tôi tổ chức hội nghị kinh doanh tại đây cuối tuần này, và tôi muốn kiểm tra việc bố trí trong phòng hội nghị.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Cô ấy muốn thay đổi yêu cầu về chỗ ngồi.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ có ý gì khi nói “hôm nay trời rất nóng”?\".</p>"
           },
           {
             "id": 43,
@@ -6372,7 +6372,7 @@ window.part03Data = [
               "C": "Nơi này sắp đóng cửa.",
               "D": "Nền tảng này cung cấp các hợp đồng theo tháng. ;"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Dịch vụ này miễn phí cho khách hàng.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi. \"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Hi.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Dịch vụ này miễn phí cho khách hàng.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người đàn ông nói gì về bãi đỗ xe?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Dịch vụ này miễn phí cho khách hàng.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I'll check with the banquet manager about rearranging the tables.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi sẽ kiểm tra với quản lý tiệc về việc sắp xếp lại các bàn.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Dịch vụ này miễn phí cho khách hàng.) là đáp án chính xác nhất trả lời cho câu hỏi \"Người đàn ông nói gì về bãi đỗ xe?\".</p>"
           }
         ],
         "transcript": [
@@ -6426,7 +6426,7 @@ window.part03Data = [
               "C": "Sẽ có bao nhiêu người tham gia",
               "D": "Nơi lắp đặt một số thiết bị"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nơi lắp đặt một số thiết bị</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes—where can I put our demonstration table?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yes—where can I put our demonstration table?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Nơi lắp đặt một số thiết bị) là đáp án chính xác nhất trả lời cho câu hỏi \"Murat hỏi về điều gì?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nơi lắp đặt một số thiết bị</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes—where can I put our demonstration table?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Vâng — tôi có thể đặt bàn trưng bày sản phẩm của chúng tôi ở đâu?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Nơi lắp đặt một số thiết bị) là đáp án chính xác nhất trả lời cho câu hỏi \"Murat hỏi về điều gì?\".</p>"
           },
           {
             "id": 46,
@@ -6610,11 +6610,11 @@ window.part03Data = [
         "transcript": [
           "<strong>M:</strong> Hi, Bianca. 5I'm calling to see if you'd have time to work on a project for my marketing firm. We've expanded a lot in the past year, and we need some help.",
           "<strong>W:</strong> Thanks for thinking of me. What type of work would I be doing?",
-          "<strong>M:</strong> Well, 5' we have a new client in Brazil who's interested in creating a marketing campaign for social media sites. You'd be overseeing the campaign.",
+          "<strong>M:</strong> Well, we have a new client in Brazil who's interested in creating a marketing campaign for social media sites. You'd be overseeing the campaign.",
           "<strong>W:</strong> Oh, I have experience with that. Why don't you send me a detailed description of the work? That'll give me an idea of how much time this project will take."
         ],
         "vietnamese_transcript": [
-          "M: Hi, Bianca. 5°I'm calling to see if you'd have time to work on a project for my marketing firm. We've expanded a lot in the past year, and we need some help.",
+          "M: Hi, Bianca. 5I'm calling to see if you'd have time to work on a project for my marketing firm. We've expanded a lot in the past year, and we need some help.",
           "W: Cảm ơn bạn đã nghĩ đến tôi. Tôi sẽ làm loại công việc gì?",
           "M: À, chúng ta có một khách hàng mới ở Brazil, họ muốn triển khai một chiến dịch tiếp thị trên các trang mạng xã hội. Bạn sẽ giám sát chiến dịch này.",
           "W: Ồ, tôi có kinh nghiệm về việc đó. Sao anh/chị không gửi cho tôi mô tả chi tiết về công việc? Điều đó sẽ giúp tôi hình dung được dự án này sẽ mất bao nhiêu thời gian."
@@ -6691,7 +6691,7 @@ window.part03Data = [
           "<strong>W:</strong> We're supposed to get there by eleven to set up lunch for the performers. !s there another van we can take?",
           "<strong>M:</strong> Let me see what's available. We've got a lot of catering jobs today. Ah, yes—we can use van number three. Do you need help loading?",
           "<strong>W:</strong> Yes, thanks. The food's already in coolers, but everything's in the kitchen with the serving utensils and napkins. It all needs to be brought to the parking area.",
-          "<strong>M:</strong> All right; I can help with that. Of QHSSMIQ, TXI? Sot Saloll 7A Se Boll SS FHPAE HOS, E-Olojol BaA7t ct AS soe, ef Ob, CHEFZILII2."
+          "<strong>M:</strong> All right; I can help with that."
         ],
         "vietnamese_transcript": [
           "W: Này, Koji? Chúng tôi sắp xếp đồ lên xe tải số năm để chuẩn bị cho lễ hội âm nhạc thì phát hiện lốp xe bị xẹp.",
@@ -6699,7 +6699,7 @@ window.part03Data = [
           "W: Lẽ ra chúng ta phải đến đó trước mười một giờ để chuẩn bị bữa trưa cho các nghệ sĩ biểu diễn. Có chiếc xe tải nào khác mà chúng ta có thể đi không?",
           "M: Để tôi xem có xe nào còn trống. Hôm nay chúng ta có rất nhiều công việc phục vụ ăn uống. À, vâng – chúng ta có thể dùng xe tải số ba. Anh có cần giúp xếp hàng lên xe không?",
           "W: Vâng, cảm ơn. Đồ ăn đã để sẵn trong thùng giữ nhiệt rồi, nhưng mọi thứ vẫn ở trong bếp cùng dụng cụ phục vụ và khăn ăn. Tất cả cần được mang ra khu vực đỗ xe.",
-          "M: Được rồi; tôi có thể giúp việc đó. Of QHSSMIQ, TXI? Sot Saloll 7A Se Boll SS FHPAE HOS, E-Olojol BaA7t ct AS soe, ef Ob, CHEFZILII2."
+          "M: Được rồi; tôi có thể giúp việc đó."
         ]
       },
       {
@@ -6764,7 +6764,7 @@ window.part03Data = [
               "C": "Xem lại sơ yếu lý lịch",
               "D": "Mô tả lịch làm việc"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Mô tả lịch làm việc</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Wow. Is it true that people in the news business work very long hours? So what's your schedule like? tf MS} ORAM A TSLICH. OlmQoAl thSet Aas\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Wow. Is it true that people in the news business work very long hours? So what's your schedule like? tf MS} ORAM A TSLICH. OlmQoAl thSet Aas\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Mô tả lịch làm việc) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ có khả năng cao sẽ làm gì tiếp theo?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Mô tả lịch làm việc</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Wow. Is it true that people in the news business work very long hours?\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Ồ. Có thật là những người làm trong ngành tin tức phải làm việc nhiều giờ liền không?\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Mô tả lịch làm việc) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ có khả năng cao sẽ làm gì tiếp theo?\".</p>"
           }
         ],
         "transcript": [
@@ -6804,7 +6804,7 @@ window.part03Data = [
               "C": "Một sáng kiến quan hệ công chúng",
               "D": "Thiết kế cơ sở y tế"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Sáp nhập công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. ®°lt looks like we're going ahead with it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Karen! 59] Tôi vừa đọc bài viết trên trang web của công ty về vụ sáp nhập dự kiến với Tập đoàn QZ. ®°Có vẻ như chúng ta sẽ tiến hành vụ sáp nhập này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Sáp nhập công ty) là đáp án chính xác nhất trả lời cho câu hỏi \"Những người nói chính đang thảo luận về vấn đề gì?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Sáp nhập công ty</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi, Karen! I just read the article on the company Web site about the proposed relocation.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Karen! Tôi vừa đọc bài viết trên trang web công ty về đề xuất chuyển địa điểm.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Sáp nhập công ty) là đáp án chính xác nhất trả lời cho câu hỏi \"Những người nói chính đang thảo luận về vấn đề gì?\".</p>"
           },
           {
             "id": 60,
@@ -6824,7 +6824,7 @@ window.part03Data = [
               "C": "Đưa ra một đề nghị",
               "D": "Để cập nhật một số thông tin"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Để bày tỏ sự nghi ngờ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. ®°lt looks like we're going ahead with it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Karen! 59] Tôi vừa đọc bài viết trên trang web của công ty về vụ sáp nhập dự kiến với Tập đoàn QZ. ®°Có vẻ như chúng ta sẽ tiến hành vụ sáp nhập này.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Để bày tỏ sự nghi ngờ) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người phụ nữ nói “năm ngoái họ cũng đã bàn về việc đó rồi”?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Để bày tỏ sự nghi ngờ</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Hi, Karen! I just read the article on the company Web site about the proposed relocation.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Chào Karen! Tôi vừa đọc bài viết trên trang web công ty về đề xuất chuyển địa điểm.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Để bày tỏ sự nghi ngờ) là đáp án chính xác nhất trả lời cho câu hỏi \"Tại sao người phụ nữ nói “năm ngoái họ cũng đã bàn về việc đó rồi”?\".</p>"
           },
           {
             "id": 61,
@@ -6854,9 +6854,9 @@ window.part03Data = [
           "<strong>W:</strong> Weil, ©] really don't want to move, so that's a relief."
         ],
         "vietnamese_transcript": [
-          "M: Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. ®°lt looks like we're going ahead with it.",
-          "W: ®There would be a lot of advantages to merging operations, although they also talked about it last year.",
-          "M: I remember that. But there were a lot of details to work out—like whether our offices would stay in Chicago. § Now it looks like we won't be relocating.",
+          "M: Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. lt looks like we're going ahead with it.",
+          "W: There would be a lot of advantages to merging operations, although they also talked about it last year.",
+          "M: I remember that. But there were a lot of details to work out—like whether our offices would stay in Chicago. Now it looks like we won't be relocating.",
           "W: Vâng, tôi thực sự không muốn chuyển đi, nên điều đó thật nhẹ nhõm."
         ]
       },
@@ -6922,7 +6922,7 @@ window.part03Data = [
               "C": "Địa chỉ giao hàng",
               "D": "Số tài khoản"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tệp đồ họa</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes. ®4You'll just need to send me the graphic file.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yes. ®4You'll just need to send me the graphic file.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Tệp đồ họa) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ sẽ gửi gì cho người đàn ông?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tệp đồ họa</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes. You'll just need to send me the graphic file.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Vâng. Bạn chỉ cần gửi cho tôi tệp đồ họa là được.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án A (Tệp đồ họa) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ sẽ gửi gì cho người đàn ông?\".</p>"
           }
         ],
         "transcript": [
@@ -6942,7 +6942,7 @@ window.part03Data = [
           "W: Để tôi mở lên bây giờ... Được rồi.",
           "M: 63] khuyên dùng bình kim loại có nắp miệng rộng. Loại này dễ vệ sinh hơn loại có ống hút.",
           "W: OK, cảm ơn. Và bạn có thể đặt logo công ty của chúng tôi lên đó, phải không?",
-          "M: Yes. ®4You'll just need to send me the graphic file.",
+          "M: Yes. 4You'll just need to send me the graphic file.",
           "W: 64] có thể làm được điều đó."
         ],
         "image": "data/graphics/ets24_t01_q62_64.png",
@@ -6970,7 +6970,7 @@ window.part03Data = [
               "C": "Ảnh đen trắng",
               "D": "Tranh vẽ bằng bút chì"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Tranh vẽ bằng bút chì</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Tranh vẽ bằng bút chì) là đáp án chính xác nhất trả lời cho câu hỏi \"Loại hình nghệ thuật nào sẽ được trưng bày tại triển lãm?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Tranh vẽ bằng bút chì</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that will be displayed in the museum.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun ơi, tôi vừa thu âm xong phần hướng dẫn âm thanh cho các bức vẽ bút chì sắp được trưng bày tại bảo tàng.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án D (Tranh vẽ bằng bút chì) là đáp án chính xác nhất trả lời cho câu hỏi \"Loại hình nghệ thuật nào sẽ được trưng bày tại triển lãm?\".</p>"
           },
           {
             "id": 66,
@@ -6990,7 +6990,7 @@ window.part03Data = [
               "C": "biển nổi sóng dữ dội",
               "D": "lúc này, bây giờ"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>biển nổi sóng dữ dội</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (biển nổi sóng dữ dội) là đáp án chính xác nhất trả lời cho câu hỏi \"Hãy quan sát hình minh họa. Tác phẩm nghệ thuật nào sẽ không còn được đưa vào?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong> (<em>biển nổi sóng dữ dội</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that will be displayed in the museum.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun ơi, tôi vừa thu âm xong phần hướng dẫn âm thanh cho các bức vẽ bút chì sắp được trưng bày tại bảo tàng.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án C (biển nổi sóng dữ dội) là đáp án chính xác nhất trả lời cho câu hỏi \"Hãy quan sát hình minh họa. Tác phẩm nghệ thuật nào sẽ không còn được đưa vào?\".</p>"
           },
           {
             "id": 67,
@@ -7010,7 +7010,7 @@ window.part03Data = [
               "C": "Dọn dẹp không gian phòng trưng bày",
               "D": "Chào đón một số vị khách"
             },
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Chỉnh sửa bản ghi</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Chỉnh sửa bản ghi) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ nói cô ấy sẽ làm gì ngay lập tức?\".</p>"
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong> (<em>Chỉnh sửa bản ghi</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yun, I just finished recording the audio guide for the pencil drawings that will be displayed in the museum.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Yun ơi, tôi vừa thu âm xong phần hướng dẫn âm thanh cho các bức vẽ bút chì sắp được trưng bày tại bảo tàng.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> Theo thông tin trong bài nghe, phương án B (Chỉnh sửa bản ghi) là đáp án chính xác nhất trả lời cho câu hỏi \"Người phụ nữ nói cô ấy sẽ làm gì ngay lập tức?\".</p>"
           }
         ],
         "transcript": [
@@ -7022,10 +7022,10 @@ window.part03Data = [
         ],
         "vietnamese_transcript": [
           "W: Yun à, tôi vừa thu âm xong phần hướng dẫn âm thanh cho các bức vẽ bút chì sẽ xuất hiện trong triển lãm nghệ thuật hiện đại tuần tới. Các tệp sẽ được tải vào thiết bị nghe vào ngày mai.",
-          "M1: That's great. But, unfortunately, we have to make one change. ® The drawing by Claudia Hoffman will no longer be in the exhibit. There was a scheduling mix-up, and it was promised to another museum starting next week.",
+          "M1: That's great. But, unfortunately, we have to make one change. The drawing by Claudia Hoffman will no longer be in the exhibit. There was a scheduling mix-up, and it was promised to another museum starting next week.",
           "W: Ồ, thật đáng tiếc. Đó là một trong những món đồ yêu thích của tôi. Bạn có định đặt thứ gì đó vào chỗ của nó không?",
           "M2: Không. Chúng ta sẽ chỉ gỡ bỏ nó.",
-          "W: OK, §7then I'll make that change to the audio-guide recording. I'll do that right away."
+          "W: OK, 7then I'll make that change to the audio-guide recording. I'll do that right away."
         ],
         "image": "data/graphics/ets24_t01_q65_67.png",
         "graphic": "data/graphics/ets24_t01_q65_67.png"
@@ -7190,8 +7190,8 @@ window.part03Data = [
           "<strong>M:</strong> Good morning, captain. We'll be docking at the port in Kolkata this evening, right?",
           "<strong>W:</strong> Actually, we had to change course overnight to avoid a storm, so we're running behind schedule. But we should arrive early tomorrow.",
           "<strong>M:</strong> Well, that's not too bad.",
-          "<strong>W:</strong> Oh, Hector has the day off today, so 341'll need you to do the morning rounds— starting with checking the machinery in the engine room.",
-          "<strong>M:</strong> 340f course—I'll head there now."
+          "<strong>W:</strong> Oh, Hector has the day off today, so I'll need you to do the morning rounds—starting with checking the machinery in the engine room.",
+          "<strong>M:</strong> Of course—I'll head there now."
         ],
         "vietnamese_transcript": [
           "M: Chào buổi sáng, đội trưởng. Tối nay chúng ta sẽ cập cảng ở Kolkata phải không?",
@@ -7269,7 +7269,7 @@ window.part03Data = [
         "transcript": [
           "<strong>M:</strong> Hi. I'm here to schedule some personal training sessions.",
           "<strong>W:</strong> OK. What are your fitness goals?",
-          "<strong>M:</strong> 1' like to lift weights and build strength.",
+          "<strong>M:</strong> I like to lift weights and build strength.",
           "<strong>W:</strong> I can work with you on that. Are you currently a member here?",
           "<strong>M:</strong> No, I'll also need to sign up fora membership. saw online that you're running a special for new members—fifty percent off the first month's membership. Can I sign up for that?",
           "<strong>W:</strong> Absolutely. But before I get you signed up, let me show you around our facility."
@@ -7351,13 +7351,13 @@ window.part03Data = [
         "transcript": [
           "<strong>W:</strong> As you can see, this Renaissance landscape painting we acquired is in bad condition. We can't display it yet.",
           "<strong>M:</strong> Hmm, yes. This painting will need significant restoration work.",
-          "<strong>W:</strong> 38:39/'ll begin by investigating the artist's color palette and style to see how we should repair the damaged areas.",
+          "<strong>W:</strong> I'll begin by investigating the artist's color palette and style to see how we should repair the damaged areas.",
           "<strong>M:</strong> You know, this would be a stunning piece to unveil at our anniversary dinner in June. And, since it's a big project to finish by then, we should get started right away."
         ],
         "vietnamese_transcript": [
           "W: Như bạn có thể thấy, bức tranh phong cảnh thời Phục hưng mà chúng tôi mua được này đang trong tình trạng tồi tệ. Chúng tôi chưa thể trưng bày nó.",
           "M: Hmm, vâng. Bức tranh này sẽ cần phải được phục chế đáng kể.",
-          "W: 38,Tôi sẽ bắt đầu bằng việc nghiên cứu bảng màu và phong cách của nghệ sĩ để xem chúng tôi nên sửa chữa những khu vực bị hư hỏng như thế nào.",
+          "W: Tôi sẽ bắt đầu bằng việc nghiên cứu bảng màu và phong cách của nghệ sĩ để xem chúng tôi nên sửa chữa những khu vực bị hư hỏng như thế nào.",
           "M: Bạn biết đấy, đây sẽ là một tác phẩm tuyệt vời sẽ ra mắt tại bữa tối kỷ niệm của chúng ta vào tháng 6. Và vì đây là một dự án lớn phải hoàn thành trước thời điểm đó nên chúng ta nên bắt đầu ngay."
         ]
       },
@@ -7591,14 +7591,16 @@ window.part03Data = [
           }
         ],
         "transcript": [
-          "<strong>M1:</strong> Now we'll move on to a special segment of our news program where we highlight new local businesses for our viewers. Today I'm talking with Dhruv Bajaj—a personal trainer and gym owner. 4\" Thanks for coming into the studio today, Dhruv!",
-          "<strong>M2:</strong> Thanks for having me! I'm excited to tell you about the gym I just opened last month. It has state-of-the-art equipment, and my trainers can work with clients at any stage in their fitness journey. wW-Am Sounds great. ?How did you get started in this line of work?",
-          "<strong>M2:</strong> Well, I was an athlete in school, and when"
+          "<strong>W:</strong> Now we'll move on to a special segment of our news program where we highlight new local businesses for our viewers. Today I'm talking with Dhruv Bajaj—a personal trainer and gym owner. Thanks for coming into the studio today, Dhruv!",
+          "<strong>M:</strong> Thanks for having me! I'm excited to tell you about the gym I just opened last month. It has state-of-the-art equipment, and my trainers can work with clients at any stage in their fitness journey.",
+          "<strong>W:</strong> Sounds great. How did you get started in this line of work?",
+          "<strong>M:</strong> Well, I was an athlete in school, and when I stopped competing, I wanted to continue doing something fitness-related. So I started working as a trainer."
         ],
         "vietnamese_transcript": [
-          "M1: Bây giờ chúng ta sẽ chuyển sang phần đặc biệt của chương trình tin tức, nơi chúng tôi nêu bật các doanh nghiệp địa phương mới cho người xem. Hôm nay tôi sẽ nói chuyện với Dhruv Bajaj—một huấn luyện viên cá nhân và chủ phòng tập thể hình. 4\" Cảm ơn vì đã đến phòng thu ngày hôm nay, Dhruv!",
-          "M2: Cảm ơn vì đã có tôi! Tôi vui mừng kể cho bạn nghe về phòng tập thể dục mà tôi mới mở vào tháng trước. Nó có trang thiết bị hiện đại và huấn luyện viên của tôi có thể làm việc với khách hàng ở bất kỳ giai đoạn nào trong hành trình tập thể dục của họ. wW-Am Nghe hay đấy. *?Bạn bắt đầu công việc này như thế nào?",
-          "M2: À, tôi là một vận động viên ở trường, và khi"
+          "W: Bây giờ chúng ta sẽ chuyển sang một chuyên mục đặc biệt của chương trình tin tức, giới thiệu các doanh nghiệp địa phương mới cho khán giả. Hôm nay tôi trò chuyện cùng Dhruv Bajaj—một huấn luyện viên cá nhân và chủ phòng tập gym. Cảm ơn anh đã đến trường quay hôm nay, Dhruv!",
+          "M: Cảm ơn vì đã mời tôi! Tôi rất hào hứng kể cho bạn nghe về phòng tập tôi mới mở tháng trước. Phòng tập có trang thiết bị hiện đại, và các huấn luyện viên của tôi có thể hỗ trợ khách hàng ở mọi giai đoạn tập luyện.",
+          "W: Nghe tuyệt đấy. Anh đã bắt đầu công việc này như thế nào?",
+          "M: À, hồi đi học tôi là vận động viên, và khi ngừng thi đấu tôi vẫn muốn làm công việc liên quan đến thể hình. Vì vậy tôi bắt đầu làm huấn luyện viên."
         ]
       },
       {
@@ -7667,12 +7669,12 @@ window.part03Data = [
           }
         ],
         "transcript": [
-          "<strong>M1:</strong> As director, I'm delighted to welcome you to the Redmond Aquatic Institute. We're happy you'll be producing content for our Web site. w-Br 5m looking forward to writing about Redmond's initiatives in marine biology.",
+          "<strong>M1:</strong> As director, I'm delighted to welcome you to the Redmond Aquatic Institute. We're happy you'll be producing content for our Web site. 5m looking forward to writing about Redmond's initiatives in marine biology.",
           "<strong>M1:</strong> Yes, the more articles the public can read about threats to aquatic ecosystems, the better. Public awareness will help us get funding to meet our aim of preserving these ecosystems. This is Roberto. He's working on our mangrove research project, which is the first one you'll cover.",
           "<strong>M2:</strong> It's an interesting project. And what's exciting is that we've started using drones to photograph the area with the mangroves. So we have some great images you could use."
         ],
         "vietnamese_transcript": [
-          "M1: Với tư cách là giám đốc, tôi rất vui mừng được chào đón bạn đến với Viện Thủy sản Redmond. Chúng tôi rất vui vì bạn sẽ sản xuất nội dung cho trang Web của chúng tôi. w-Br 5°1 tôi mong muốn được viết về những sáng kiến ​​của Redmond trong sinh học biển.",
+          "M1: Với tư cách là giám đốc, tôi rất vui mừng được chào đón bạn đến với Viện Thủy sản Redmond. Chúng tôi rất vui vì bạn sẽ sản xuất nội dung cho trang Web của chúng tôi. 51 tôi mong muốn được viết về những sáng kiến ​​của Redmond trong sinh học biển.",
           "M1: Đúng vậy, công chúng càng đọc được nhiều bài báo về các mối đe dọa đối với hệ sinh thái dưới nước thì càng tốt. Nhận thức của công chúng sẽ giúp chúng tôi có được nguồn tài trợ để đáp ứng mục tiêu bảo tồn các hệ sinh thái này. Đây là Roberto. Anh ấy đang thực hiện dự án nghiên cứu rừng ngập mặn của chúng tôi, đây là dự án đầu tiên bạn sẽ thực hiện.",
           "M2: Đó là một dự án thú vị. Và điều thú vị là chúng tôi đã bắt đầu sử dụng máy bay không người lái để chụp ảnh khu vực có rừng ngập mặn. Vì vậy, chúng tôi có một số hình ảnh tuyệt vời mà bạn có thể sử dụng. tại @sPORA ESE $y sol OA AS SSBC,"
         ]
@@ -7824,11 +7826,11 @@ window.part03Data = [
         ],
         "transcript": [
           "<strong>M:</strong> Hello, you've reached tech support.",
-          "<strong>W:</strong> 56/'m calling from Rubin Restaurant Equipment. 57f recently purchased your software to keep track of my warehouse inventory, and I have a question about setting alerts.",
+          "<strong>W:</strong> I'm calling from Rubin Restaurant Equipment. I recently purchased your software to keep track of my warehouse inventory, and I have a question about setting alerts.",
           "<strong>M:</strong> Sure. How can I help?",
           "<strong>W:</strong> Well, we've been getting an alert whenever the inventory for our deep fryers drops below ten. But we usually don't stock many of those because restaurants don't often need to replace them. So, can I lower the alert level for just those items?",
-          "<strong>M:</strong> Yes. 5%in the system, if you click on that product, you'll see a link that says, \"Set Custom Alert.\" And you can set it to any number from there.",
-          "<strong>W:</strong> I see it. Thanks for your help. otgoplle, S AIBEIULICH, Of RBA Buleleie2, Bo aa APS Wsyow"
+          "<strong>M:</strong> Yes. In the system, if you click on that product, you'll see a link that says, \"Set Custom Alert.\" And you can set it to any number from there.",
+          "<strong>W:</strong> I see it. Thanks for your help."
         ],
         "vietnamese_transcript": [
           "M: Xin chào, bạn đã liên hệ với bộ phận hỗ trợ kỹ thuật.",
@@ -7912,7 +7914,7 @@ window.part03Data = [
         "vietnamese_transcript": [
           "M: 591 vừa nói chuyện với giám đốc vườn. 59,Anh ấy muốn chúng tôi lắp đặt hệ thống tưới tiêu cho vườn hoa hồng cũng như khu rừng mộc lan. Anh ấy muốn đảm bảo hoa nhận được nhiều nước trong những tháng hè nóng nực.",
           "W: Được rồi, bây giờ chúng ta hãy đến đó và thực hiện một số phép đo. Sau đó chúng ta có thể tìm ra những vật liệu chúng ta sẽ cần.",
-          "M: Chắc chắn. §'Chúng tôi có một số phần thừa còn sót lại từ khi chúng tôi làm việc trên cây anh đào. {Chúng ta sẽ kiểm tra những gì còn lại sau khi đo xong vườn hồng."
+          "M: Chắc chắn. 'Chúng tôi có một số phần thừa còn sót lại từ khi chúng tôi làm việc trên cây anh đào. {Chúng ta sẽ kiểm tra những gì còn lại sau khi đo xong vườn hồng."
         ]
       },
       {
@@ -7984,7 +7986,7 @@ window.part03Data = [
           "<strong>M:</strong> Good morning, Ms. Aljohani. Sorry I'm a little late. Traffic was terrible.",
           "<strong>W:</strong> That's OK, but our rental office will be very busy this morning. There's a big education convention in town starting today, and a lot of attendees from out of town have reserved cars to get to the conference center.",
           "<strong>M:</strong> Right. &What do you want me to do first?",
-          "<strong>W:</strong> 641'd like you to start by checking the batteries in our electric cars. We want to be sure they're all fully charged."
+          "<strong>W:</strong> I'd like you to start by checking the batteries in our electric cars. We want to be sure they're all fully charged."
         ],
         "vietnamese_transcript": [
           "M: Chào buổi sáng, cô Aljohani. Xin lỗi tôi đến hơi muộn. Giao thông thật khủng khiếp.",
@@ -8074,7 +8076,7 @@ window.part03Data = [
           "M: Tuyệt vời! Còn dự án Jannis Park thì sao? Chúng ta vẫn đang lên kế hoạch trồng những loại cây phù hợp nhất cho khu dân cư phải không?",
           "W: Đúng vậy. Bây giờ tôi đang làm việc về phần giáo dục công cộng. Sẽ có một cuộc thi vẽ tranh dành cho trẻ em vào tháng tới và thị trưởng thành phố sẽ đánh giá.",
           "M: Hấp dẫn. Có giải thưởng à?",
-          "W: Người chiến thắng sẽ nhận được một dải ruy băng. Nhưng tất cả những người tham gia sẽ nhận được một cây giống để trồng tại nhà. ®? Chúng tôi sẽ tặng loại cao nhất trong số bốn giống này vì nó là loại phổ biến nhất trong một cuộc khảo sát với cư dân của chúng tôi."
+          "W: Người chiến thắng sẽ nhận được một dải ruy băng. Nhưng tất cả những người tham gia sẽ nhận được một cây giống để trồng tại nhà. ? Chúng tôi sẽ tặng loại cao nhất trong số bốn giống này vì nó là loại phổ biến nhất trong một cuộc khảo sát với cư dân của chúng tôi."
         ],
         "image": "data/graphics/ets24_t02_q65_67.png",
         "graphic": "data/graphics/ets24_t02_q65_67.png"
