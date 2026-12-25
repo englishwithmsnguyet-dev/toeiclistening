@@ -448,8 +448,61 @@ document.addEventListener("DOMContentLoaded", () => {
             return { type: "caty", displayName: "Nguyễn Hoàng Caty" };
         }
 
+        // Phạm Thị Hồng Phấn (TOEIC GROUP 3)
+        if (norm === "pham thi hong phan" || norm === "hong phan" || (norm.includes("hong phan") && norm.includes("pham"))) {
+            return { type: "hong_phan", displayName: "Phạm Thị Hồng Phấn" };
+        }
+
         return null;
     }
+
+    function _getStudentToeicGroup(role) {
+        if (!role) return '';
+        if (role.type === 'caty' || role.type === 'yen_nhi') return 'TOEIC-G1';
+        if (role.type === 'thu_trang') return 'TOEIC-G2';
+        if (role.type === 'hong_phan') return 'TOEIC-G3';
+        return '';
+    }
+
+    function _getCachedToeicListeningParts(groupCode) {
+        try {
+            const raw = JSON.parse(localStorage.getItem('vstep_remote_unlock_toeiclistening_v1') || 'null');
+            if (raw && raw.groupCode === groupCode && raw.cfg && Array.isArray(raw.cfg.parts)) return raw.cfg.parts.map(Number);
+        } catch (_) {}
+        return null;
+    }
+
+    async function refreshRemoteToeicListeningUnlock() {
+        if (window._tlUnlockInFlight) return;
+        const role = getStudentRole();
+        const grp = _getStudentToeicGroup(role);
+        if (!grp) return;
+        let sso = null;
+        try { sso = JSON.parse(localStorage.getItem('vstep_elearning_sso_v1') || 'null'); } catch (_) {}
+        if (!sso || sso.isTeacher || sso.isDemo || !sso.classCode || !sso.classPassword || !sso.studentName || !sso.email) return;
+        const apiUrl = 'https://script.google.com/macros/s/AKfycbyV8efK2p2EuHl24OVW3njDJfAl12OOsArvvxgXVX0du1aM1_EbmtkUrkac9d9uZLmL/exec';
+        window._tlUnlockInFlight = true;
+        try {
+            const resp = await fetch(`${apiUrl}?action=student_profile&classCode=${encodeURIComponent(sso.classCode)}&classPassword=${encodeURIComponent(sso.classPassword)}&studentName=${encodeURIComponent(sso.studentName)}&email=${encodeURIComponent(sso.email)}&_t=${Date.now()}`, { cache: 'no-store' });
+            const res = await resp.json();
+            if (res && res.ok && Array.isArray(res.assignments)) {
+                const rec = res.assignments.find(a => {
+                    if (!a || a.siteId !== '__UNLOCK_CFG__' || a.siteName !== 'toeiclistening') return false;
+                    try { const c = JSON.parse(a.instructions || '{}'); return c && c.g === grp; } catch (_) { return false; }
+                });
+                if (rec && rec.instructions) {
+                    const cfg = JSON.parse(rec.instructions);
+                    if (cfg && Array.isArray(cfg.parts)) {
+                        const prev = JSON.stringify(_getCachedToeicListeningParts(grp));
+                        localStorage.setItem('vstep_remote_unlock_toeiclistening_v1', JSON.stringify({ groupCode: grp, cfg, updatedAt: Date.now() }));
+                        if (prev !== JSON.stringify(cfg.parts.map(Number))) refreshAccessUI();
+                    }
+                }
+            }
+        } catch (_) {} finally { window._tlUnlockInFlight = false; }
+    }
+    setTimeout(refreshRemoteToeicListeningUnlock, 800);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refreshRemoteToeicListeningUnlock(); });
 
     function isThuTrangStudent() {
         const role = getStudentRole();
@@ -463,6 +516,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Giảng viên / Quản trị viên: Toàn quyền mở khóa
         if (role && role.type === "teacher") return false;
+
+        // Ưu tiên cấu hình "Mở bài lớp này" từ E-learning Profile theo đúng nhóm TOEIC (GROUP 1 / 2 / 3)
+        const grp = _getStudentToeicGroup(role);
+        if (grp) {
+            const remoteParts = _getCachedToeicListeningParts(grp);
+            if (Array.isArray(remoteParts)) return !remoteParts.includes(Number(partNum));
+        }
 
         // 1. Học viên Phạm Thị Thu Trang: Mở toàn bộ PART 01 & PART 02 (gồm toàn bộ bài học, Chép chính tả và TEST 01 - TEST 10)
         if (role && role.type === "thu_trang") {
