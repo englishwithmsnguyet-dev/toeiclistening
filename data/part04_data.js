@@ -29,58 +29,49 @@ window.part04Data = [
     "type": "topic",
     "theory": [
       {
-        "slide_index": 4,
-        "text": [
-          "<strong><span style=\"color: #9381C7;\">CHỦ ĐỀ 01: </span></strong><strong><span style=\"color: #FF0000;\">TIN NHẮN ĐIỆN THOẠI</span></strong>",
-          "<em><span style=\"color: #EC95AC;\">Hi, </span></em><em><span style=\"color: #7030A0;\">Ms. Nguyet</span></em><em><span style=\"color: #EC95AC;\">. This is </span></em><em><span style=\"color: #7030A0;\">Tung</span></em><em><span style=\"color: #EC95AC;\"> from </span></em><em><span style=\"color: #7030A0;\">River English  Center</span></em><em><span style=\"color: #EC95AC;\">.</span></em>"
-        ]
-      },
-      {
         "slide_index": 5,
         "text": [
           "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Tình huống của các bài nghe về tin nhắn điện thoại thường là khi </span><span style=\"color: #FF0000;\">bạn gọi điện cho một người nào đó mà người này không có mặt để nghe điện thoại </span><span style=\"color: #0070C0;\">của bạn, thì bạn có thể </span><span style=\"color: #FF0000;\">để lại lời nhắn </span><span style=\"color: #0070C0;\">của bạn trong máy điện thoại cho người đó. </span>",
-          "• <span style=\"color: #0070C0;\"> Hầu hết các tin nhắn điện thoại đều sẽ </span><span style=\"color: #FF0000;\">mở đầu bằng một lời chào</span><span style=\"color: #0070C0;\">. Tiếp theo, người gọi sẽ tự </span><span style=\"color: #FF0000;\">giới thiệu bản thân </span><span style=\"color: #0070C0;\">là ai, trước khi đi vào nội dung chi tiết mục đích của cuộc gọi. Sau cùng là </span><span style=\"color: #FF0000;\">đề cập đến một số yêu cầu </span><span style=\"color: #0070C0;\">được đưa ra cho người nghe. </span>"
+          "• Tình huống thường là khi <strong>bạn gọi điện cho một người nhưng họ không thể nghe máy</strong>, nên bạn để lại <strong>lời nhắn trên hộp thư thoại</strong>.",
+          "• Bố cục bài nghe điển hình: <strong>Lời chào &amp; tự giới thiệu</strong> → <strong>Mục đích cuộc gọi</strong> → <strong>Yêu cầu dành cho người nghe</strong>.",
+          "💡 Câu mở đầu mẫu: <em>\"Hi, Ms. Nguyet. This is Tung from River English Center.\"</em>"
         ]
       },
       {
         "slide_index": 6,
         "text": [
-          "• <span style=\"color: #0070C0;\"> Câu hỏi về người gọi thường sẽ là:</span>",
-          "• <em>Who most likely is the caller/ the speaker? </em>",
-          "• <em>Where does the speaker/ the caller work? </em>",
-          "<em>👉🏻 </em><span style=\"color: #0070C0;\">Đáp án thường xuất hiện ở </span><strong><span style=\"color: #FF0000;\">câu lời chào và tự giới thiệu</span></strong><span style=\"color: #0070C0;\">.</span>",
-          "• <span style=\"color: #0070C0;\"> Câu hỏi về mục đích cuộc gọi thường sẽ là &quot;</span><strong><span style=\"color: #FF0000;\">What is the purpose of the call?</span></strong><span style=\"color: #0070C0;\">&quot; </span>",
-          "<em><span style=\"color: #F79646;\">👉🏻 </span></em><span style=\"color: #0070C0;\">Đáp án thường xuất hiện trong </span><strong><span style=\"color: #FF0000;\">đoạn mục đích cuộc gọi</span></strong><span style=\"color: #0070C0;\">, thường sẽ xuất hiện các cụm từ: </span>",
-          "• <em>I&#x27;m calling to ask/ see if ...</em>",
-          "• <em>I&#x27;m calling to let you know that ... </em>",
-          "• <em>I&#x27;m calling about/ regarding ... </em>"
-        ]
-      },
-      {
-        "slide_index": 7,
-        "text": [
-          "• <span style=\"color: #0070C0;\"> Câu hỏi về yêu cầu của người gọi đối với người nghe ví dụ như: </span>",
-          "• <em>What is Mr. Watkins asked to do?</em>",
-          "• <em>What is the listener asked to do?</em>",
-          "• <em>What does the speaker ask the listener to do? </em>",
-          "<span style=\"color: #0070C0;\"> 👉🏻 Đáp án trả lời cho các câu hỏi này thường sẽ nằm ở </span><strong><span style=\"color: #FF0000;\">nửa phần sau của bài nghe</span></strong><span style=\"color: #0070C0;\">. </span>"
+          "<strong>CÁC DẠNG CÂU HỎI &amp; VỊ TRÍ ĐÁP ÁN</strong>",
+          "• <strong>Câu hỏi về người gọi:</strong>",
+          "- <em>Who most likely is the caller / the speaker?</em>",
+          "- <em>Where does the speaker / the caller work?</em>",
+          "💡 Đáp án thường xuất hiện ở <strong>câu lời chào và tự giới thiệu</strong> đầu bài.",
+          "• <strong>Câu hỏi về mục đích cuộc gọi:</strong> <em>\"What is the purpose of the call?\"</em>",
+          "- <em>I'm calling to ask / see if ...</em>",
+          "- <em>I'm calling to let you know that ...</em>",
+          "- <em>I'm calling about / regarding ...</em>",
+          "💡 Đáp án thường xuất hiện trong <strong>đoạn nêu mục đích cuộc gọi</strong>.",
+          "• <strong>Câu hỏi về yêu cầu đối với người nghe:</strong>",
+          "- <em>What is Mr. Watkins asked to do?</em>",
+          "- <em>What is the listener asked to do?</em>",
+          "- <em>What does the speaker ask the listener to do?</em>",
+          "💡 Đáp án thường nằm ở <strong>nửa phần sau của bài nghe</strong>."
         ]
       },
       {
         "slide_index": 8,
         "text": [
-          "• <strong>This is + </strong><strong>tên</strong><strong> + (from ...) </strong>",
-          "• <em><strong><span style=\"color: #FF0000;\">This is </span></strong></em><em><span style=\"color: #0070C0;\">Dana</span></em><em><span style=\"color: #0070C0;\">, one of your truck drivers.</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Hi, Mr. Watkins, </span></em><em><strong><span style=\"color: #FF0000;\">this is</span></strong></em><em><strong><span style=\"color: #0070C0;\"> </span></strong></em><em><span style=\"color: #0070C0;\">Lewis Philips</span></em><em><span style=\"color: #0070C0;\"> from Lambert Technologies. </span></em>",
-          "• <em><strong><span style=\"color: #FF0000;\">This is </span></strong></em><em><span style=\"color: #0070C0;\">John</span></em><em><span style=\"color: #0070C0;\"> with CNN News. </span></em>",
-          "• <strong> I’m calling to ...</strong>",
-          "• <em><strong><span style=\"color: #FF0000;\">I&#x27;m calling to let you know </span></strong></em><em><span style=\"color: #0070C0;\">I&#x27;m having a problem with transportation.</span></em>",
-          "• <em><strong><span style=\"color: #FF0000;\">I&#x27;m calling to see if </span></strong></em><em><span style=\"color: #0070C0;\">you have any plan for the weekend.</span></em>",
-          "• <em><strong><span style=\"color: #FF0000;\">I&#x27;m calling to</span></strong></em><em><span style=\"color: #0070C0;\"> give you some information about the staffing transition plan. </span></em>",
-          "• <strong>Please call me back at + phone number.</strong>",
-          "• <em><strong><span style=\"color: #FF0000;\">Please call me </span></strong></em><em><span style=\"color: #0070C0;\">back at 555 - 9873.</span></em>",
-          "• <em><strong><span style=\"color: #FF0000;\">Please call me </span></strong></em><em><span style=\"color: #0070C0;\">back if you have the chance. Thanks! </span></em>"
+          "<strong>CÁC CỤM TỪ THƯỜNG GẶP</strong>",
+          "• <strong style=\"color: var(--accent-ink);\">This is + tên + (from ...)</strong>",
+          "- <em><strong>This is</strong> Dana, one of your truck drivers.</em>",
+          "- <em>Hi, Mr. Watkins, <strong>this is</strong> Lewis Philips from Lambert Technologies.</em>",
+          "- <em><strong>This is</strong> John with CNN News.</em>",
+          "• <strong style=\"color: var(--accent-ink);\">I'm calling to ...</strong>",
+          "- <em><strong>I'm calling to let you know</strong> I'm having a problem with transportation.</em>",
+          "- <em><strong>I'm calling to see if</strong> you have any plan for the weekend.</em>",
+          "- <em><strong>I'm calling to</strong> give you some information about the staffing transition plan.</em>",
+          "• <strong style=\"color: var(--accent-ink);\">Please call me back at + số điện thoại</strong>",
+          "- <em><strong>Please call me back</strong> at 555-9873.</em>",
+          "- <em><strong>Please call me back</strong> if you have the chance. Thanks!</em>"
         ]
       }
     ],
@@ -457,28 +448,23 @@ window.part04Data = [
     "type": "topic",
     "theory": [
       {
-        "slide_index": 60,
-        "text": [
-          "<strong><span style=\"color: #9381C7;\">CHỦ ĐỀ 02: </span></strong>",
-          "<strong><span style=\"color: #FF0000;\">THÔNG BÁO</span></strong>",
-          "<em><span style=\"color: #EC95AC;\">Attention </span></em><em><span style=\"color: #7030A0;\">employees</span></em><em><span style=\"color: #EC95AC;\">. I have </span></em><em><span style=\"color: #7030A0;\">a quick announcement</span></em><em><span style=\"color: #EC95AC;\">. </span></em>"
-        ]
-      },
-      {
         "slide_index": 61,
         "text": [
           "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Phần này thường tập trung vào </span><span style=\"color: #0070C0;\">những thông báo trong nội bộ trong công ty </span><span style=\"color: #0070C0;\">như: </span><span style=\"color: #FF0000;\">thông báo về nhân sư</span><span style=\"color: #0070C0;\">̣, </span><span style=\"color: #FF0000;\">thông báo về chính sách mới</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">thông báo về kế hoạch hoạt động</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">thông báo sửa chữa văn phòng</span><span style=\"color: #0070C0;\">, ... </span>",
-          "• <span style=\"color: #0070C0;\"> Ngoài ra, cũng có </span><span style=\"color: #0070C0;\">những thông báo ở nơi công cộng nhu</span><span style=\"color: #0070C0;\">̛: </span><span style=\"color: #FF0000;\">tại sân bay</span><span style=\"color: #0070C0;\"> (hoãn, huỷ chuyến bay), </span><span style=\"color: #FF0000;\">tại cửa hàng </span><span style=\"color: #0070C0;\">(chương trình khuyến mãi, thông báo thay đổi thời gian kinh doanh), </span><span style=\"color: #FF0000;\">tại thư viện</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">tại nhà hàng</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">khách sạn</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">trung tâm mua sắm</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">nhà ga</span><span style=\"color: #0070C0;\">, ... </span>",
-          "• <span style=\"color: #0070C0;\">Thông báo trong nội bộ công ty thường bắt đầu với các cụm từ như: </span><em><span style=\"color: #FF0000;\">Attention employees</span></em><span style=\"color: #0070C0;\">, </span><em><span style=\"color: #FF0000;\">Hi everybody</span></em><span style=\"color: #0070C0;\">, </span><em><span style=\"color: #FF0000;\">May I have your attention please? </span></em><span style=\"color: #0070C0;\">để thu hút sự chú ý của người nghe. Tiếp theo đến </span><span style=\"color: #FF0000;\">chủ đê</span><span style=\"color: #0070C0;\">̀, </span><span style=\"color: #FF0000;\">mục đích</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">nội dung chi tiết</span><span style=\"color: #0070C0;\"> của thông báo. Cuối cùng, bài thông báo sẽ đưa ra một số </span><span style=\"color: #FF0000;\">yêu cầu </span><span style=\"color: #0070C0;\">cho người nghe. </span>"
+          "• <strong>Thông báo nội bộ công ty:</strong> nhân sự, chính sách mới, kế hoạch hoạt động, sửa chữa văn phòng...",
+          "• <strong>Thông báo nơi công cộng:</strong> sân bay (hoãn/hủy chuyến), cửa hàng (khuyến mãi, đổi giờ mở cửa), thư viện, nhà hàng, khách sạn, trung tâm mua sắm, nhà ga...",
+          "• Bố cục thường gặp: <strong>Câu thu hút sự chú ý</strong> → <strong>Chủ đề, mục đích &amp; chi tiết</strong> → <strong>Yêu cầu đối với người nghe</strong>.",
+          "💡 Câu mở đầu mẫu: <em>\"Attention employees. I have a quick announcement.\"</em> / <em>\"Hi everybody.\"</em> / <em>\"May I have your attention, please?\"</em>"
         ]
       },
       {
         "slide_index": 62,
         "text": [
-          "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Với các bài nghe về thông báo trong nội bộ công ty, thường sẽ có câu hỏi &quot;</span><em><span style=\"color: #FF0000;\">What is the purpose of the announcement?</span></em><span style=\"color: #0070C0;\">&quot;. </span><span style=\"color: #0070C0;\">Đáp án thường nằm ở những câu đầu tiên của bài thông báo</span><span style=\"color: #0070C0;\">. </span>",
-          "• <span style=\"color: #0070C0;\"> Với các bài nghe về thông báo ở nơi công cộng, thường sẽ có câu hỏi về </span><span style=\"color: #FF0000;\">đối tượng người nghe</span><span style=\"color: #0070C0;\"> hoặc </span><span style=\"color: #FF0000;\">địa điểm </span><span style=\"color: #0070C0;\">của bài thông báo, </span><span style=\"color: #0070C0;\">đáp án nằm ở những câu đầu tiên của bài thông báo</span><span style=\"color: #0070C0;\">. </span>"
+          "<strong>CÁC DẠNG CÂU HỎI &amp; VỊ TRÍ ĐÁP ÁN</strong>",
+          "• <strong>Thông báo nội bộ công ty:</strong> thường hỏi <em>\"What is the purpose of the announcement?\"</em>",
+          "💡 Đáp án thường nằm ở <strong>những câu đầu tiên</strong> của bài thông báo.",
+          "• <strong>Thông báo nơi công cộng:</strong> thường hỏi về <strong>đối tượng người nghe</strong> hoặc <strong>địa điểm</strong>.",
+          "💡 Đáp án cũng thường nằm ở <strong>những câu đầu tiên</strong> của bài thông báo."
         ]
       }
     ],
@@ -855,43 +841,30 @@ window.part04Data = [
     "type": "topic",
     "theory": [
       {
-        "slide_index": 114,
-        "text": [
-          "<strong><span style=\"color: #9381C7;\">CHỦ ĐỀ 03: </span></strong>",
-          "<strong><span style=\"color: #FF0000;\">QUẢNG CÁO</span></strong>",
-          "<em><span style=\"color: #EC95AC;\">Looking for </span></em><em><span style=\"color: #7030A0;\">a great place to eat</span></em><em><span style=\"color: #EC95AC;\">? </span></em>"
-        ]
-      },
-      {
         "slide_index": 115,
         "text": [
           "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Các bài nghe quảng cáo thường gặp là </span><span style=\"color: #FF0000;\">quảng cáo giảm giá</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">khuyến mãi</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">giới thiệu sản phẩm mới</span><span style=\"color: #0070C0;\"> hoặc </span><span style=\"color: #FF0000;\">quảng cáo về dịch vụ</span><span style=\"color: #0070C0;\">. </span>",
-          "• <span style=\"color: #0070C0;\"> Các câu hỏi quảng cáo chủ yếu hỏi về:</span>",
-          "• <em><span style=\"color: #0070C0;\">Sản phẩm được quảng cáo</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Đối tượng mà quảng cáo hướng đến </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Mục đích của quảng cáo </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Đặc tính của sản phẩm, dịch vụ</span></em>"
+          "• Thường là quảng cáo <strong>giảm giá, khuyến mãi</strong>, giới thiệu <strong>sản phẩm mới</strong> hoặc <strong>dịch vụ</strong>.",
+          "• Bố cục thường gặp: <strong>Câu hỏi thu hút sự chú ý</strong> → <strong>Đặc tính, ưu điểm &amp; ưu đãi</strong> → <strong>Cách mua hàng / liên hệ thêm</strong>.",
+          "• Các câu hỏi thường hỏi về:",
+          "- Sản phẩm / dịch vụ được quảng cáo",
+          "- Đối tượng mà quảng cáo hướng đến",
+          "- Mục đích của quảng cáo",
+          "- Đặc tính của sản phẩm, dịch vụ"
         ]
       },
       {
         "slide_index": 116,
         "text": [
-          "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Quảng cáo thường bắt đầu với </span><span style=\"color: #FF0000;\">một câu hỏi </span><span style=\"color: #0070C0;\">nhằm thu hút sự chú ý của người nghe. Ví dụ: </span>",
-          "• <em><span style=\"color: #0070C0;\">Are you looking for ...?</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Are you frustrated because ...? </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Looking for a great ... to ...? </span></em>",
-          "• <span style=\"color: #0070C0;\"> Tiếp theo, bài quảng cáo mới nói về </span><span style=\"color: #FF0000;\">đặc tính</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">ưu điểm</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">ưu đãi của mặt hàng</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">dịch vụ</span><span style=\"color: #0070C0;\">. Cuối cùng là cách để mua sản phẩm hoặc cách để nhận thông tin thêm về sản phẩm. </span>"
-        ]
-      },
-      {
-        "slide_index": 117,
-        "text": [
-          "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Với dạng bài nghe quảng cáo, thường sẽ có câu hỏi về nội dung/ chủ đề của bài quảng cáo (</span><em><span style=\"color: #FF0000;\">What is being advertised?/ What type of service is being advertised?</span></em><span style=\"color: #0070C0;\">) và </span><span style=\"color: #0070C0;\">đáp án thường xuất hiện ở nửa đầu bài nghe</span><span style=\"color: #0070C0;\">. </span>",
-          "• <span style=\"color: #0070C0;\"> Phần giữa bài nghe thường đề cập đến </span><span style=\"color: #FF0000;\">đặc tính sản phẩm</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">giá cả</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">ưu đãi</span><span style=\"color: #0070C0;\">, ... của sản phẩm hay dịch vụ được quảng cáo. </span>",
-          "• <span style=\"color: #0070C0;\"> Phần nửa cuối bài nói thường đề cập đến </span><span style=\"color: #FF0000;\">cách thức để đặt hàng</span><span style=\"color: #0070C0;\"> hoặc </span><span style=\"color: #FF0000;\">lấy thêm thông tin</span><span style=\"color: #0070C0;\">. </span>"
+          "<strong>CÂU MỞ ĐẦU &amp; VỊ TRÍ ĐÁP ÁN</strong>",
+          "• <strong>Câu hỏi thu hút sự chú ý thường gặp:</strong>",
+          "- <em>Are you looking for ...?</em>",
+          "- <em>Are you frustrated because ...?</em>",
+          "- <em>Looking for a great place to eat?</em>",
+          "• <strong>Vị trí thông tin trong bài nghe:</strong>",
+          "- <strong>Nửa đầu:</strong> nội dung / chủ đề (<em>What is being advertised?</em> / <em>What type of service is being advertised?</em>).",
+          "- <strong>Giữa bài:</strong> đặc tính sản phẩm, giá cả, ưu đãi...",
+          "- <strong>Nửa cuối:</strong> cách đặt hàng hoặc nhận thêm thông tin."
         ]
       }
     ],
@@ -1267,30 +1240,24 @@ window.part04Data = [
     "type": "topic",
     "theory": [
       {
-        "slide_index": 169,
-        "text": [
-          "<strong><span style=\"color: #9381C7;\">CHỦ ĐỀ 04: </span></strong>",
-          "<strong><span style=\"color: #FF0000;\">BUỔI PHÁT THANH TRÊN RADIO </span></strong>",
-          "<em><span style=\"color: #EC95AC;\">Good evening, this is YZ Time and </span></em><em><span style=\"color: #7030A0;\">I&#x27;m your host</span></em><em><span style=\"color: #EC95AC;\">, Peter. </span></em>"
-        ]
-      },
-      {
         "slide_index": 170,
         "text": [
           "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Những bài nghe về các buổi phát thanh trên radio thường sẽ đề cập đến những tin tức thời sự như:</span>",
-          "• <em><span style=\"color: #FF0000;\">Tình hình giao thông </span></em><em><span style=\"color: #0070C0;\">(thông báo sửa chữa đường, khu vực xảy ra tai nạn, chỉ dẫn đường, công trình đang thi công, ...)</span></em>",
-          "• <em><span style=\"color: #FF0000;\">Dự báo thời tiết </span></em><em><span style=\"color: #0070C0;\">(khi nào trời quang, khi nào tuyết rơi, khi nào có bão, ...)</span></em>",
-          "• <em><span style=\"color: #FF0000;\">Chương trình trò chuyện với khách mời</span></em><em><span style=\"color: #0070C0;\"> (giáo sư, bác sĩ, chuyên gia, ca sĩ, ...) </span></em>",
-          "• <span style=\"color: #0070C0;\"> Dạng bài nghe này thường </span><span style=\"color: #FF0000;\">bắt đầu bằng lời chào</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">giới thiệu phát thanh viên</span><span style=\"color: #0070C0;\">. Tiếp theo bài nghe sẽ </span><span style=\"color: #FF0000;\">đề cập đến lý do</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">chủ đề của buổi phát thanh</span><span style=\"color: #0070C0;\">. Cuối cùng là </span><span style=\"color: #FF0000;\">đưa ra lời khuyên </span><span style=\"color: #0070C0;\">hoặc </span><span style=\"color: #FF0000;\">yêu cầu đối với người nghe radio</span><span style=\"color: #0070C0;\">. </span>"
+          "• Thường đề cập đến các tin tức thời sự như:",
+          "- <strong>Tình hình giao thông:</strong> sửa chữa đường, tai nạn, chỉ dẫn đường, công trình đang thi công...",
+          "- <strong>Dự báo thời tiết:</strong> khi nào trời quang, tuyết rơi, có bão...",
+          "- <strong>Chương trình trò chuyện với khách mời:</strong> giáo sư, bác sĩ, chuyên gia, ca sĩ...",
+          "• Bố cục thường gặp: <strong>Lời chào &amp; giới thiệu phát thanh viên</strong> → <strong>Lý do / chủ đề chương trình</strong> → <strong>Lời khuyên hoặc yêu cầu</strong>.",
+          "💡 Câu mở đầu mẫu: <em>\"Good evening, this is YZ Time and I'm your host, Peter.\"</em>"
         ]
       },
       {
         "slide_index": 171,
         "text": [
-          "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <span style=\"color: #0070C0;\"> Với bài nghe về vấn đề thời sự, thường sẽ có câu hỏi về </span><span style=\"color: #FF0000;\">nội dung</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">chủ đề</span><span style=\"color: #0070C0;\">, </span><span style=\"color: #FF0000;\">lý do của chương trình</span><span style=\"color: #0070C0;\">, và </span><span style=\"color: #0070C0;\">đáp án thường xuất hiện ở nửa phần đầu của bài nói</span><span style=\"color: #0070C0;\">. Những câu hỏi liên quan đến lời khuyên và yêu cầu của chương trình thì cần chú ý nghe nửa đoạn sau bài nghe. </span>",
-          "• <span style=\"color: #0070C0;\"> Đối với câu hỏi về thông tin chi tiết, cần chú ý nghe các từ khoá trong câu hỏi, vì </span><span style=\"color: #0070C0;\">đáp án thường xuất hiện phía trước hoặc phía sau các từ khoá đó</span><span style=\"color: #0070C0;\">. </span>"
+          "<strong>VỊ TRÍ ĐÁP ÁN</strong>",
+          "• <strong>Nội dung, chủ đề, lý do chương trình:</strong> tập trung nghe <strong>nửa phần đầu</strong> bài nói.",
+          "• <strong>Lời khuyên và yêu cầu cho thính giả:</strong> tập trung nghe <strong>nửa phần sau</strong> bài nói.",
+          "💡 Với câu hỏi <strong>thông tin chi tiết</strong>, chú ý bám <strong>từ khóa trong câu hỏi</strong> — đáp án thường nằm ngay trước hoặc sau từ khóa đó."
         ]
       }
     ],
@@ -1622,66 +1589,51 @@ window.part04Data = [
     "type": "topic",
     "theory": [
       {
-        "slide_index": 216,
-        "text": [
-          "<strong><span style=\"color: #9381C7;\">CHỦ ĐỀ 05: </span></strong>",
-          "<strong><span style=\"color: #FF0000;\">BÀI DIỄN THUYẾT VÀ PHÁT BIỂU  </span></strong>",
-          "<em><span style=\"color: #7030A0;\">Good morning </span></em><em><span style=\"color: #EC95AC;\">and </span></em><em><span style=\"color: #7030A0;\">welcome to this orientation  session  </span></em><em><span style=\"color: #EC95AC;\">for new employees. </span></em>"
-        ]
-      },
-      {
         "slide_index": 217,
         "text": [
           "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <strong><span style=\"color: #0070C0;\">Nội dung của các bài nghe chủ đề này thường liên quan đến những vấn đề nhu</span></strong><span style=\"color: #0070C0;\">̛: </span>",
-          "• <em><span style=\"color: #0070C0;\">Trao giải thưởng để ghi nhận sự đóng góp của nhân viên đối với công ty</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Đề bạt nhân viên</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Giới thiệu nhân viên mới </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Hội thảo về công việc </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Thay đổi chiến lược kinh doanh</span></em>",
-          "• <span style=\"color: #0070C0;\">Bài diễn thuyết và phát biểu thường bắt đầu với một lời chào (</span><span style=\"color: #FF0000;\">Good morning and welcome to ...</span><span style=\"color: #0070C0;\">). Tiếp theo người nói sẽ </span><span style=\"color: #FF0000;\">giới thiệu về bản thân </span><span style=\"color: #0070C0;\">và </span><span style=\"color: #FF0000;\">mục đích chính của bài diễn thuyết/ phát biểu</span><span style=\"color: #0070C0;\">. Cuối cùng người nói sẽ </span><span style=\"color: #FF0000;\">đưa ra những yêu cầu </span><span style=\"color: #0070C0;\">cần làm cho người nghe. </span>"
+          "• Nội dung thường liên quan đến:",
+          "- Trao giải thưởng ghi nhận đóng góp của nhân viên",
+          "- Đề bạt nhân viên",
+          "- Giới thiệu nhân viên mới",
+          "- Hội thảo về công việc",
+          "- Thay đổi chiến lược kinh doanh",
+          "• Bố cục thường gặp: <strong>Lời chào</strong> → <strong>Giới thiệu bản thân &amp; mục đích bài nói</strong> → <strong>Yêu cầu dành cho người nghe</strong>.",
+          "💡 Câu mở đầu mẫu: <em>\"Good morning and welcome to this orientation session for new employees.\"</em>"
         ]
       },
       {
         "slide_index": 218,
         "text": [
-          "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <strong><span style=\"color: #0070C0;\">Dạng bài nghe này thường có các câu hỏi về danh tính của người nói và người nghe</span></strong><span style=\"color: #0070C0;\">. </span>",
-          "• <em><span style=\"color: #0070C0;\">Who most likely is the speaker?</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Who are the listeners? </span></em>",
-          "• <strong><span style=\"color: #0070C0;\">Ngoài ra, còn có các câu hỏi về mục đích của bài nói.</span></strong>",
-          "• <em><span style=\"color: #0070C0;\">What is the purpose of ...? </span></em>",
-          "<span style=\"color: #FF0000;\">👉🏻 Câu trả lời thường xuất hiện ở nửa đầu bài nói. </span>",
-          "• <strong><span style=\"color: #0070C0;\">Các câu hỏi về chuyện gì sẽ xảy ra tiếp theo cũng thường xuyên xuất hiện trong chủ đề nói này</span></strong><span style=\"color: #0070C0;\">. </span>",
-          "• <em><span style=\"color: #0070C0;\">What will the speaker do next? </span></em>",
-          "<span style=\"color: #FF0000;\">👉🏻 Câu trả lời thường xuất hiện ở cuối bài nói. </span>"
+          "<strong>CÁC DẠNG CÂU HỎI &amp; VỊ TRÍ ĐÁP ÁN</strong>",
+          "• <strong>Danh tính người nói / người nghe &amp; mục đích bài nói:</strong>",
+          "- <em>Who most likely is the speaker?</em>",
+          "- <em>Who are the listeners?</em>",
+          "- <em>What is the purpose of ...?</em>",
+          "💡 Câu trả lời thường xuất hiện ở <strong>nửa đầu bài nói</strong>.",
+          "• <strong>Hành động tiếp theo:</strong> <em>\"What will the speaker do next?\"</em>",
+          "💡 Câu trả lời thường xuất hiện ở <strong>cuối bài nói</strong>."
         ]
       },
       {
         "slide_index": 219,
         "text": [
           "<strong>CÁC CỤM TỪ THƯỜNG GẶP</strong>",
-          "• <strong><span style=\"color: #FF0000;\">Welcome to ... </span></strong>",
-          "• <em><span style=\"color: #0070C0;\">Welcome abroad! </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Good evening, everybody. Welcome to the show! </span></em>",
-          "• <strong><span style=\"color: #FF0000;\">I&#x27;ll show you how to + Vo </span></strong>",
-          "• <em><span style=\"color: #0070C0;\">I&#x27;ll show you how to operate the machine properly. </span></em>",
-          "• <em><span style=\"color: #0070C0;\">I’ll show you how to learn English easily and effectively just with your fingertips. </span></em>",
-          "• <strong><span style=\"color: #FF0000;\">Before we get started</span></strong><em><span style=\"color: #FF0000;\">, </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Before we get started, I have something to tell everyone. </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Before we get started, I wanted to introduce everyone to a new member of our team. </span></em>"
-        ]
-      },
-      {
-        "slide_index": 220,
-        "text": [
-          "<strong>CÁC CỤM TỪ THƯỜNG GẶP</strong>",
-          "• <strong><span style=\"color: #FF0000;\"> Thanks again for …</span></strong>",
-          "• <em><span style=\"color: #0070C0;\">Thanks again for your help. </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Thanks again for your generous contribution. </span></em>",
-          "• <strong><span style=\"color: #FF0000;\"> Let me know if …</span></strong>",
-          "• <em><span style=\"color: #0070C0;\">Please let me know if you have any questions.</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Let me know if you are interested to take part in. </span></em>"
+          "• <strong style=\"color: var(--accent-ink);\">Welcome to ...</strong>",
+          "- <em>Welcome aboard!</em>",
+          "- <em>Good evening, everybody. Welcome to the show!</em>",
+          "• <strong style=\"color: var(--accent-ink);\">I'll show you how to + Vo</strong>",
+          "- <em>I'll show you how to operate the machine properly.</em>",
+          "- <em>I'll show you how to learn English easily and effectively just with your fingertips.</em>",
+          "• <strong style=\"color: var(--accent-ink);\">Before we get started, ...</strong>",
+          "- <em>Before we get started, I have something to tell everyone.</em>",
+          "- <em>Before we get started, I wanted to introduce everyone to a new member of our team.</em>",
+          "• <strong style=\"color: var(--accent-ink);\">Thanks again for ...</strong>",
+          "- <em>Thanks again for your help.</em>",
+          "- <em>Thanks again for your generous contribution.</em>",
+          "• <strong style=\"color: var(--accent-ink);\">Let me know if ...</strong>",
+          "- <em>Please let me know if you have any questions.</em>",
+          "- <em>Let me know if you are interested in taking part.</em>"
         ]
       }
     ],
@@ -2058,29 +2010,26 @@ window.part04Data = [
     "type": "topic",
     "theory": [
       {
-        "slide_index": 272,
-        "text": [
-          "<strong><span style=\"color: #9381C7;\">CHỦ ĐỀ 06: </span></strong>",
-          "<strong><span style=\"color: #FF0000;\">TRÍCH NỘI DUNG </span></strong>",
-          "<strong><span style=\"color: #FF0000;\">TỪ MỘT CUỘC HỌP </span></strong>",
-          "<em><span style=\"color: #7030A0;\">Good morning</span></em><em><span style=\"color: #EC95AC;\">. </span></em><em><span style=\"color: #7030A0;\">Thanks for coming to the meeting</span></em><em><span style=\"color: #EC95AC;\">  this  morning. </span></em>"
-        ]
-      },
-      {
         "slide_index": 273,
         "text": [
           "<strong>NỘI DUNG TỔNG QUÁT</strong>",
-          "• <strong><span style=\"color: #0070C0;\">Bài nghe trích từ một cuộc họp thường có nội dung rất đa dạng trong các cuộc họp. Chúng thường liên quan đến các vấn đề như: </span></strong>",
-          "• <em><span style=\"color: #0070C0;\">Ghi nhận sự đóng góp của một nhân viên đối với công ty</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Giải thích một chính sách</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Hội thảo về công việc</span></em>",
-          "• <em><span style=\"color: #0070C0;\">Thay đổi chiến lược kinh doanh, một sự kiện công ty </span></em>",
-          "• <strong><span style=\"color: #0070C0;\">Các bài nghe về nội dung cuộc họp thường bắt đầu bằng những câu như:</span></strong>",
-          "• <em><span style=\"color: #0070C0;\">Good morning, I called this meeting for ... </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Before we begin today's meeting, ... </span></em>",
-          "• <em><span style=\"color: #0070C0;\">Thank you all for coming to our meeting. </span></em>",
-          "• <em><span style=\"color: #0070C0;\">To conclude our meeting, ... </span></em>",
-          "• <span style=\"color: #0070C0;\">Sau đó, bài nghe thường đề cập đến mục đích, chủ đề, nguyên nhân của cuộc họp và chi tiết cuộc họp. Cuối bài nghe người nói thường yêu cầu người nghe làm một việc gì đó. </span>"
+          "• Nội dung cuộc họp rất đa dạng, thường xoay quanh:",
+          "- Ghi nhận đóng góp của một nhân viên đối với công ty",
+          "- Giải thích một chính sách",
+          "- Hội thảo về công việc",
+          "- Thay đổi chiến lược kinh doanh hoặc một sự kiện công ty",
+          "• Bố cục thường gặp: <strong>Lời chào mở đầu cuộc họp</strong> → <strong>Mục đích, chủ đề &amp; chi tiết</strong> → <strong>Yêu cầu việc cần làm</strong>.",
+          "💡 Câu mở đầu mẫu: <em>\"Good morning. Thanks for coming to the meeting this morning.\"</em>"
+        ]
+      },
+      {
+        "slide_index": 274,
+        "text": [
+          "<strong>CÁC CỤM TỪ THƯỜNG GẶP</strong>",
+          "• <strong style=\"color: var(--accent-ink);\">Good morning, I called this meeting for ...</strong>",
+          "• <strong style=\"color: var(--accent-ink);\">Before we begin today's meeting, ...</strong>",
+          "• <strong style=\"color: var(--accent-ink);\">Thank you all for coming to our meeting.</strong>",
+          "• <strong style=\"color: var(--accent-ink);\">To conclude our meeting, ...</strong>"
         ]
       }
     ],
