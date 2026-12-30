@@ -5389,8 +5389,8 @@
             "choices": {
               "A": "Some wooden planter boxes have been set next to each other.",
               "B": "Some wood logs have been piled in a corner.",
-              "C": "The outside walls of a house are made of bricks. ( D) Some windows are being installed.",
-              "D": "Một số cửa sổ đang được cài đặt."
+              "C": "The outside walls of a house are made of bricks.",
+              "D": "Some windows are being installed."
             },
             "answer": "A",
             "vocabulary": [
@@ -5431,7 +5431,8 @@
             "vietnamese_choices": {
               "A": "Một số hộp trồng cây bằng gỗ đã được đặt cạnh nhau.",
               "B": "Một số khúc gỗ đã được chất thành đống ở một góc.",
-              "C": "Các bức tường bên ngoài của một ngôi nhà được làm bằng gạch."
+              "C": "Những bức tường bên ngoài của ngôi nhà được làm bằng gạch.",
+              "D": "Một số cửa sổ đang được lắp đặt."
             }
           }
         ]
@@ -6848,8 +6849,8 @@
             "choices": {
               "C": "Some floor tiles are being installed.",
               "D": "Some dinner plates have been placed in a sink.",
-              "A": "Một số thức ăn đã được bày trên đĩa.",
-              "B": "Một số ghế được xếp sát tường."
+              "A": "Some food has been laid out on platters.",
+              "B": "Some chairs are lined up against the wall."
             },
             "answer": "A",
             "vocabulary": [
@@ -6913,7 +6914,9 @@
             "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong><br><br><b>Transcript:</b><br>(A) Một số thức ăn đã được bày trên đĩa.<br>(B) Một số ghế được xếp sát tường.<br>(C) Some floor tiles are being installed.<br><i>(C) Một số gạch lát sàn đang được lắp đặt.</i><br>(D) Some dinner plates have been placed in a sink.<br><i>(D) Một số đĩa ăn tối đã được đặt vào bồn rửa.</i><br>",
             "vietnamese_choices": {
               "C": "Một số gạch lát sàn đang được lắp đặt.",
-              "D": "Một số đĩa ăn tối đã được đặt vào bồn rửa."
+              "D": "Một số đĩa ăn tối đã được đặt vào bồn rửa.",
+              "A": "Một số thức ăn đã được bày trên đĩa lớn.",
+              "B": "Một số chiếc ghế được xếp sát tường."
             }
           }
         ]
