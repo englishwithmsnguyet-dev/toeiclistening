@@ -10623,28 +10623,55 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         const svResults = dictationResultsStore[svStateKey];
 
-        function splitP1SubjectVerb(rawSentence) {
+        function buildP1Blanks(rawSentence) {
             const s = (rawSentence || "").replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, " ").trim();
             if (!s) return null;
-            // "There's a ..." -> single combined S+V blank
-            let mt = s.match(/^(There's)\b(.*)$/i);
-            if (mt) {
-                return { subj: mt[1].trim(), verb: "", rest: mt[2] || "", combined: true };
-            }
-            // Contracted be/have on subject: "She's cleaning...", "They're wiping...", "A woman's carrying..."
-            let m = s.match(/^(.+?)('s|'re)\s+(being\s+[a-z]+|been\s+[a-z]+|[a-z]+ing|[a-z]+ed|seated|parked|lined|hung|laid|set|built|arranged|displayed|stacked|mounted|placed|located|open|closed|empty|full|available|on|in|at|by|near|next|under|above|behind|against|across|between)\b(.*)$/i);
+            // Case 1: "There is / There's / There are <noun phrase> <prep/participle...>"
+            let m = s.match(/^(There(?:\s+is|\s+are|'s))\s+((?:a|an|some|several|many|no|two|three)?\s*[a-z]+(?:\s+[a-z]+){0,2}?)\s+((?:on|in|at|by|near|next|under|underneath|above|behind|against|across|between|beside|along|around|inside|outside|through|over|from|to|with|into|hanging|sitting|standing|lying|waiting|parked|lined|placed|growing|burning|flowing|floating|walking|talking)\b.*)$/i);
             if (m) {
-                return { subj: m[1].trim() + m[2], verb: m[3].trim(), rest: m[4] || "", combined: false };
+                return [
+                    { type: "text", value: m[1] },
+                    { type: "blank", answer: m[2].trim() },
+                    { type: "text", value: m[3] },
+                ];
             }
-            // Standard auxiliary verb phrase
-            m = s.match(/^(.+?)\s+((?:is|are|was|were|has|have)(?:\s+not)?(?:\s+being|\s+been)?(?:\s+[a-z]+(?:ing|ed|en)|\s+(?:set|laid|hung|built|put|shut|read|sold|worn|held|drawn|shown|grown|cut|hit|run|left|made|done|kept|paid|sent|spent|spread|stuck|swept|taught|torn|won|seated|parked|lined|arranged|displayed|stacked|mounted|placed|located))?)\b(.*)$/i);
+            // Case 2: Contracted subject + 's/'re (+ being/been) + MAIN verb
+            m = s.match(/^(.+?)('s|'re)\s+((?:being|been)\s+)?([a-z]+(?:ing|ed|en)|set|laid|hung|built|put|shut|read|sold|worn|held|drawn|shown|grown|cut|hit|run|left|made|done|kept|paid|sent|spent|spread|stuck|swept|taught|torn|won|seated|parked|lined|arranged|displayed|stacked|mounted|placed|located)\b(.*)$/i);
+            if (m) {
+                const aux = m[2] + (m[3] ? " " + m[3].trim() : "");
+                return [
+                    { type: "blank", answer: m[1].trim() },
+                    { type: "text", value: aux, glueLeft: true },
+                    { type: "blank", answer: m[4].trim() },
+                    { type: "text", value: m[5] || "", glueLeft: /^[.,?!;:]/.test(m[5] || "") },
+                ];
+            }
+            // Case 3: Standard Subject + (is/are/was/were/has/have [not] [being/been]) + MAIN verb
+            m = s.match(/^(.+?)\s+((?:is|are|was|were|has|have)(?:\s+not)?(?:\s+being|\s+been)?)\s+([a-z]+(?:ing|ed|en)|set|laid|hung|built|put|shut|read|sold|worn|held|drawn|shown|grown|cut|hit|run|left|made|done|kept|paid|sent|spent|spread|stuck|swept|taught|torn|won|seated|parked|lined|arranged|displayed|stacked|mounted|placed|located)\b(.*)$/i);
             if (m && m[1].trim().split(/\s+/).length <= 7) {
-                return { subj: m[1].trim(), verb: m[2].trim(), rest: m[3] || "", combined: false };
+                return [
+                    { type: "blank", answer: m[1].trim() },
+                    { type: "text", value: m[2].trim() },
+                    { type: "blank", answer: m[3].trim() },
+                    { type: "text", value: m[4] || "", glueLeft: /^[.,?!;:]/.test(m[4] || "") },
+                ];
             }
-            // Fallback simple verb
-            m = s.match(/^((?:The|A|An|Some|Several|Many|Both|Two|Three|People|Workers|Passengers|Customers|They|He|She|It|There)(?:\s+[a-z]+){0,3})\s+([a-z]+)\b(.*)$/i);
+            // Case 4: Pure copula (e.g. "Her reflection is in the mirror.") -> keep "is", blank Subject
+            m = s.match(/^(.+?)\s+(is|are|was|were)\s+(.+)$/i);
+            if (m && m[1].trim().split(/\s+/).length <= 6) {
+                return [
+                    { type: "blank", answer: m[1].trim() },
+                    { type: "text", value: m[2] + " " + m[3] },
+                ];
+            }
+            // Case 5: Simple verb without auxiliary
+            m = s.match(/^((?:The|A|An|Some|Several|Many|Both|Two|Three|People|Workers|Passengers|Customers|They|He|She|It)(?:\s+[a-z]+){0,3})\s+([a-z]+)\b(.*)$/i);
             if (m) {
-                return { subj: m[1].trim(), verb: m[2].trim(), rest: m[3] || "", combined: false };
+                return [
+                    { type: "blank", answer: m[1].trim() },
+                    { type: "blank", answer: m[2].trim() },
+                    { type: "text", value: m[3] || "", glueLeft: /^[.,?!;:]/.test(m[3] || "") },
+                ];
             }
             return null;
         }
@@ -10653,14 +10680,6 @@ document.addEventListener("DOMContentLoaded", () => {
             return (str || "")
                 .toLowerCase()
                 .replace(/[\u2018\u2019]/g, "'")
-                .replace(/\bthere's\b/g, "there is")
-                .replace(/\bshe's\b/g, "she is")
-                .replace(/\bhe's\b/g, "he is")
-                .replace(/\bit's\b/g, "it is")
-                .replace(/\bthey're\b/g, "they are")
-                .replace(/\bwe're\b/g, "we are")
-                .replace(/\byou're\b/g, "you are")
-                .replace(/\b(\w+)'s\b/g, "$1 is")
                 .replace(/[^a-z0-9\s]/g, " ")
                 .replace(/\s+/g, " ")
                 .trim();
@@ -10901,26 +10920,26 @@ document.addEventListener("DOMContentLoaded", () => {
                 const svRes = svResults[currentIndex];
                 const svCompletedCount = Object.values(svResults).filter(r => r && (r.checked || r.skipped)).length;
                 const svCorrectCount = Object.values(svResults).filter(r => r && r.allCorrect).length;
-                const svParts = splitP1SubjectVerb(cleanDisplaySentence);
+                const svSegs = buildP1Blanks(cleanDisplaySentence);
                 const svChecked = svRes && (svRes.checked || svRes.skipped);
                 const escAttr = (v) => String(v || "").replace(/"/g, "&quot;");
-                const sInputW = svParts ? Math.max(105, Math.min(260, svParts.subj.length * 10 + 28)) : 140;
-                const vInputW = (svParts && !svParts.combined) ? Math.max(95, Math.min(240, svParts.verb.length * 10 + 28)) : 120;
-                const sStateCls = svRes && svRes.checked ? (svRes.sOk ? 'is-ok' : 'is-bad') : '';
-                const vStateCls = svRes && svRes.checked ? (svRes.vOk ? 'is-ok' : 'is-bad') : '';
-
-                const sCleanW = svParts ? Math.max(96, Math.min(250, svParts.subj.length * 11 + 18)) : 120;
-                const vCleanW = (svParts && !svParts.combined) ? Math.max(88, Math.min(230, svParts.verb.length * 11 + 18)) : 110;
-                const svSentenceHtml = svParts ? (
-                    svParts.combined ? `
-                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sCleanW}px;" aria-label="Chỗ trống 1" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
-                        <span class="dict-sv-rest">${svParts.rest}</span>
-                    ` : `
-                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sCleanW}px;" aria-label="Chỗ trống 1" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
-                        <input type="text" id="sv-input-v" class="dict-sv-input ${vStateCls}" style="width: ${vCleanW}px;" aria-label="Chỗ trống 2" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userV) : ''}">
-                        <span class="dict-sv-rest">${svParts.rest}</span>
-                    `
-                ) : `<span class="dict-sv-rest">${cleanDisplaySentence}</span>`;
+                let bi = 0;
+                const svSentenceHtml = svSegs ? svSegs.map((seg) => {
+                    if (seg.type === "blank") {
+                        const myIdx = bi++;
+                        const stCls = svRes && svRes.checked ? (svRes.okArr && svRes.okArr[myIdx] ? 'is-ok' : 'is-bad') : '';
+                        const w = Math.max(84, Math.min(250, seg.answer.length * 12 + 18));
+                        const val = svRes && svRes.vals ? escAttr(svRes.vals[myIdx]) : '';
+                        return `<input type="text" class="dict-sv-input ${stCls}" data-blank-idx="${myIdx}" style="width: ${w}px;" aria-label="Chỗ trống ${myIdx + 1}" autocomplete="off" spellcheck="false" value="${val}">`;
+                    }
+                    if (!seg.value) return "";
+                    return `<span class="dict-sv-rest${seg.glueLeft ? ' glue-left' : ''}">${seg.value}</span>`;
+                }).join("") : `<span class="dict-sv-rest">${cleanDisplaySentence}</span>`;
+                const svAnswerHtml = svSegs ? svSegs.map((seg) => {
+                    if (seg.type === "blank") return `<mark class="dict-sv-mark">${seg.answer}</mark>`;
+                    if (!seg.value) return "";
+                    return `${seg.glueLeft ? '' : ' '}${seg.value}`;
+                }).join("").trim() : cleanDisplaySentence;
 
                 contentHtml = `
                     <div class="dictation-card">
@@ -10995,7 +11014,7 @@ document.addEventListener("DOMContentLoaded", () => {
                                     <div style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.04em;">Đáp án</div>
                                     <div class="dict-correct-sentence">
                                         <button class="dict-inline-audio-btn" id="dict-result-audio-btn" title="Nghe câu này">🔊</button>
-                                        <span>${svParts ? (svParts.combined ? `<mark class="dict-sv-mark">${svParts.subj}</mark>${svParts.rest}` : `<mark class="dict-sv-mark">${svParts.subj}</mark> <mark class="dict-sv-mark">${svParts.verb}</mark>${svParts.rest}`) : cleanDisplaySentence}</span>
+                                        <span>${svAnswerHtml}</span>
                                     </div>
                                 </div>
                                 ${currentItem.vi ? `
@@ -11271,8 +11290,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     });
                 }
             } else if (activeSubTab === 'sv' && isP1SV) {
-                const sInput = container.querySelector("#sv-input-s");
-                const vInput = container.querySelector("#sv-input-v");
+                const inputs = Array.from(container.querySelectorAll(".dict-sv-input"));
                 const svCheckBtn = container.querySelector("#sv-check-btn");
                 const svSkipBtn = container.querySelector("#sv-skip-btn");
                 const svNextQBtn = container.querySelector("#sv-next-q-btn");
@@ -11285,26 +11303,19 @@ document.addEventListener("DOMContentLoaded", () => {
                 const speedSelect = container.querySelector("#dict-speed-select");
                 const scrubber = container.querySelector("#dict-scrubber");
                 const resultAudioBtn = container.querySelector("#dict-result-audio-btn");
-                const svParts = splitP1SubjectVerb(cleanSentenceForSpeech(items[currentIndex].sentence));
+                const svSegs = buildP1Blanks(cleanSentenceForSpeech(items[currentIndex].sentence));
+                const svBlanks = svSegs ? svSegs.filter(x => x.type === "blank") : [];
 
                 const doSvCheck = () => {
-                    if (!svParts) return;
-                    const userS = sInput ? sInput.value.trim() : "";
-                    const userV = vInput ? vInput.value.trim() : "";
-                    if (!userS && !userV) {
-                        if (sInput) sInput.focus();
+                    if (!svBlanks.length) return;
+                    const vals = inputs.map(inp => inp.value.trim());
+                    if (vals.every(v => !v)) {
+                        if (inputs[0]) inputs[0].focus();
                         return;
                     }
-                    let sOk = false, vOk = false;
-                    if (svParts.combined) {
-                        sOk = normSV(userS) === normSV(svParts.subj);
-                        vOk = true;
-                    } else {
-                        const pairOk = normSV(userS + " " + userV) === normSV(svParts.subj + " " + svParts.verb);
-                        sOk = pairOk || (normSV(userS) === normSV(svParts.subj));
-                        vOk = pairOk || (normSV(userV) === normSV(svParts.verb));
-                    }
-                    svResults[currentIndex] = { checked: true, skipped: false, userS, userV, sOk, vOk, allCorrect: sOk && vOk };
+                    const okArr = svBlanks.map((b, i) => normSV(vals[i]) === normSV(b.answer));
+                    const allCorrect = okArr.every(Boolean);
+                    svResults[currentIndex] = { checked: true, skipped: false, vals, okArr, allCorrect };
                     render();
                 };
                 const doSvNext = () => {
@@ -11332,7 +11343,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
                 if (svCheckBtn) svCheckBtn.addEventListener("click", doSvCheck);
                 if (svSkipBtn) svSkipBtn.addEventListener("click", () => {
-                    svResults[currentIndex] = { checked: false, skipped: true, userS: sInput ? sInput.value : "", userV: vInput ? vInput.value : "", sOk: false, vOk: false, allCorrect: false };
+                    svResults[currentIndex] = { checked: false, skipped: true, vals: inputs.map(x => x.value), okArr: [], allCorrect: false };
                     render();
                 });
                 if (svNextQBtn) svNextQBtn.addEventListener("click", doSvNext);
@@ -11352,10 +11363,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
 
                 const currSv = svResults[currentIndex];
-                if (sInput && (!currSv || (!currSv.checked && !currSv.skipped))) sInput.focus();
+                if (inputs[0] && (!currSv || (!currSv.checked && !currSv.skipped))) inputs[0].focus();
 
-                [sInput, vInput].forEach((inp) => {
-                    if (!inp) return;
+                inputs.forEach((inp, idx) => {
                     inp.addEventListener("keydown", (e) => {
                         if (e.key === "r" && e.altKey) {
                             e.preventDefault();
@@ -11367,8 +11377,8 @@ document.addEventListener("DOMContentLoaded", () => {
                             const res = svResults[currentIndex];
                             if (res && (res.checked || res.skipped)) {
                                 doSvNext();
-                            } else if (inp === sInput && vInput) {
-                                vInput.focus();
+                            } else if (idx < inputs.length - 1) {
+                                inputs[idx + 1].focus();
                             } else {
                                 doSvCheck();
                             }
