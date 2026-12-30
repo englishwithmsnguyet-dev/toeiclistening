@@ -10623,55 +10623,28 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         const svResults = dictationResultsStore[svStateKey];
 
-        function buildP1Blanks(rawSentence) {
+        function splitP1SubjectVerb(rawSentence) {
             const s = (rawSentence || "").replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, " ").trim();
             if (!s) return null;
-            // Case 1: "There is / There's / There are <noun phrase> <prep/participle...>"
-            let m = s.match(/^(There(?:\s+is|\s+are|'s))\s+((?:a|an|some|several|many|no|two|three)?\s*[a-z]+(?:\s+[a-z]+){0,2}?)\s+((?:on|in|at|by|near|next|under|underneath|above|behind|against|across|between|beside|along|around|inside|outside|through|over|from|to|with|into|hanging|sitting|standing|lying|waiting|parked|lined|placed|growing|burning|flowing|floating|walking|talking)\b.*)$/i);
-            if (m) {
-                return [
-                    { type: "text", value: m[1] },
-                    { type: "blank", answer: m[2].trim() },
-                    { type: "text", value: m[3] },
-                ];
+            // "There's a ..." -> single combined S+V blank
+            let mt = s.match(/^(There's)\b(.*)$/i);
+            if (mt) {
+                return { subj: mt[1].trim(), verb: "", rest: mt[2] || "", combined: true };
             }
-            // Case 2: Contracted subject + 's/'re (+ being/been) + MAIN verb
-            m = s.match(/^(.+?)('s|'re)\s+((?:being|been)\s+)?([a-z]+(?:ing|ed|en)|set|laid|hung|built|put|shut|read|sold|worn|held|drawn|shown|grown|cut|hit|run|left|made|done|kept|paid|sent|spent|spread|stuck|swept|taught|torn|won|seated|parked|lined|arranged|displayed|stacked|mounted|placed|located)\b(.*)$/i);
+            // Contracted be/have on subject: "She's cleaning...", "They're wiping...", "A woman's carrying..."
+            let m = s.match(/^(.+?)('s|'re)\s+(being\s+[a-z]+|been\s+[a-z]+|[a-z]+ing|[a-z]+ed|seated|parked|lined|hung|laid|set|built|arranged|displayed|stacked|mounted|placed|located|open|closed|empty|full|available|on|in|at|by|near|next|under|above|behind|against|across|between)\b(.*)$/i);
             if (m) {
-                const aux = m[2] + (m[3] ? " " + m[3].trim() : "");
-                return [
-                    { type: "blank", answer: m[1].trim() },
-                    { type: "text", value: aux, glueLeft: true },
-                    { type: "blank", answer: m[4].trim() },
-                    { type: "text", value: m[5] || "", glueLeft: /^[.,?!;:]/.test(m[5] || "") },
-                ];
+                return { subj: m[1].trim() + m[2], verb: m[3].trim(), rest: m[4] || "", combined: false };
             }
-            // Case 3: Standard Subject + (is/are/was/were/has/have [not] [being/been]) + MAIN verb
-            m = s.match(/^(.+?)\s+((?:is|are|was|were|has|have)(?:\s+not)?(?:\s+being|\s+been)?)\s+([a-z]+(?:ing|ed|en)|set|laid|hung|built|put|shut|read|sold|worn|held|drawn|shown|grown|cut|hit|run|left|made|done|kept|paid|sent|spent|spread|stuck|swept|taught|torn|won|seated|parked|lined|arranged|displayed|stacked|mounted|placed|located)\b(.*)$/i);
+            // Standard auxiliary verb phrase
+            m = s.match(/^(.+?)\s+((?:is|are|was|were|has|have)(?:\s+not)?(?:\s+being|\s+been)?(?:\s+[a-z]+(?:ing|ed|en)|\s+(?:set|laid|hung|built|put|shut|read|sold|worn|held|drawn|shown|grown|cut|hit|run|left|made|done|kept|paid|sent|spent|spread|stuck|swept|taught|torn|won|seated|parked|lined|arranged|displayed|stacked|mounted|placed|located))?)\b(.*)$/i);
             if (m && m[1].trim().split(/\s+/).length <= 7) {
-                return [
-                    { type: "blank", answer: m[1].trim() },
-                    { type: "text", value: m[2].trim() },
-                    { type: "blank", answer: m[3].trim() },
-                    { type: "text", value: m[4] || "", glueLeft: /^[.,?!;:]/.test(m[4] || "") },
-                ];
+                return { subj: m[1].trim(), verb: m[2].trim(), rest: m[3] || "", combined: false };
             }
-            // Case 4: Pure copula (e.g. "Her reflection is in the mirror.") -> keep "is", blank Subject
-            m = s.match(/^(.+?)\s+(is|are|was|were)\s+(.+)$/i);
-            if (m && m[1].trim().split(/\s+/).length <= 6) {
-                return [
-                    { type: "blank", answer: m[1].trim() },
-                    { type: "text", value: m[2] + " " + m[3] },
-                ];
-            }
-            // Case 5: Simple verb without auxiliary
-            m = s.match(/^((?:The|A|An|Some|Several|Many|Both|Two|Three|People|Workers|Passengers|Customers|They|He|She|It)(?:\s+[a-z]+){0,3})\s+([a-z]+)\b(.*)$/i);
+            // Fallback simple verb
+            m = s.match(/^((?:The|A|An|Some|Several|Many|Both|Two|Three|People|Workers|Passengers|Customers|They|He|She|It|There)(?:\s+[a-z]+){0,3})\s+([a-z]+)\b(.*)$/i);
             if (m) {
-                return [
-                    { type: "blank", answer: m[1].trim() },
-                    { type: "blank", answer: m[2].trim() },
-                    { type: "text", value: m[3] || "", glueLeft: /^[.,?!;:]/.test(m[3] || "") },
-                ];
+                return { subj: m[1].trim(), verb: m[2].trim(), rest: m[3] || "", combined: false };
             }
             return null;
         }
@@ -10680,6 +10653,14 @@ document.addEventListener("DOMContentLoaded", () => {
             return (str || "")
                 .toLowerCase()
                 .replace(/[\u2018\u2019]/g, "'")
+                .replace(/\bthere's\b/g, "there is")
+                .replace(/\bshe's\b/g, "she is")
+                .replace(/\bhe's\b/g, "he is")
+                .replace(/\bit's\b/g, "it is")
+                .replace(/\bthey're\b/g, "they are")
+                .replace(/\bwe're\b/g, "we are")
+                .replace(/\byou're\b/g, "you are")
+                .replace(/\b(\w+)'s\b/g, "$1 is")
                 .replace(/[^a-z0-9\s]/g, " ")
                 .replace(/\s+/g, " ")
                 .trim();
@@ -10917,7 +10898,381 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
                 `;
             } else if (activeSubTab === 'sv' && isP1SV) {
-                const inputs = Array.from(container.querySelectorAll(".dict-sv-input"));
+                const svRes = svResults[currentIndex];
+                const svCompletedCount = Object.values(svResults).filter(r => r && (r.checked || r.skipped)).length;
+                const svCorrectCount = Object.values(svResults).filter(r => r && r.allCorrect).length;
+                const svParts = splitP1SubjectVerb(cleanDisplaySentence);
+                const svChecked = svRes && (svRes.checked || svRes.skipped);
+                const escAttr = (v) => String(v || "").replace(/"/g, "&quot;");
+                const sInputW = svParts ? Math.max(105, Math.min(260, svParts.subj.length * 10 + 28)) : 140;
+                const vInputW = (svParts && !svParts.combined) ? Math.max(95, Math.min(240, svParts.verb.length * 10 + 28)) : 120;
+                const sStateCls = svRes && svRes.checked ? (svRes.sOk ? 'is-ok' : 'is-bad') : '';
+                const vStateCls = svRes && svRes.checked ? (svRes.vOk ? 'is-ok' : 'is-bad') : '';
+
+                const sCleanW = svParts ? Math.max(96, Math.min(250, svParts.subj.length * 11 + 18)) : 120;
+                const vCleanW = (svParts && !svParts.combined) ? Math.max(88, Math.min(230, svParts.verb.length * 11 + 18)) : 110;
+                const svSentenceHtml = svParts ? (
+                    svParts.combined ? `
+                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sCleanW}px;" aria-label="Chỗ trống 1" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
+                        <span class="dict-sv-rest">${svParts.rest}</span>
+                    ` : `
+                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sCleanW}px;" aria-label="Chỗ trống 1" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
+                        <input type="text" id="sv-input-v" class="dict-sv-input ${vStateCls}" style="width: ${vCleanW}px;" aria-label="Chỗ trống 2" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userV) : ''}">
+                        <span class="dict-sv-rest">${svParts.rest}</span>
+                    `
+                ) : `<span class="dict-sv-rest">${cleanDisplaySentence}</span>`;
+
+                contentHtml = `
+                    <div class="dictation-card">
+                        <div class="dictation-card-header">
+                            <div class="dictation-nav-controls">
+                                <button class="dictation-arrow-btn" id="sv-prev-btn" title="Câu trước" ${currentIndex === 0 ? 'disabled' : ''}>
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m15 18-6-6 6-6"/></svg>
+                                </button>
+                                <span class="dictation-counter-text">
+                                    <select id="sv-select-idx" class="dictation-select-dropdown">
+                                        ${items.map((it, i) => `<option value="${i}" ${i === currentIndex ? 'selected' : ''}>Câu ${i + 1}${it.source ? ' (' + it.source + ')' : ''}</option>`).join('')}
+                                    </select>
+                                    / ${items.length}
+                                </span>
+                                <button class="dictation-arrow-btn" id="sv-next-btn" title="Câu tiếp theo" ${currentIndex === items.length - 1 ? 'disabled' : ''}>
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                                </button>
+                            </div>
+                            <div class="dictation-header-right">
+                                <span class="dictation-badge-progress">${svCompletedCount}/${items.length} đã làm &bull; ${svCorrectCount} đúng</span>
+                            </div>
+                        </div>
+
+                        <div class="dictation-audio-player">
+                            <button class="dict-play-btn" id="dict-audio-play" title="Phát / Tạm dừng (Alt+R)">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                            </button>
+                            <span id="dict-time-display" class="dict-time-display">0:00 / 0:00</span>
+                            <input type="range" id="dict-scrubber" class="dict-scrubber" min="0" max="100" value="0" step="0.1">
+                            <div class="dict-player-controls-right">
+                                <button class="dict-ctrl-btn" id="dict-replay-btn" title="Nghe lại câu này (Alt+R)">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 4v6h6"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                                    <span>Nghe lại</span>
+                                </button>
+                                <select id="dict-speed-select" class="dict-speed-select" title="Tốc độ đọc">
+                                    <option value="0.75" ${playbackRate === 0.75 ? 'selected' : ''}>0.75x</option>
+                                    <option value="0.85" ${playbackRate === 0.85 ? 'selected' : ''}>0.85x</option>
+                                    <option value="1" ${playbackRate === 1 ? 'selected' : ''}>1x</option>
+                                    <option value="1.25" ${playbackRate === 1.25 ? 'selected' : ''}>1.25x</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="dict-sv-prompt">
+                            <div class="dict-sv-label">Nghe và điền vào chỗ trống</div>
+                            <div class="dict-sv-line">${svSentenceHtml}</div>
+                            <div class="dict-sv-hint"><kbd>Enter</kbd> chuyển ô / kiểm tra &nbsp;&middot;&nbsp; <kbd>Alt + R</kbd> nghe lại</div>
+                        </div>
+
+                        <div class="dictation-actions-row">
+                            ${!svChecked ? `
+                                <button class="dict-btn-primary" id="sv-check-btn">Check</button>
+                                <button class="dict-btn-secondary" id="sv-skip-btn">Skip</button>
+                            ` : `
+                                <button class="dict-btn-primary" id="sv-next-q-btn">Tiếp tục câu tiếp (Enter) &rarr;</button>
+                                <button class="dict-btn-secondary" id="sv-retry-btn">Làm lại câu này</button>
+                            `}
+                        </div>
+
+                        ${svChecked ? `
+                            <div class="dictation-result-box ${svRes.skipped ? 'skipped' : (svRes.allCorrect ? 'perfect' : 'good')}">
+                                <div class="dictation-result-header">
+                                    ${svRes.skipped ? `
+                                        <span class="dict-status-pill skipped">Đã bỏ qua ⏭️</span>
+                                    ` : `
+                                        <span class="dict-status-pill ${svRes.allCorrect ? 'correct' : 'partial'}">
+                                            ${svRes.allCorrect ? 'Chính xác hoàn toàn! 🎉' : 'Chưa đúng hết — xem đáp án bên dưới'}
+                                        </span>
+                                    `}
+                                </div>
+                                <div class="dict-correct-sentence-row">
+                                    <div style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.04em;">Đáp án</div>
+                                    <div class="dict-correct-sentence">
+                                        <button class="dict-inline-audio-btn" id="dict-result-audio-btn" title="Nghe câu này">🔊</button>
+                                        <span>${svParts ? (svParts.combined ? `<mark class="dict-sv-mark">${svParts.subj}</mark>${svParts.rest}` : `<mark class="dict-sv-mark">${svParts.subj}</mark> <mark class="dict-sv-mark">${svParts.verb}</mark>${svParts.rest}`) : cleanDisplaySentence}</span>
+                                    </div>
+                                </div>
+                                ${currentItem.vi ? `
+                                    <div class="dict-translation-row">
+                                        <strong>Dịch nghĩa:</strong>
+                                        <span class="dict-translation-text">${currentItem.vi}</span>
+                                    </div>
+                                ` : ''}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            } else {
+                contentHtml = `
+                    <div class="dictation-transcript-card">
+                        <div class="dictation-transcript-header">
+                            <div>
+                                <h4 style="font-size: 1.18rem; font-weight: 800; margin: 0 0 4px; color: #0f172a;">Full Transcript &bull; ${items.length} câu</h4>
+                                <span style="font-size: 0.9rem; color: #64748b;">Nghe từng câu rời (không đọc A, B, C, D) và chọn câu bất kỳ để luyện chép chính tả</span>
+                            </div>
+                            <span class="dictation-badge-progress">${completedCount}/${items.length} đã làm</span>
+                        </div>
+                        <div class="dictation-transcript-list">
+                            ${items.map((it, idx) => {
+                                const res = results[idx];
+                                const cleanItSentence = cleanSentenceForSpeech(it.sentence);
+                                const statusBadge = res && res.checked ? 
+                                    (res.accuracy === 100 ? '<span class="dict-tag-pill green">✅ 100%</span>' : `<span class="dict-tag-pill blue">🎯 ${res.accuracy}%</span>`) : 
+                                    (res && res.skipped ? '<span class="dict-tag-pill amber">⏭️ Bỏ qua</span>' : '<span class="dict-tag-pill gray">⚪ Chưa làm</span>');
+                                return `
+                                    <div class="dict-transcript-item ${idx === currentIndex ? 'current' : ''}">
+                                        <div class="dict-transcript-col-num">
+                                            <span class="dict-num-badge">#${idx + 1}</span>
+                                            <button class="dict-item-play-btn" data-item-idx="${idx}" title="Nghe câu ${idx + 1}">
+                                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                                            </button>
+                                        </div>
+                                        <div class="dict-transcript-col-content">
+                                            <div class="dict-transcript-en">${cleanItSentence}</div>
+                                            ${it.vi ? `<div class="dict-transcript-vi">${it.vi}</div>` : ''}
+                                            ${it.source ? `<div style="font-size: 0.78rem; color: #94a3b8; margin-top: 3px;">📌 ${it.source}</div>` : ''}
+                                        </div>
+                                        <div class="dict-transcript-col-action">
+                                            ${statusBadge}
+                                            <button class="dict-jump-btn" data-jump-idx="${idx}" title="Luyện câu này">✍️ Luyện câu này</button>
+                                        </div>
+                                    </div>
+                                `;
+                            }).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            container.innerHTML = `
+                <div class="dictation-wrapper">
+                    <div class="dictation-subtabs">
+                        <button class="dictation-subtab-btn ${activeSubTab === 'dictation' ? 'active' : ''}" data-subtab="dictation">Dictation</button>
+                        ${isP1SV ? `<button class="dictation-subtab-btn ${activeSubTab === 'sv' ? 'active' : ''}" data-subtab="sv">Điền chỗ trống</button>` : ''}
+                        <button class="dictation-subtab-btn ${activeSubTab === 'transcript' ? 'active' : ''}" data-subtab="transcript">Full transcript (${items.length} câu)</button>
+                    </div>
+                    <div id="dictation-subview-content">
+                        ${contentHtml}
+                    </div>
+                </div>
+            `;
+
+            attachEvents();
+        }
+
+        function attachEvents() {
+            // Subtab clicks
+            container.querySelectorAll(".dictation-subtab-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const tab = btn.getAttribute("data-subtab");
+                    if (tab !== activeSubTab) {
+                        stopAllPlayback();
+                        activeSubTab = tab;
+                        render();
+                    }
+                });
+            });
+
+            if (activeSubTab === 'dictation') {
+                const textarea = container.querySelector("#dict-input-text");
+                const checkBtn = container.querySelector("#dict-check-btn");
+                const skipBtn = container.querySelector("#dict-skip-btn");
+                const nextBtn = container.querySelector("#dict-next-question-btn");
+                const retryBtn = container.querySelector("#dict-retry-btn");
+                const prevBtn = container.querySelector("#dict-prev-btn");
+                const nextArrowBtn = container.querySelector("#dict-next-btn");
+                const selectIdx = container.querySelector("#dict-select-idx");
+                const playBtn = container.querySelector("#dict-audio-play");
+                const replayBtn = container.querySelector("#dict-replay-btn");
+                const speedSelect = container.querySelector("#dict-speed-select");
+                const scrubber = container.querySelector("#dict-scrubber");
+                const timeDisplay = container.querySelector("#dict-time-display");
+                const resultAudioBtn = container.querySelector("#dict-result-audio-btn");
+
+                // Focus textarea if not checked
+                const currResult = results[currentIndex];
+                if (textarea && (!currResult || (!currResult.checked && !currResult.skipped))) {
+                    textarea.focus();
+                }
+
+                if (playBtn) {
+                    playBtn.addEventListener("click", () => {
+                        if (isAudioPlaying) {
+                            stopAllPlayback();
+                        } else {
+                            playCurrentSentence();
+                        }
+                    });
+                }
+
+                if (replayBtn) {
+                    replayBtn.addEventListener("click", () => {
+                        playCurrentSentence();
+                    });
+                }
+
+                if (resultAudioBtn) {
+                    resultAudioBtn.addEventListener("click", () => {
+                        window.playDictationAudio(items[currentIndex], playbackRate);
+                    });
+                }
+
+                if (speedSelect) {
+                    speedSelect.addEventListener("change", (e) => {
+                        playbackRate = parseFloat(e.target.value);
+                        audioElement.playbackRate = playbackRate;
+                    });
+                }
+
+                if (scrubber) {
+                    scrubber.addEventListener("input", (e) => {
+                        const item = items[currentIndex];
+                        if (item && item.singleAudio && item.audio && !item.useTTS && audioElement.duration) {
+                            audioElement.currentTime = (parseFloat(e.target.value) / 100) * audioElement.duration;
+                        }
+                    });
+                }
+
+                audioElement.ontimeupdate = () => {
+                    if (audioElement.duration && scrubber && timeDisplay) {
+                        const pct = (audioElement.currentTime / audioElement.duration) * 100;
+                        scrubber.value = pct;
+                        timeDisplay.textContent = `${formatTime(audioElement.currentTime)} / ${formatTime(audioElement.duration)}`;
+                    }
+                };
+
+                audioElement.onloadedmetadata = () => {
+                    if (timeDisplay && audioElement.duration) {
+                        timeDisplay.textContent = `${formatTime(audioElement.currentTime)} / ${formatTime(audioElement.duration)}`;
+                    }
+                };
+
+                audioElement.onended = () => {
+                    isAudioPlaying = false;
+                    updatePlayBtnUi(false);
+                    if (scrubber) scrubber.value = 0;
+                };
+
+                // Check button logic
+                function doCheck() {
+                    const text = textarea ? textarea.value.trim() : '';
+                    if (!text) {
+                        alert("Vui lòng gõ những gì bạn nghe được vào ô bên dưới!");
+                        if (textarea) textarea.focus();
+                        return;
+                    }
+                    const targetText = cleanSentenceForSpeech(items[currentIndex].sentence);
+                    const diffRes = computeWordDiff(text, targetText);
+                    const isPerfect = diffRes.accuracy === 100 && !diffRes.diff.some(d => d.type !== 'correct');
+                    if (window.SoundEffects) {
+                        if (isPerfect) {
+                            window.SoundEffects.playCorrect();
+                        } else {
+                            window.SoundEffects.playWrong();
+                        }
+                    }
+                    results[currentIndex] = {
+                        checked: true,
+                        skipped: false,
+                        userInput: text,
+                        diff: diffRes.diff,
+                        accuracy: diffRes.accuracy
+                    };
+                    render();
+                }
+
+                if (checkBtn) checkBtn.addEventListener("click", doCheck);
+
+                // Skip button logic
+                if (skipBtn) {
+                    skipBtn.addEventListener("click", () => {
+                        if (window.SoundEffects) {
+                            window.SoundEffects.playWrong();
+                        }
+                        results[currentIndex] = {
+                            checked: false,
+                            skipped: true,
+                            userInput: textarea ? textarea.value : ''
+                        };
+                        render();
+                    });
+                }
+
+                // Next question logic
+                function doNext() {
+                    if (currentIndex < items.length - 1) {
+                        currentIndex++;
+                        render();
+                        loadAudio(currentIndex, true);
+                    } else {
+                        alert("Chúc mừng! Bạn đã hoàn thành toàn bộ bài nghe chép chính tả này! 🎉");
+                    }
+                }
+
+                if (nextBtn) nextBtn.addEventListener("click", doNext);
+
+                if (retryBtn) {
+                    retryBtn.addEventListener("click", () => {
+                        delete results[currentIndex];
+                        render();
+                        loadAudio(currentIndex, true);
+                    });
+                }
+
+                if (prevBtn) {
+                    prevBtn.addEventListener("click", () => {
+                        if (currentIndex > 0) {
+                            currentIndex--;
+                            render();
+                            loadAudio(currentIndex, true);
+                        }
+                    });
+                }
+
+                if (nextArrowBtn) {
+                    nextArrowBtn.addEventListener("click", () => {
+                        if (currentIndex < items.length - 1) {
+                            currentIndex++;
+                            render();
+                            loadAudio(currentIndex, true);
+                        }
+                    });
+                }
+
+                if (selectIdx) {
+                    selectIdx.addEventListener("change", (e) => {
+                        currentIndex = parseInt(e.target.value, 10);
+                        render();
+                        loadAudio(currentIndex, true);
+                    });
+                }
+
+                // Keyboard handler on textarea
+                if (textarea) {
+                    textarea.addEventListener("keydown", (e) => {
+                        if (e.key === "Enter" && !e.shiftKey) {
+                            e.preventDefault();
+                            const res = results[currentIndex];
+                            if (!res || (!res.checked && !res.skipped)) {
+                                doCheck();
+                            } else {
+                                doNext();
+                            }
+                        } else if (e.key === "r" && e.altKey) {
+                            e.preventDefault();
+                            if (replayBtn) replayBtn.click();
+                        }
+                    });
+                }
+            } else if (activeSubTab === 'sv' && isP1SV) {
+                const sInput = container.querySelector("#sv-input-s");
+                const vInput = container.querySelector("#sv-input-v");
                 const svCheckBtn = container.querySelector("#sv-check-btn");
                 const svSkipBtn = container.querySelector("#sv-skip-btn");
                 const svNextQBtn = container.querySelector("#sv-next-q-btn");
@@ -10930,19 +11285,26 @@ document.addEventListener("DOMContentLoaded", () => {
                 const speedSelect = container.querySelector("#dict-speed-select");
                 const scrubber = container.querySelector("#dict-scrubber");
                 const resultAudioBtn = container.querySelector("#dict-result-audio-btn");
-                const svSegs = buildP1Blanks(cleanSentenceForSpeech(items[currentIndex].sentence));
-                const svBlanks = svSegs ? svSegs.filter(x => x.type === "blank") : [];
+                const svParts = splitP1SubjectVerb(cleanSentenceForSpeech(items[currentIndex].sentence));
 
                 const doSvCheck = () => {
-                    if (!svBlanks.length) return;
-                    const vals = inputs.map(inp => inp.value.trim());
-                    if (vals.every(v => !v)) {
-                        if (inputs[0]) inputs[0].focus();
+                    if (!svParts) return;
+                    const userS = sInput ? sInput.value.trim() : "";
+                    const userV = vInput ? vInput.value.trim() : "";
+                    if (!userS && !userV) {
+                        if (sInput) sInput.focus();
                         return;
                     }
-                    const okArr = svBlanks.map((b, i) => normSV(vals[i]) === normSV(b.answer));
-                    const allCorrect = okArr.every(Boolean);
-                    svResults[currentIndex] = { checked: true, skipped: false, vals, okArr, allCorrect };
+                    let sOk = false, vOk = false;
+                    if (svParts.combined) {
+                        sOk = normSV(userS) === normSV(svParts.subj);
+                        vOk = true;
+                    } else {
+                        const pairOk = normSV(userS + " " + userV) === normSV(svParts.subj + " " + svParts.verb);
+                        sOk = pairOk || (normSV(userS) === normSV(svParts.subj));
+                        vOk = pairOk || (normSV(userV) === normSV(svParts.verb));
+                    }
+                    svResults[currentIndex] = { checked: true, skipped: false, userS, userV, sOk, vOk, allCorrect: sOk && vOk };
                     render();
                 };
                 const doSvNext = () => {
@@ -10970,7 +11332,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
                 if (svCheckBtn) svCheckBtn.addEventListener("click", doSvCheck);
                 if (svSkipBtn) svSkipBtn.addEventListener("click", () => {
-                    svResults[currentIndex] = { checked: false, skipped: true, vals: inputs.map(x => x.value), okArr: [], allCorrect: false };
+                    svResults[currentIndex] = { checked: false, skipped: true, userS: sInput ? sInput.value : "", userV: vInput ? vInput.value : "", sOk: false, vOk: false, allCorrect: false };
                     render();
                 });
                 if (svNextQBtn) svNextQBtn.addEventListener("click", doSvNext);
@@ -10990,9 +11352,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
 
                 const currSv = svResults[currentIndex];
-                if (inputs[0] && (!currSv || (!currSv.checked && !currSv.skipped))) inputs[0].focus();
+                if (sInput && (!currSv || (!currSv.checked && !currSv.skipped))) sInput.focus();
 
-                inputs.forEach((inp, idx) => {
+                [sInput, vInput].forEach((inp) => {
+                    if (!inp) return;
                     inp.addEventListener("keydown", (e) => {
                         if (e.key === "r" && e.altKey) {
                             e.preventDefault();
@@ -11004,8 +11367,8 @@ document.addEventListener("DOMContentLoaded", () => {
                             const res = svResults[currentIndex];
                             if (res && (res.checked || res.skipped)) {
                                 doSvNext();
-                            } else if (idx < inputs.length - 1) {
-                                inputs[idx + 1].focus();
+                            } else if (inp === sInput && vInput) {
+                                vInput.focus();
                             } else {
                                 doSvCheck();
                             }
