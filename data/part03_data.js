@@ -86,14 +86,14 @@ window.part03Data = [
   },
   {
     "id": "dang_01_topic",
-    "title": "I.1 - Câu hỏi về Chủ đề bài nghe",
+    "title": "1.1 - Câu hỏi về Chủ đề bài nghe",
     "parent_title": "I. CÂU HỎI BỐI CẢNH",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 4,
         "text": [
-          "<strong>I.1. CÂU HỎI VỀ CHỦ ĐỀ BÀI NGHE</strong>",
+          "<strong>1.1. CÂU HỎI VỀ CHỦ ĐỀ BÀI NGHE</strong>",
           "Đây là dạng câu hỏi yêu cầu <em><strong><span style=\"color: #00B0F0;\">xác định nội dung chính hoặc chủ đề </span></strong></em>mà những người nói đang thảo luận.",
           "<strong>Một số dạng câu hỏi thường gặp:</strong>",
           "• <em>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">topic</strong> of the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">conversation</strong>?</em>",
@@ -713,14 +713,14 @@ window.part03Data = [
   },
   {
     "id": "dang_01_location",
-    "title": "I.2 - Câu hỏi về Địa điểm",
+    "title": "1.2 - Câu hỏi về Địa điểm",
     "parent_title": "I. CÂU HỎI BỐI CẢNH",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 31,
         "text": [
-          "<strong>I.2. CÂU HỎI VỀ ĐỊA ĐIỂM</strong>",
+          "<strong>1.2. CÂU HỎI VỀ ĐỊA ĐIỂM</strong>",
           "<strong>1. Nhận biết câu hỏi</strong>",
           "Dạng câu hỏi này yêu cầu <strong>xác định địa điểm diễn ra cuộc hội thoại hoặc nơi làm việc của các nhân vật</strong>. Hầu hết các câu hỏi đều bắt đầu bằng từ để hỏi &quot;<strong>Where</strong>&quot;.",
           "<strong>VÍ DỤ:</strong>",
@@ -1757,14 +1757,14 @@ window.part03Data = [
   },
   {
     "id": "dang_01_identity",
-    "title": "I.3 - Câu hỏi về Nghề nghiệp",
+    "title": "1.3 - Câu hỏi về Nghề nghiệp",
     "parent_title": "I. CÂU HỎI BỐI CẢNH",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 72,
         "text": [
-          "<strong>I.3. CÂU HỎI VỀ NGHỀ NGHIỆP</strong>",
+          "<strong>1.3. CÂU HỎI VỀ NGHỀ NGHIỆP</strong>",
           "<strong>3.1. Nhận dạng câu hỏi</strong>",
           "Đây là dạng câu hỏi yêu cầu <strong>xác định nghề nghiệp, công việc, chức vụ hoặc vai trò </strong>của một hoặc nhiều người nói trong đoạn hội thoại. <strong>Các câu hỏi thường gặp bao gồm</strong>:",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Who</strong> are <strong class=\"question-keyword\" style=\"color: #00B0F0;\">the speakers</strong>?</em>",
@@ -2553,20 +2553,20 @@ window.part03Data = [
   },
   {
     "id": "dang_02_problem",
-    "title": "II.1 - Câu hỏi về Vấn đề / Nguyên nhân",
+    "title": "2.1 - Câu hỏi về Vấn đề / Nguyên nhân",
     "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 104,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">II.1. CÂU HỎI VỀ VẤN ĐỀ / NGUYÊN NHÂN</span></strong>",
+          "<strong><span style=\"color: #FF0000;\">2.1. CÂU HỎI VỀ VẤN ĐỀ / NGUYÊN NHÂN</span></strong>",
           "<strong><span style=\"color: #00B0F0;\">Một số câu hỏi về vấn đề thường gặp </span></strong>",
           "• <em>What is the <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong>?</em>",
           "• <em>What <strong class=\"question-keyword\" style=\"color: #00B0F0;\">problem</strong> does the man / the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mention</strong>?</em>",
           "• <em>What is the man / woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">worried about</strong>?</em>",
           "• <em>What is the man / woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">concerned about</strong>?</em>",
-          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man / the woman having <strong class=\"question-keyword\" style=\"color: #00B0F0;\">trouble</strong>?</em> <span style=\"color: var(--text-muted); font-size: 0.9em;\">(liên quan dạng II.2 – Câu hỏi Why)</span>"
+          "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man / the woman having <strong class=\"question-keyword\" style=\"color: #00B0F0;\">trouble</strong>?</em> <span style=\"color: var(--text-muted); font-size: 0.9em;\">(liên quan dạng 2.2 – Câu hỏi Why)</span>"
         ]
       },
       {
@@ -3068,14 +3068,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_why",
-    "title": "II.2 - Câu hỏi Lý do / Mục đích (Why)",
+    "title": "2.2 - Câu hỏi Lý do / Mục đích (Why)",
     "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 133,
         "text": [
-          "<strong>II.2. CÂU HỎI LÝ DO / NGUYÊN NHÂN (WHY QUESTIONS)</strong>",
+          "<strong>2.2. CÂU HỎI LÝ DO / NGUYÊN NHÂN (WHY QUESTIONS)</strong>",
           "<strong>Một số câu hỏi \"Why\" thường gặp:</strong>",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">unavailable</strong> / <strong class=\"question-keyword\" style=\"color: #00B0F0;\">surprised</strong> / <strong class=\"question-keyword\" style=\"color: #00B0F0;\">disappointed</strong>?</em>",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">Why</strong> is the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">calling</strong>?</em>",
@@ -3526,20 +3526,20 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_say",
-    "title": "II.3 - Câu hỏi Thông tin đề cập",
+    "title": "2.3 - Câu hỏi Thông tin đề cập",
     "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 187,
         "text": [
-          "<strong>II.3. CÂU HỎI 'WHAT DOES THE MAN / THE WOMAN SAY...?'</strong>",
+          "<strong>2.3. CÂU HỎI 'WHAT DOES THE MAN / THE WOMAN SAY...?'</strong>",
           "<strong>Một số câu hỏi dạng \"What does the man / the woman say...?\" thường gặp:</strong>",
           "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say about</strong> the new policy / schedule?</em>",
           "• <em>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say she needs</strong> to purchase / change?</em>",
           "• <em>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say she would prefer</strong> to do?</em>",
           "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">say will take place</strong> in two weeks?</em>",
-          "💡 <span style=\"font-size: 0.92em;\"><em>Lưu ý phân biệt:</em> Câu hỏi về hành động kế tiếp (<em>\"What will ... do next?\"</em>) thuộc dạng <strong>IV.1</strong>; còn <strong>II.3</strong> hỏi về <strong>thông tin / nhận định cụ thể</strong> mà người nói đề cập.</span>",
+          "💡 <span style=\"font-size: 0.92em;\"><em>Lưu ý phân biệt:</em> Câu hỏi về hành động kế tiếp (<em>\"What will ... do next?\"</em>) thuộc dạng <strong>4.1</strong>; còn <strong>2.3</strong> hỏi về <strong>thông tin / nhận định cụ thể</strong> mà người nói đề cập.</span>",
           "<strong>Chiến thuật làm bài:</strong>",
           "• <strong>Xác định đúng giọng nam/nữ</strong> và từ khóa chính trong câu hỏi (tên riêng, địa điểm, thời gian, đối tượng được nhắc tới).",
           "• <strong>Chú ý paraphrase:</strong> Thông tin người nói phát biểu gần như luôn được viết lại bằng từ đồng nghĩa ở đáp án đúng.",
@@ -3862,14 +3862,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_according",
-    "title": "II.4 - Câu hỏi 'According to...'",
+    "title": "2.4 - Câu hỏi 'According to...'",
     "parent_title": "II. CÂU HỎI THÔNG TIN CHI TIẾT",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 199,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">II.4. CÂU HỎI &quot;ACCORDING TO ...&quot;</span></strong>",
+          "<strong><span style=\"color: #FF0000;\">2.4. CÂU HỎI &quot;ACCORDING TO ...&quot;</span></strong>",
           "• <strong><span style=\"color: #00B0F0;\"> Một số câu hỏi dạng &quot;According to ...&quot; thường gặp: </span></strong>",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the man</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">will happen</strong> in December?</em>",
           "• <em><strong class=\"question-keyword\" style=\"color: #00B0F0;\">According to the woman</strong>, what <strong class=\"question-keyword\" style=\"color: #00B0F0;\">is taking place</strong> next week?</em>",
@@ -4199,14 +4199,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_request",
-    "title": "III.1 - Câu hỏi Yêu cầu",
+    "title": "3.1 - Câu hỏi Yêu cầu",
     "parent_title": "III. CHỨC NĂNG GIAO TIẾP",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 161,
         "text": [
-          "<strong>III.1. CÂU HỎI YÊU CẦU</strong>",
+          "<strong>3.1. CÂU HỎI YÊU CẦU</strong>",
           "<strong>Một số câu hỏi thường gặp về nội dung yêu cầu:</strong>",
           "• <em>What does the woman / the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">request</strong>?</em>",
           "• <em>What does the woman / the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">inquire about</strong>?</em>",
@@ -4543,14 +4543,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_suggest",
-    "title": "III.2 - Câu hỏi Gợi ý / Đề xuất",
+    "title": "3.2 - Câu hỏi Gợi ý / Đề xuất",
     "parent_title": "III. CHỨC NĂNG GIAO TIẾP",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 174,
         "text": [
-          "<strong>III.2. CÂU HỎI GỢI Ý / ĐỀ XUẤT</strong>",
+          "<strong>3.2. CÂU HỎI GỢI Ý / ĐỀ XUẤT</strong>",
           "<strong>Một số câu hỏi gợi ý thường gặp:</strong>",
           "• <em>What does the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">suggest the man do</strong>?</em>",
           "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">offer to do</strong>?</em>",
@@ -4902,14 +4902,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_do_next",
-    "title": "IV.1 - Câu hỏi Hành động tiếp theo",
+    "title": "4.1 - Câu hỏi Hành động tiếp theo",
     "parent_title": "IV. CÂU HỎI SUY LUẬN",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 212,
         "text": [
-          "<strong>IV.1. CÂU HỎI \"DO NEXT\" (HÀNH ĐỘNG TIẾP THEO)</strong>",
+          "<strong>4.1. CÂU HỎI \"DO NEXT\" (HÀNH ĐỘNG TIẾP THEO)</strong>",
           "<strong>Một số câu hỏi dạng \"do next\" thường gặp:</strong>",
           "• <em>What will the man / the woman <strong class=\"question-keyword\" style=\"color: #00B0F0;\">most likely do next</strong>?</em>",
           "• <em>What will the speakers <strong class=\"question-keyword\" style=\"color: #00B0F0;\">probably do next</strong>?</em>",
@@ -5259,14 +5259,14 @@ window.part03Data = [
   },
   {
     "id": "dang_02_what_imply",
-    "title": "IV.2 - Câu hỏi Ngụ ý",
+    "title": "4.2 - Câu hỏi Ngụ ý",
     "parent_title": "IV. CÂU HỎI SUY LUẬN",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 225,
         "text": [
-          "<strong><span style=\"color: #FF0000;\">IV.2. CÂU HỎI VỀ NGỤ Ý TRONG NGỮ CẢNH</span></strong>",
+          "<strong><span style=\"color: #FF0000;\">4.2. CÂU HỎI VỀ NGỤ Ý TRONG NGỮ CẢNH</span></strong>",
           "Câu hỏi này hỏi về ngụ ý của người nói trong ngữ cảnh của cuộc hội thoại.",
           "• <strong><span style=\"color: #00B0F0;\">Một số câu hỏi về ngụ ý của người nói</span></strong>",
           "• <em>What does the man <strong class=\"question-keyword\" style=\"color: #00B0F0;\">mean when he says</strong> &quot; ... &quot;?</em>",
@@ -5613,14 +5613,14 @@ window.part03Data = [
   },
   {
     "id": "dang_visual_questions",
-    "title": "V.1 - Kết hợp hình ảnh (Luyện tập)",
+    "title": "5.1 - Kết hợp hình ảnh (Luyện tập)",
     "parent_title": "V. KẾT HỢP HÌNH ẢNH",
     "type": "subsection",
     "theory": [
       {
         "slide_index": 325,
         "text": [
-          "<strong>V.1. CÂU HỎI KẾT HỢP HÌNH ẢNH (GRAPHICS)</strong>",
+          "<strong>5.1. CÂU HỎI KẾT HỢP HÌNH ẢNH (GRAPHICS)</strong>",
           "Đây là dạng câu hỏi yêu cầu kết hợp <strong>thông tin nghe được trong đoạn hội thoại</strong> với <strong>hình ảnh đi kèm</strong> (biểu đồ, lịch trình, bản đồ, sơ đồ ghế ngồi, hóa đơn, bảng giá, danh mục sản phẩm...).",
           "<strong>Một số câu hỏi thường gặp:</strong>",
           "• <em>Look at the graphic. <strong class=\"question-keyword\" style=\"color: #00B0F0;\">Which</strong> seat / item / month...?</em>",

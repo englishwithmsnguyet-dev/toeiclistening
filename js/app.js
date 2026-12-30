@@ -807,7 +807,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             type: "group",
-            title: "I. Câu hỏi bối cảnh",
+            title: "1. Câu hỏi bối cảnh",
             items: [
                 { id: "dang_01_topic", title: "1. Chủ đề" },
                 { id: "dang_01_location", title: "2. Địa điểm" },
@@ -816,7 +816,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             type: "group",
-            title: "II. Câu hỏi thông tin chi tiết",
+            title: "2. Câu hỏi thông tin chi tiết",
             items: [
                 { id: "dang_02_problem", title: "1. Vấn đề" },
                 { id: "dang_02_why", title: "2. Lý do / Mục đích" },
@@ -826,7 +826,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             type: "group",
-            title: "III. Chức năng giao tiếp",
+            title: "3. Chức năng giao tiếp",
             items: [
                 { id: "dang_02_what_request", title: "1. Yêu cầu" },
                 { id: "dang_02_what_suggest", title: "2. Gợi ý / Đề xuất" }
@@ -834,7 +834,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             type: "group",
-            title: "IV. Câu hỏi suy luận",
+            title: "4. Câu hỏi suy luận",
             items: [
                 { id: "dang_02_what_do_next", title: "1. Hành động tiếp theo" },
                 { id: "dang_02_what_imply", title: "2. Ngụ ý" }
@@ -842,7 +842,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             type: "group",
-            title: "V. Kết hợp hình ảnh",
+            title: "5. Kết hợp hình ảnh",
             items: [
                 { id: "dang_visual_questions", title: "1. Luyện tập" }
             ]
