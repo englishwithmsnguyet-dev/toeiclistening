@@ -1264,8 +1264,8 @@ body.light-mode .theory-card-title {
 }
 
 body.light-mode .theory-main-header {
-    color: #1e3a8a;
-    border-left-color: #6366f1;
+    color: var(--accent-strong);
+    border-left-color: var(--accent);
 }
 
 .theory-sub-header {
@@ -1277,7 +1277,7 @@ body.light-mode .theory-main-header {
 }
 
 body.light-mode .theory-sub-header {
-    color: #0369a1;
+    color: var(--accent);
 }
 
 .theory-para {
@@ -1330,7 +1330,7 @@ body.light-mode .theory-callout-card .callout-body {
 
 .theory-bullet {
     position: relative;
-    padding-left: 22px;
+    padding-left: 20px;
     font-size: 1.05rem;
     line-height: 1.65;
     color: var(--text-main);
@@ -1342,18 +1342,18 @@ body.light-mode .theory-bullet {
 }
 
 .theory-bullet.main-bullet::before {
-    content: "•";
+    content: "–";
     position: absolute;
     left: 2px;
-    top: -2px;
-    font-size: 1.45rem;
-    color: var(--color-cyan);
-    font-weight: 800;
-    line-height: 1.3;
+    top: 0;
+    font-size: 1.05rem;
+    color: var(--accent);
+    font-weight: 700;
+    line-height: 1.65;
 }
 
 body.light-mode .theory-bullet.main-bullet::before {
-    color: #0284c7;
+    color: var(--accent);
 }
 
 .theory-bullet.example-bullet {
@@ -1361,18 +1361,18 @@ body.light-mode .theory-bullet.main-bullet::before {
 }
 
 .theory-bullet.example-bullet::before {
-    content: "◦";
+    content: "–";
     position: absolute;
     left: 2px;
-    top: -2px;
-    font-size: 1.45rem;
-    color: var(--color-purple);
-    font-weight: bold;
-    line-height: 1.3;
+    top: 0;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    line-height: 1.65;
 }
 
 body.light-mode .theory-bullet.example-bullet::before {
-    color: #6366f1;
+    color: var(--text-muted);
 }
 
 /* Purpose Clues Group Cards (Dấu hiệu nhận biết mục đích) */
