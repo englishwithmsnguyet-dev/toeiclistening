@@ -5224,13 +5224,24 @@ body:not(.light-mode) .btn-retry {
 .progress-bar-fill {
     background: linear-gradient(90deg, var(--accent) 0%, var(--color-gold) 100%) !important;
 }
+.question-keyword {
+    display: inline !important;
+    border-bottom: none !important;
+    text-decoration: none !important;
+    padding: 1px 6px !important;
+    border-radius: 6px !important;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
 body.light-mode .question-keyword {
-    color: #164b42 !important;
-    border-bottom: 2px solid rgba(22, 75, 66, 0.4) !important;
+    color: #112a26 !important;
+    background: #fef3c7 !important;
+    border-bottom: none !important;
 }
 body:not(.light-mode) .question-keyword {
-    color: #a7cec2 !important;
-    border-bottom: 2px solid rgba(167, 206, 194, 0.45) !important;
+    color: #fef3c7 !important;
+    background: rgba(226, 177, 91, 0.22) !important;
+    border-bottom: none !important;
 }
 .explanation-box,
 body.light-mode .explanation-box {
