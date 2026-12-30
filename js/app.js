@@ -1530,6 +1530,7 @@ document.addEventListener("DOMContentLoaded", () => {
             state.currentAudioBtn = null;
         }
     }
+    window.stopGlobalAudio = stopAudio;
 
     function createAudioPlayer(audioFile, container) {
         if (!audioFile) {
@@ -1582,6 +1583,18 @@ document.addEventListener("DOMContentLoaded", () => {
         
         const audio = new Audio(audioUrl);
         audio.preload = "metadata";
+        if (window.clickableTranscript && typeof window.clickableTranscript.registerAudio === "function") {
+            window.clickableTranscript.registerAudio(audioUrl, audio, {
+                isMain: true,
+                resetUi: () => {
+                    playBtn.innerHTML = icons.play;
+                    if (state.currentAudio === audio) {
+                        state.currentAudio = null;
+                        state.currentAudioBtn = null;
+                    }
+                }
+            });
+        }
         
         const formatTime = (secs) => {
             if (!isFinite(secs) || isNaN(secs) || secs < 0) return "00:00";
@@ -1618,6 +1631,7 @@ document.addEventListener("DOMContentLoaded", () => {
         
         playBtn.addEventListener("click", () => {
             if (audio.paused) {
+                if (window.clickableTranscript) window.clickableTranscript.stopActive(true);
                 stopAudio();
                 
                 audio.playbackRate = parseFloat(speedSelect.value) || 1.0;
@@ -2377,8 +2391,9 @@ document.addEventListener("DOMContentLoaded", () => {
         return choicesHtml;
     }
 
-    function renderTranscriptHtml(transcriptList, vietTranscriptList) {
+    function renderTranscriptHtml(transcriptList, vietTranscriptList, audioFile) {
         let html = "";
+        const activePart = state.currentPart || "part03";
         transcriptList.forEach((line, idx) => {
             const lineViet = vietTranscriptList && vietTranscriptList[idx] ? vietTranscriptList[idx] : "";
             let transHtml = "";
@@ -2387,11 +2402,20 @@ document.addEventListener("DOMContentLoaded", () => {
                 const highlightedViet = cleanViet.replace(/(\(\d+\)[^.?!]*(?:[.?!]|$))/g, '<strong style="color: #ff3333; font-style: italic;">$1</strong>');
                 transHtml = `<div class="line-trans-text" style="color: var(--text-muted); font-size: 0.94rem; font-style: italic; margin-top: 6px; border-left: 2px solid var(--border); padding-left: 10px; line-height: 1.55;">${highlightedViet}</div>`;
             }
-            let formattedLine = line.replace(/(\(\d+\)[^.?!]*(?:[.?!]|$))/g, '<strong style="color: #ff3333; font-style: italic;">$1</strong>');
-            formattedLine = formattedLine.replace(/^(?:<strong>)?([A-Za-z0-9]+[-A-Za-z0-9]*)(?:<\/strong>)?\s*:\s*/i, '<strong style="color: var(--color-blue); font-weight: 700;">$1:</strong> ');
+            let speakerPrefix = "";
+            let bodyRaw = line;
+            const spMatch = line.match(/^(?:<strong>)?([A-Za-z0-9]+[-A-Za-z0-9]*)(?:<\/strong>)?\s*:\s*/i);
+            if (spMatch) {
+                speakerPrefix = `<strong style="color: var(--accent-ink); font-weight: 700;">${spMatch[1]}:</strong> `;
+                bodyRaw = line.slice(spMatch[0].length);
+            }
+            let formattedBody = bodyRaw.replace(/(\(\d+\)[^.?!]*(?:[.?!]|$))/g, '<strong style="color: #ff3333; font-style: italic;">$1</strong>');
+            const finalLine = (audioFile && window.clickableTranscript && typeof window.clickableTranscript.wrapLineHtml === "function")
+                ? window.clickableTranscript.wrapLineHtml(formattedBody, speakerPrefix, audioFile, idx, activePart)
+                : (speakerPrefix + formattedBody);
             html += `
                 <div class="transcript-line-wrapper" style="margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px dashed var(--border); text-align: left;">
-                    <p class="transcript-line" style="margin: 0; font-size: 0.98rem; font-weight: 400; line-height: 1.65; color: var(--text-main);">${formattedLine}</p>
+                    <p class="transcript-line" style="margin: 0; font-size: 0.98rem; font-weight: 400; line-height: 1.65; color: var(--text-main);">${finalLine}</p>
                     ${transHtml}
                 </div>
             `;
@@ -5255,7 +5279,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 });
                 
-                const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript);
+                const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript, set.audio);
                 const scriptCard = document.createElement("div");
                 scriptCard.innerHTML = renderScriptCardHtml(`exset-${set.set_index}`, transcriptHtml, explanationHtml);
                 const innerScriptCard = scriptCard.firstElementChild;
@@ -5327,7 +5351,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     `;
                 }
                 
-                const transcriptHtml = renderTranscriptHtml(ex.transcript, ex.vietnamese_transcript);
+                const transcriptHtml = renderTranscriptHtml(ex.transcript, ex.vietnamese_transcript, ex.audio);
                 
                 qCard.innerHTML = `
                     ${questionTextHtml}
@@ -5502,7 +5526,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
             `;
         }
-        const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript);
+        const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript, q.audio);
         
         qCard.innerHTML = `
             ${questionTextHtml}
@@ -5742,7 +5766,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
                 `;
             }
-            const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript);
+            const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript, q.audio);
             
             qCard.innerHTML = `
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom: 10px; width:100%;">
@@ -6112,7 +6136,7 @@ document.addEventListener("DOMContentLoaded", () => {
             `;
         }
         
-        const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript);
+        const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript, set.audio);
         const scriptCard = document.createElement("div");
         scriptCard.innerHTML = renderScriptCardHtml(`p3-set-${set.set_index}`, transcriptHtml, explanationHtml);
         const innerScriptCard = scriptCard.firstElementChild;
@@ -6447,7 +6471,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 `;
             }
             
-            const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript);
+            const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript, set.audio);
             const scriptCard = document.createElement("div");
             scriptCard.innerHTML = renderScriptCardHtml(`rev-p3-set-${set.set_index}`, transcriptHtml, explanationHtml);
             setWrapper.appendChild(scriptCard.firstElementChild);
@@ -11596,8 +11620,9 @@ document.addEventListener("DOMContentLoaded", () => {
         return choicesHtml;
     }
 
-    function renderTranscriptHtml(transcriptList, vietTranscriptList) {
+    function renderTranscriptHtml(transcriptList, vietTranscriptList, audioFile) {
         let html = "";
+        const activePart = state.currentPart || "part03";
         transcriptList.forEach((line, idx) => {
             const lineViet = vietTranscriptList && vietTranscriptList[idx] ? vietTranscriptList[idx] : "";
             let transHtml = "";
@@ -11606,11 +11631,20 @@ document.addEventListener("DOMContentLoaded", () => {
                 const highlightedViet = cleanViet.replace(/(\(\d+\)[^.?!]*(?:[.?!]|$))/g, '<strong style="color: #ff3333; font-style: italic;">$1</strong>');
                 transHtml = `<div class="line-trans-text" style="color: var(--text-muted); font-size: 0.94rem; font-style: italic; margin-top: 6px; border-left: 2px solid var(--border); padding-left: 10px; line-height: 1.55;">${highlightedViet}</div>`;
             }
-            let formattedLine = line.replace(/(\(\d+\)[^.?!]*(?:[.?!]|$))/g, '<strong style="color: #ff3333; font-style: italic;">$1</strong>');
-            formattedLine = formattedLine.replace(/^(?:<strong>)?([A-Za-z0-9]+[-A-Za-z0-9]*)(?:<\/strong>)?\s*:\s*/i, '<strong style="color: var(--color-blue); font-weight: 700;">$1:</strong> ');
+            let speakerPrefix = "";
+            let bodyRaw = line;
+            const spMatch = line.match(/^(?:<strong>)?([A-Za-z0-9]+[-A-Za-z0-9]*)(?:<\/strong>)?\s*:\s*/i);
+            if (spMatch) {
+                speakerPrefix = `<strong style="color: var(--accent-ink); font-weight: 700;">${spMatch[1]}:</strong> `;
+                bodyRaw = line.slice(spMatch[0].length);
+            }
+            let formattedBody = bodyRaw.replace(/(\(\d+\)[^.?!]*(?:[.?!]|$))/g, '<strong style="color: #ff3333; font-style: italic;">$1</strong>');
+            const finalLine = (audioFile && window.clickableTranscript && typeof window.clickableTranscript.wrapLineHtml === "function")
+                ? window.clickableTranscript.wrapLineHtml(formattedBody, speakerPrefix, audioFile, idx, activePart)
+                : (speakerPrefix + formattedBody);
             html += `
                 <div class="transcript-line-wrapper" style="margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px dashed var(--border); text-align: left;">
-                    <p class="transcript-line" style="margin: 0; font-size: 0.98rem; font-weight: 400; line-height: 1.65; color: var(--text-main);">${formattedLine}</p>
+                    <p class="transcript-line" style="margin: 0; font-size: 0.98rem; font-weight: 400; line-height: 1.65; color: var(--text-main);">${finalLine}</p>
                     ${transHtml}
                 </div>
             `;
@@ -12097,7 +12131,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 });
                 
-                const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript);
+                const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript, set.audio);
                 const scriptCard = document.createElement("div");
                 scriptCard.innerHTML = renderScriptCardHtml(`exset-${set.set_index}`, transcriptHtml, explanationHtml);
                 const innerScriptCard = scriptCard.firstElementChild;
@@ -12171,7 +12205,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     `;
                 }
                 
-                const transcriptHtml = renderTranscriptHtml(ex.transcript, ex.vietnamese_transcript);
+                const transcriptHtml = renderTranscriptHtml(ex.transcript, ex.vietnamese_transcript, ex.audio);
                 
                 qCard.innerHTML = `
                     ${questionTextHtml}
@@ -12346,7 +12380,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
             `;
         }
-        const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript);
+        const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript, q.audio);
         
         qCard.innerHTML = `
             ${questionTextHtml}
@@ -12586,7 +12620,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
                 `;
             }
-            const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript);
+            const transcriptHtml = renderTranscriptHtml(q.transcript, q.vietnamese_transcript, q.audio);
             
             qCard.innerHTML = `
                 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom: 10px; width:100%;">
@@ -12925,7 +12959,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
         
-        const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript);
+        const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript, set.audio);
         const scriptCard = document.createElement("div");
         scriptCard.innerHTML = renderScriptCardHtml(`set-${set.set_index}`, transcriptHtml, explanationHtml);
         const innerScriptCard = scriptCard.firstElementChild;
@@ -13240,7 +13274,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             });
             
-            const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript);
+            const transcriptHtml = renderTranscriptHtml(set.transcript, set.vietnamese_transcript, set.audio);
             const scriptCard = document.createElement("div");
             scriptCard.innerHTML = renderScriptCardHtml(`revset-${set.set_index}`, transcriptHtml, explanationHtml);
             const innerScriptCard = scriptCard.firstElementChild;

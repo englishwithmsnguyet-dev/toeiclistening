@@ -6851,7 +6851,7 @@ window.part03Data = [
           "<strong>M:</strong> Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. lt looks like we're going ahead with it.",
           "<strong>W:</strong> There would be a lot of advantages to merging operations, although they also talked about it last year.",
           "<strong>M:</strong> I remember that. But there were a lot of details to work out—like whether our offices would stay in Chicago. Now it looks like we won't be relocating.",
-          "<strong>W:</strong> Weil, ©] really don't want to move, so that's a relief."
+          "<strong>W:</strong> Well, I really don't want to move, so that's a relief."
         ],
         "vietnamese_transcript": [
           "M: Hi, Karen! 59] just read the article on the company Web site about the proposed merger with QZ Corporation. lt looks like we're going ahead with it.",
