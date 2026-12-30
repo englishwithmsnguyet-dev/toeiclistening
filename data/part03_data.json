@@ -4884,7 +4884,7 @@
         ],
         "vietnamese_question": "Người phụ nữ đề nghị gì?",
         "vietnamese_choices": {
-          "A": "Tư vấn đồng nghiệp",
+          "A": "Tư vấn / Tham khảo ý kiến đồng nghiệp",
           "B": "Lên kế hoạch cho một sự kiện",
           "C": "Đàm phán một hợp đồng",
           "D": "Cung cấp cho khách hàng một bản cập nhật"
@@ -4896,7 +4896,7 @@
           "M: Tôi đã kiểm tra lại vấn đề bằng cách sử dụng bộ điều khiển khác. Vấn đề tương tự đã xảy ra.",
           "W: Ồ. Tôi nghĩ Pauline gặp vấn đề tương tự với trò chơi mà cô ấy đã thử nghiệm. Có lẽ bạn nên hỏi cô ấy về điều đó."
         ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Hỏi ý kiến đồng nghiệp</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I think Pauline had a similar problem with a game she tested. Maybe you should ask her about it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi nghĩ Pauline từng gặp lỗi tương tự với trò chơi cô ấy kiểm thử. Có lẽ bạn nên hỏi cô ấy.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> \"ask her (Pauline) about it\" → tương ứng \"Consulting a colleague\".</p>"
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ A</strong> (<em>Tư vấn / Tham khảo ý kiến đồng nghiệp</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--color-cyan); padding-left: 10px; background: rgba(0, 242, 254, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"I think Pauline had a similar problem with a game she tested. Maybe you should ask her about it.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Tôi nghĩ Pauline từng gặp lỗi tương tự với trò chơi cô ấy kiểm thử. Có lẽ bạn nên hỏi cô ấy.\"</span></div><p style='margin-top: 6px; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;'>💡 <strong>Phân tích:</strong> \"ask her (Pauline) about it\" → tương ứng \"Consulting a colleague\".</p>"
       }
     ]
   },
