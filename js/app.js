@@ -8939,9 +8939,12 @@ document.addEventListener("DOMContentLoaded", () => {
                     const vietText = (q.vietnamese_choices && q.vietnamese_choices[key]) ? q.vietnamese_choices[key] : "";
                     const vietHtml = vietText ? `<br><span style="font-style: italic; color: var(--color-purple); font-size: 0.95rem;">${vietText}</span>` : "";
                     
+                    const clickableChoice = (set.audio && window.clickableTranscript && choiceText)
+                        ? window.clickableTranscript.wrapLineHtml(choiceText, "", set.audio, ['A','B','C','D'].indexOf(key), "part01")
+                        : choiceText;
                     transcriptChoicesHtml += `
                         <div class="p1-ex-transcript-choice ${highlightClass}" id="transcript-choice-${globalQId}-${key}">
-                            <span class="lbl">(${key})</span> <span class="txt">${choiceText}${vietHtml}</span>
+                            <span class="lbl">(${key})</span> <span class="txt">${clickableChoice}${vietHtml}</span>
                         </div>
                     `;
                 });
