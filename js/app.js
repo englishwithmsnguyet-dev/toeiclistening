@@ -7082,15 +7082,20 @@ document.addEventListener("DOMContentLoaded", () => {
             const isCorrect = userPick === q.answer;
             
             // Build choices transcript
+            const qAudioSrc = q.audio || `media/part02_practice/questions/t${testData.id.split('_')[1]}_q${qNum < 10 ? '0' + qNum : qNum}.mp3`;
+            const wrapP2 = (txt, li) => (window.clickableTranscript && txt)
+                ? window.clickableTranscript.wrapLineHtml(txt, "", qAudioSrc, li, "part02")
+                : (txt || "");
+
             let choicesTranscriptHtml = '';
-            ['A', 'B', 'C'].forEach(opt => {
+            ['A', 'B', 'C'].forEach((opt, optIdx) => {
                 const isCorrectOpt = opt === q.answer;
                 const isUserOpt = opt === userPick;
                 let optClass = "p2-review-opt";
                 if (isCorrectOpt) optClass += " correct-opt";
                 else if (isUserOpt && !isCorrect) optClass += " incorrect-opt";
 
-                const enText = q.choices[opt] || "";
+                const enText = wrapP2(q.choices[opt] || "", optIdx + 1);
                 const viText = (q.vietnamese_choices && q.vietnamese_choices[opt]) ? q.vietnamese_choices[opt] : "";
 
                 choicesTranscriptHtml += `
@@ -7124,8 +7129,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 `;
             }
 
-            const qAudioSrc = q.audio || `media/part02_practice/questions/t${testData.id.split('_')[1]}_q${qNum < 10 ? '0' + qNum : qNum}.mp3`;
-
             reviewQuestionsHtml += `
                 <div class="p2-review-card ${isCorrect ? 'is-correct' : 'is-wrong'}" id="review-card-q${qNum}">
                     <div class="p2-review-card-header">
@@ -7144,7 +7147,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <!-- TRANSCRIPT QUESTION & AUDIO GỐC -->
                     <div class="p2-review-prompt-box">
                         <div class="prompt-en">
-                            <span>🔊 <strong>${q.question}</strong></span>
+                            <span>🔊 <strong>${wrapP2(q.question, 0)}</strong></span>
                         </div>
                         ${q.vietnamese_question ? `<div class="prompt-vi">👉 Dịch: <em>${q.vietnamese_question}</em></div>` : ''}
 
@@ -8000,13 +8003,16 @@ document.addEventListener("DOMContentLoaded", () => {
             let interactiveButtons = '<div class="p2-interactive-buttons">';
             let choicesHtml = '<div class="p2-ex-choices">';
             if (item.choices) {
-                ['A', 'B', 'C'].forEach(key => {
+                const wrapExP2 = (txt, li) => (item.audio && window.clickableTranscript && txt)
+                    ? window.clickableTranscript.wrapLineHtml(txt, "", item.audio, li, "part02")
+                    : (txt || "");
+                ['A', 'B', 'C'].forEach((key, ki) => {
                     if (item.choices[key]) {
                         interactiveButtons += `<button class="p2-interactive-btn" id="btn-${exId}-${key}" onclick="window.checkP2ExampleAnswer('${exId}', '${key}', '${correctAns}')">${key}</button>`;
                         const viChoiceText = choicesVi[key] ? `<div class="p2-ex-choice-vi"><em>${choicesVi[key]}</em></div>` : '';
                         choicesHtml += `
                             <div class="p2-ex-choice-row" id="choice-${exId}-${key}">
-                                <div class="p2-ex-choice-en"><strong>(${key})</strong> ${item.choices[key]}</div>
+                                <div class="p2-ex-choice-en"><strong>(${key})</strong> ${wrapExP2(item.choices[key], ki + 1)}</div>
                                 ${viChoiceText}
                             </div>
                         `;
@@ -8030,7 +8036,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     ${audioHtml}
                     ${interactiveButtons}
                     <div class="p2-ex-transcript" id="transcript-${exId}">
-                        <div class="p2-ex-q-text"><strong>Câu hỏi:</strong> ${(item.question || '').replace(/^EXAMPLE \d+:\s*/i, '')}</div>
+                        <div class="p2-ex-q-text"><strong>Câu hỏi:</strong> ${(item.audio && window.clickableTranscript) ? window.clickableTranscript.wrapLineHtml((item.question || '').replace(/^EXAMPLE \d+:\s*/i, ''), "", item.audio, 0, "part02") : (item.question || '').replace(/^EXAMPLE \d+:\s*/i, '')}</div>
                         ${qViHtml}
                         ${choicesHtml}
                         ${explainHtml}
