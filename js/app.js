@@ -10872,14 +10872,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
                         <!-- Hint -->
                         <div class="dictation-hint-row">
-                            <span style="font-size: 1.15rem;">💡</span> <strong style="color: #334155; margin-right: 4px;">Hint:</strong>
+                            <span style="font-size: 1.15rem;">💡</span> <strong style="color: #334155; margin-right: 4px;">Gợi ý:</strong>
                             <span class="dictation-hint-pill">${currentItem.hint || (cleanDisplaySentence ? cleanDisplaySentence.split(' ').slice(0, 2).join(' ') : '')}</span>
                             ${currentItem.source ? `<span style="margin-left: auto; font-size: 0.82rem; font-weight: 700; color: #64748b; background: #f1f5f9; padding: 3px 10px; border-radius: 999px;">📌 ${currentItem.source}</span>` : ''}
                         </div>
 
                         <!-- Textarea -->
                         <div class="dictation-input-wrapper">
-                            <textarea id="dict-input-text" class="dictation-textarea" placeholder="Type what you hear...">${currResult ? (currResult.userInput || '') : ''}</textarea>
+                            <textarea id="dict-input-text" class="dictation-textarea" placeholder="Nhập câu bạn nghe được...">${currResult ? (currResult.userInput || '') : ''}</textarea>
                             <div class="dictation-input-footer">
                                 <span class="dictation-key-hint">Nhấn <kbd>Enter</kbd> để kiểm tra &bull; <kbd>Alt + R</kbd> nghe lại</span>
                             </div>
@@ -10888,8 +10888,8 @@ document.addEventListener("DOMContentLoaded", () => {
                         <!-- Actions -->
                         <div class="dictation-actions-row">
                             ${!currResult || (!currResult.checked && !currResult.skipped) ? `
-                                <button class="dict-btn-primary" id="dict-check-btn">Check</button>
-                                <button class="dict-btn-secondary" id="dict-skip-btn">Skip</button>
+                                <button class="dict-btn-primary" id="dict-check-btn">Kiểm tra</button>
+                                <button class="dict-btn-secondary" id="dict-skip-btn">Bỏ qua</button>
                             ` : `
                                 <button class="dict-btn-primary" id="dict-next-question-btn">Tiếp tục câu tiếp (Enter) &rarr;</button>
                                 <button class="dict-btn-secondary" id="dict-retry-btn">Làm lại câu này</button>
@@ -11009,8 +11009,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
                         <div class="dictation-actions-row">
                             ${!svChecked ? `
-                                <button class="dict-btn-primary" id="sv-check-btn">Check</button>
-                                <button class="dict-btn-secondary" id="sv-skip-btn">Skip</button>
+                                <button class="dict-btn-primary" id="sv-check-btn">Kiểm tra</button>
+                                <button class="dict-btn-secondary" id="sv-skip-btn">Bỏ qua</button>
                             ` : `
                                 <button class="dict-btn-primary" id="sv-next-q-btn">Tiếp tục câu tiếp (Enter) &rarr;</button>
                                 <button class="dict-btn-secondary" id="sv-retry-btn">Làm lại câu này</button>
@@ -11050,7 +11050,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <div class="dictation-transcript-card">
                         <div class="dictation-transcript-header">
                             <div>
-                                <h4 style="font-size: 1.18rem; font-weight: 800; margin: 0 0 4px; color: #0f172a;">Full Transcript &bull; ${items.length} câu</h4>
+                                <h4 style="font-size: 1.18rem; font-weight: 800; margin: 0 0 4px; color: #0f172a;">Toàn bộ câu &bull; ${items.length} câu</h4>
                                 <span style="font-size: 0.9rem; color: #64748b;">Nghe từng câu rời (không đọc A, B, C, D) và chọn câu bất kỳ để luyện chép chính tả</span>
                             </div>
                             <span class="dictation-badge-progress">${completedCount}/${items.length} đã làm</span>
@@ -11090,9 +11090,9 @@ document.addEventListener("DOMContentLoaded", () => {
             container.innerHTML = `
                 <div class="dictation-wrapper">
                     <div class="dictation-subtabs">
-                        <button class="dictation-subtab-btn ${activeSubTab === 'dictation' ? 'active' : ''}" data-subtab="dictation">Dictation</button>
+                        <button class="dictation-subtab-btn ${activeSubTab === 'dictation' ? 'active' : ''}" data-subtab="dictation">Chép chính tả</button>
                         ${isP1SV ? `<button class="dictation-subtab-btn ${activeSubTab === 'sv' ? 'active' : ''}" data-subtab="sv">Điền chỗ trống</button>` : ''}
-                        <button class="dictation-subtab-btn ${activeSubTab === 'transcript' ? 'active' : ''}" data-subtab="transcript">Full transcript (${items.length} câu)</button>
+                        <button class="dictation-subtab-btn ${activeSubTab === 'transcript' ? 'active' : ''}" data-subtab="transcript">Toàn bộ câu (${items.length} câu)</button>
                     </div>
                     <div id="dictation-subview-content">
                         ${contentHtml}
