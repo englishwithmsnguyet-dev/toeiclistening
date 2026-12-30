@@ -5335,7 +5335,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 qCard.style.padding = "24px";
                 
                 const choicesHtml = renderChoicesHtml(ex, false);
-                const questionTextHtml = renderQuestionTextHtml(ex, `ex-single-${ex.slide_index}`, `<strong>EXAMPLE ${exIdx + 1}:</strong> `);
+                const questionTextHtml = renderQuestionTextHtml(ex, `ex-single-${ex.slide_index}`, `<strong><span style="color: #FF0000;">EXAMPLE ${String(exIdx + 1).padStart(2, "0")}</span></strong><br>`);
                 
                 let explanationHtml = "";
                 if (ex.explanation) {
@@ -12198,7 +12198,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 qCard.style.padding = "24px";
                 
                 const choicesHtml = renderChoicesHtml(ex, false);
-                const questionTextHtml = renderQuestionTextHtmlP4(ex, `ex-single-${ex.slide_index}`, `<strong>EXAMPLE ${exIdx + 1}:</strong> `);
+                const questionTextHtml = renderQuestionTextHtmlP4(ex, `ex-single-${ex.slide_index}`, `<strong><span style="color: #FF0000;">EXAMPLE ${String(exIdx + 1).padStart(2, "0")}</span></strong><br>`);
                 
                 let explanationHtml = "";
                 if (ex.explanation) {
