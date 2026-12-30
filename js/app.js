@@ -844,7 +844,7 @@ document.addEventListener("DOMContentLoaded", () => {
             type: "group",
             title: "5. Kết hợp hình ảnh",
             items: [
-                { id: "dang_visual_questions", title: "5.1. Luyện tập" }
+                { id: "dang_visual_questions", title: "5.1. Câu hỏi hình ảnh" }
             ]
         }
     ];

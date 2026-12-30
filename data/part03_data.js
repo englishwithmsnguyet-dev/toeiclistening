@@ -5613,7 +5613,7 @@ window.part03Data = [
   },
   {
     "id": "dang_visual_questions",
-    "title": "5.1 - Kết hợp hình ảnh (Luyện tập)",
+    "title": "5.1 - Câu hỏi Kết hợp hình ảnh (Graphics)",
     "parent_title": "V. KẾT HỢP HÌNH ẢNH",
     "type": "subsection",
     "theory": [
