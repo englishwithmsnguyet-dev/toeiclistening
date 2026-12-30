@@ -5551,3 +5551,74 @@ body:not(.light-mode) .p2-theory-card [style*="color:#dc2626"] {
 body:not(.light-mode) .transcript-sentence.is-playing {
     background-color: rgba(167, 206, 194, 0.2);
 }
+
+
+/* Part 01 Subject + Verb Fill-in-the-blank */
+.dict-sv-prompt {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 16px 0;
+}
+.dict-sv-label {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+.dict-sv-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.18rem;
+    font-weight: 600;
+    line-height: 1.7;
+    color: var(--text-main);
+}
+.dict-sv-input {
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 9px;
+    border: 2px solid var(--border-hover);
+    background: var(--bg-card);
+    color: var(--text-main);
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.dict-sv-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.dict-sv-input.is-ok {
+    border-color: #16a34a;
+    background: rgba(22, 163, 74, 0.08);
+    color: #15803d;
+}
+.dict-sv-input.is-bad {
+    border-color: #dc2626;
+    background: rgba(220, 38, 38, 0.08);
+    color: #b91c1c;
+}
+.dict-sv-answer-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.dict-sv-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #fef3c7;
+    color: #112a26;
+    font-size: 0.92rem;
+}
+body:not(.light-mode) .dict-sv-pill {
+    background: rgba(226, 177, 91, 0.22);
+    color: #fef3c7;
+}
