@@ -3806,7 +3806,7 @@ window.part03Data = [
           "D": "It is affecting specialty shops."
         },
         "answer": "D",
-        "audio": "E26-T02-38-40-conv.mp3",
+        "audio": "E26-T02-38-40-conv.mp3?v=2",
         "transcript": [
           "M: Back to our podcast with special guest Kimberly Stuart, who's currently advising our city on business development projects. Before the break, we promised to address the decline of shopping downtown.",
           "W: Yes—and it's been the worst at the kind of stores that sell unique items like antiques and jewelry. These items have always been purchased at brick-and-mortar stores but are now being purchased mostly online.",
@@ -3818,15 +3818,15 @@ window.part03Data = [
           "A": "Nó rẻ hơn so với mua trực tiếp.",
           "B": "Nó làm cho việc mua sắm trở thành một trải nghiệm xã hội.",
           "C": "Nó đang làm giảm vấn đề giao thông trong thành phố.",
-          "D": "Nó đang ảnh hưởng đến các cửa hàng đặc sản."
+          "D": "Nó đang ảnh hưởng đến các cửa hàng chuyên doanh."
         },
         "vietnamese_transcript": [
-          "M: Quay lại podcast của chúng tôi với vị khách đặc biệt Kimberly Stuart, (38 tuổi), người hiện đang cố vấn cho thành phố của chúng ta về các dự án phát triển kinh doanh. Trước kỳ nghỉ, chúng tôi đã hứa sẽ giải quyết tình trạng suy giảm hoạt động mua sắm ở trung tâm thành phố.",
-          "W: Có—và đó là điều tồi tệ nhất ở loại cửa hàng bán các mặt hàng độc đáo như đồ cổ và đồ trang sức. Những mặt hàng này luôn được mua tại các cửa hàng truyền thống nhưng hiện nay hầu hết được mua trực tuyến.",
+          "M: Quay lại với podcast của chúng tôi cùng khách mời đặc biệt Kimberly Stuart, người hiện đang cố vấn cho thành phố về các dự án phát triển kinh doanh. Trước giờ giải lao, chúng ta đã hẹn sẽ bàn về tình trạng suy giảm hoạt động mua sắm ở trung tâm thành phố.",
+          "W: Đúng vậy—và tình trạng nặng nhất là ở những cửa hàng bán các mặt hàng đặc thù như đồ cổ và đồ trang sức. Những mặt hàng này trước đây luôn được mua tại các cửa hàng truyền thống nhưng hiện nay hầu hết được mua trực tuyến.",
           "M: Vậy những cửa hàng đó có tương lai không?",
-          "W: Tôi nghĩ họ làm vậy, đặc biệt nếu chúng ta quan tâm đến việc tổ chức các hoạt động cộng đồng trực tiếp ở trung tâm thành phố, chẳng hạn như các buổi hòa nhạc hoặc lễ hội. Khi mọi người đi dạo quanh thị trấn, họ có thể sẽ ghé qua các cửa hàng—và mua hàng."
+          "W: Tôi nghĩ là có, đặc biệt nếu chúng ta chú trọng tổ chức các hoạt động cộng đồng trực tiếp ở trung tâm thành phố, chẳng hạn như các buổi hòa nhạc hoặc lễ hội. Khi mọi người đi dạo quanh phố, họ sẽ có xu hướng ghé qua các cửa hàng—và mua hàng."
         ],
-        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nó đang ảnh hưởng đến các cửa hàng đặc sản.</em>).<br><div style='margin-top: 8px; border-left: 3px solid #3b82f6; padding-left: 10px; background: rgba(59, 130, 246, 0.02); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes—and it's been the worst at the kind of stores that sell unique items like antiques and jewelry. These items have always been purchased at brick-and-mortar stores but are now being purchased mostly online.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Có—và đó là điều tồi tệ nhất ở loại cửa hàng bán các mặt hàng độc đáo như đồ cổ và đồ trang sức. Những mặt hàng này luôn được mua tại các cửa hàng truyền thống nhưng hiện nay hầu hết được mua trực tuyến.\"</span></div>"
+        "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ D</strong> (<em>Nó đang ảnh hưởng đến các cửa hàng chuyên doanh.</em>).<br><div style='margin-top: 8px; border-left: 3px solid var(--accent); padding-left: 10px; background: var(--accent-soft); padding-top: 4px; padding-bottom: 4px;'><strong>Từ khóa trong bài nghe:</strong><br><span style='color: var(--text-main); font-weight: 500;'>\"Yes—and it's been the worst at the kind of stores that sell unique items like antiques and jewelry. These items have always been purchased at brick-and-mortar stores but are now being purchased mostly online.\"</span><br><span style='color: var(--text-muted); font-size: 0.9rem;'>→ \"Đúng vậy—và tình trạng nặng nhất là ở những cửa hàng bán các mặt hàng đặc thù như đồ cổ và đồ trang sức. Những mặt hàng này trước đây luôn được mua tại các cửa hàng truyền thống nhưng hiện nay hầu hết được mua trực tuyến.\"</span></div>"
       },
       {
         "slide_index": 2645,
