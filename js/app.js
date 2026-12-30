@@ -10804,7 +10804,7 @@ document.addEventListener("DOMContentLoaded", () => {
                                     / ${items.length}
                                 </span>
                                 <button class="dictation-arrow-btn" id="dict-next-btn" title="Câu tiếp theo" ${currentIndex === items.length - 1 ? 'disabled' : ''}>
-                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6 6 6"/></svg>
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
                                 </button>
                             </div>
                             <div class="dictation-header-right">
@@ -10909,13 +10909,15 @@ document.addEventListener("DOMContentLoaded", () => {
                 const sStateCls = svRes && svRes.checked ? (svRes.sOk ? 'is-ok' : 'is-bad') : '';
                 const vStateCls = svRes && svRes.checked ? (svRes.vOk ? 'is-ok' : 'is-bad') : '';
 
+                const sCleanW = svParts ? Math.max(96, Math.min(250, svParts.subj.length * 11 + 18)) : 120;
+                const vCleanW = (svParts && !svParts.combined) ? Math.max(88, Math.min(230, svParts.verb.length * 11 + 18)) : 110;
                 const svSentenceHtml = svParts ? (
                     svParts.combined ? `
-                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sInputW}px;" placeholder="Chủ ngữ + Động từ" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
+                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sCleanW}px;" aria-label="Chỗ trống 1" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
                         <span class="dict-sv-rest">${svParts.rest}</span>
                     ` : `
-                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sInputW}px;" placeholder="Chủ ngữ (S)" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
-                        <input type="text" id="sv-input-v" class="dict-sv-input ${vStateCls}" style="width: ${vInputW}px;" placeholder="Động từ (V)" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userV) : ''}">
+                        <input type="text" id="sv-input-s" class="dict-sv-input ${sStateCls}" style="width: ${sCleanW}px;" aria-label="Chỗ trống 1" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userS) : ''}">
+                        <input type="text" id="sv-input-v" class="dict-sv-input ${vStateCls}" style="width: ${vCleanW}px;" aria-label="Chỗ trống 2" autocomplete="off" spellcheck="false" value="${svRes ? escAttr(svRes.userV) : ''}">
                         <span class="dict-sv-rest">${svParts.rest}</span>
                     `
                 ) : `<span class="dict-sv-rest">${cleanDisplaySentence}</span>`;
@@ -10934,7 +10936,7 @@ document.addEventListener("DOMContentLoaded", () => {
                                     / ${items.length}
                                 </span>
                                 <button class="dictation-arrow-btn" id="sv-next-btn" title="Câu tiếp theo" ${currentIndex === items.length - 1 ? 'disabled' : ''}>
-                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6 6 6"/></svg>
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
                                 </button>
                             </div>
                             <div class="dictation-header-right">
@@ -10942,11 +10944,11 @@ document.addEventListener("DOMContentLoaded", () => {
                             </div>
                         </div>
 
-                        <div class="dictation-audio-bar">
+                        <div class="dictation-audio-player">
                             <button class="dict-play-btn" id="dict-audio-play" title="Phát / Tạm dừng (Alt+R)">
-                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
                             </button>
-                            <span id="dict-time-display" class="dict-time-text">0:00 / 0:00</span>
+                            <span id="dict-time-display" class="dict-time-display">0:00 / 0:00</span>
                             <input type="range" id="dict-scrubber" class="dict-scrubber" min="0" max="100" value="0" step="0.1">
                             <div class="dict-player-controls-right">
                                 <button class="dict-ctrl-btn" id="dict-replay-btn" title="Nghe lại câu này (Alt+R)">
@@ -10963,11 +10965,9 @@ document.addEventListener("DOMContentLoaded", () => {
                         </div>
 
                         <div class="dict-sv-prompt">
-                            <div class="dict-sv-label">Nghe và điền <strong>Chủ ngữ (S)</strong>${svParts && !svParts.combined ? ' và <strong>Động từ (V)</strong>' : ' + Động từ'}:</div>
+                            <div class="dict-sv-label">Nghe và điền vào chỗ trống</div>
                             <div class="dict-sv-line">${svSentenceHtml}</div>
-                            <div class="dictation-input-footer" style="margin-top: 10px;">
-                                <span class="dictation-key-hint"><kbd>Enter</kbd> chuyển ô / kiểm tra &bull; <kbd>Alt + R</kbd> nghe lại &bull; chấp nhận dạng viết tắt (vd: <em>She's</em> / <em>She is</em>)</span>
-                            </div>
+                            <div class="dict-sv-hint"><kbd>Enter</kbd> chuyển ô / kiểm tra &nbsp;&middot;&nbsp; <kbd>Alt + R</kbd> nghe lại</div>
                         </div>
 
                         <div class="dictation-actions-row">
@@ -10991,17 +10991,11 @@ document.addEventListener("DOMContentLoaded", () => {
                                         </span>
                                     `}
                                 </div>
-                                ${svParts ? `
-                                    <div class="dict-sv-answer-row">
-                                        <span class="dict-sv-pill">S: <strong>${svParts.subj}</strong></span>
-                                        ${!svParts.combined ? `<span class="dict-sv-pill">V: <strong>${svParts.verb}</strong></span>` : ''}
-                                    </div>
-                                ` : ''}
                                 <div class="dict-correct-sentence-row">
-                                    <div style="font-size: 0.95rem; font-weight: 700; color: var(--text-muted); margin-bottom: 4px;">Câu đầy đủ:</div>
+                                    <div style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.04em;">Đáp án</div>
                                     <div class="dict-correct-sentence">
                                         <button class="dict-inline-audio-btn" id="dict-result-audio-btn" title="Nghe câu này">🔊</button>
-                                        <span>${cleanDisplaySentence}</span>
+                                        <span>${svParts ? (svParts.combined ? `<mark class="dict-sv-mark">${svParts.subj}</mark>${svParts.rest}` : `<mark class="dict-sv-mark">${svParts.subj}</mark> <mark class="dict-sv-mark">${svParts.verb}</mark>${svParts.rest}`) : cleanDisplaySentence}</span>
                                     </div>
                                 </div>
                                 ${currentItem.vi ? `
@@ -11060,7 +11054,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="dictation-wrapper">
                     <div class="dictation-subtabs">
                         <button class="dictation-subtab-btn ${activeSubTab === 'dictation' ? 'active' : ''}" data-subtab="dictation">Dictation</button>
-                        ${isP1SV ? `<button class="dictation-subtab-btn ${activeSubTab === 'sv' ? 'active' : ''}" data-subtab="sv">Điền S + V</button>` : ''}
+                        ${isP1SV ? `<button class="dictation-subtab-btn ${activeSubTab === 'sv' ? 'active' : ''}" data-subtab="sv">Điền chỗ trống</button>` : ''}
                         <button class="dictation-subtab-btn ${activeSubTab === 'transcript' ? 'active' : ''}" data-subtab="transcript">Full transcript (${items.length} câu)</button>
                     </div>
                     <div id="dictation-subview-content">

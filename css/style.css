@@ -2568,9 +2568,9 @@ body:not(.light-mode) .p1-tab-nav-btn:hover {
 }
 
 .p1-tab-nav-btn.active {
-    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+    background: var(--accent-strong) !important;
     color: #ffffff !important;
-    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35) !important;
+    box-shadow: 0 4px 12px rgba(22, 75, 66, 0.25) !important;
     transform: translateY(-1px);
 }
 
@@ -2639,7 +2639,7 @@ body:not(.light-mode) .tb-header-card {
 }
 
 .tb-scope-chip.active {
-    background: #2563eb;
+    background: var(--accent-strong);
     color: #ffffff;
     border-color: #1d4ed8;
     box-shadow: 0 2px 8px rgba(37,99,235,0.25);
@@ -3323,16 +3323,12 @@ body:not(.light-mode) .dictation-subtab-btn:hover {
     background: rgba(255, 255, 255, 0.08);
 }
 
-.dictation-subtab-btn.active {
-    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
-    color: #ffffff !important;
-    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35) !important;
-    transform: translateY(-1px);
-}
-
+.dictation-subtab-btn.active,
 body:not(.light-mode) .dictation-subtab-btn.active {
-    background: linear-gradient(135deg, #0284c7, #2563eb) !important;
+    background: var(--accent-strong) !important;
     color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(22, 75, 66, 0.25) !important;
+    transform: translateY(-1px);
 }
 
 .dictation-card {
@@ -5553,72 +5549,92 @@ body:not(.light-mode) .transcript-sentence.is-playing {
 }
 
 
-/* Part 01 Subject + Verb Fill-in-the-blank */
+/* Part 01 Fill-in-the-blank (clean underline worksheet style) */
+.dict-play-btn:hover {
+    background: #0f3730;
+}
+.dict-scrubber {
+    accent-color: var(--accent-strong);
+}
 .dict-sv-prompt {
-    background: var(--accent-soft);
+    background: var(--bg-card);
     border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 20px 22px;
-    margin: 16px 0;
+    border-radius: 16px;
+    padding: 28px 30px 20px;
+    margin: 20px 0;
 }
 .dict-sv-label {
-    font-size: 0.92rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
     color: var(--text-muted);
-    margin-bottom: 12px;
+    margin-bottom: 18px;
 }
 .dict-sv-line {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    font-size: 1.18rem;
+    align-items: baseline;
+    gap: 10px 10px;
+    font-size: 1.35rem;
     font-weight: 600;
-    line-height: 1.7;
+    line-height: 2;
     color: var(--text-main);
 }
 .dict-sv-input {
     font-family: inherit;
-    font-size: 1.05rem;
+    font-size: 1.28rem;
     font-weight: 700;
-    padding: 6px 12px;
-    border-radius: 9px;
-    border: 2px solid var(--border-hover);
-    background: var(--bg-card);
+    text-align: center;
+    padding: 2px 6px 4px;
+    border: none;
+    border-bottom: 2px solid var(--accent);
+    border-radius: 0;
+    background: var(--accent-soft);
     color: var(--text-main);
     outline: none;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 .dict-sv-input:focus {
-    border-color: var(--accent);
-    box-shadow: 0 0 0 3px var(--accent-soft);
+    border-bottom-color: var(--color-gold);
+    background: rgba(254, 243, 199, 0.45);
+}
+body:not(.light-mode) .dict-sv-input:focus {
+    background: rgba(226, 177, 91, 0.16);
 }
 .dict-sv-input.is-ok {
-    border-color: #16a34a;
-    background: rgba(22, 163, 74, 0.08);
+    border-bottom-color: #16a34a;
+    background: rgba(22, 163, 74, 0.12);
     color: #15803d;
 }
 .dict-sv-input.is-bad {
-    border-color: #dc2626;
-    background: rgba(220, 38, 38, 0.08);
+    border-bottom-color: #dc2626;
+    background: rgba(220, 38, 38, 0.1);
     color: #b91c1c;
 }
-.dict-sv-answer-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 10px;
+.dict-sv-hint {
+    margin-top: 20px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
 }
-.dict-sv-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    padding: 4px 12px;
-    border-radius: 999px;
+.dict-sv-hint kbd {
+    display: inline-block;
+    padding: 1px 6px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    border-radius: 5px;
+    border: 1px solid var(--border-hover);
+    background: var(--bg-main);
+    color: var(--text-main);
+}
+.dict-sv-mark {
     background: #fef3c7;
     color: #112a26;
-    font-size: 0.92rem;
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-weight: 700;
 }
-body:not(.light-mode) .dict-sv-pill {
+body:not(.light-mode) .dict-sv-mark {
     background: rgba(226, 177, 91, 0.22);
     color: #fef3c7;
 }
