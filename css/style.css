@@ -5638,3 +5638,5 @@ body:not(.light-mode) .dict-sv-mark {
     background: rgba(226, 177, 91, 0.22);
     color: #fef3c7;
 }
+
+.dict-sv-rest.glue-left { margin-left: -8px; }
