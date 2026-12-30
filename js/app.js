@@ -2600,6 +2600,24 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
                 </div>
 
+                <div class="rules-header">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--accent-ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    <span>ĐỀ THI THỰC TẾ MẪU (ETS 2026 – TEST 1)</span>
+                </div>
+                <div class="overview-samples-grid">
+                    <figure class="overview-sample-card">
+                        <figcaption>Hướng dẫn &amp; dạng câu hỏi thường (Câu 32–34, 38–40)</figcaption>
+                        <div class="overview-sample-img-wrap">
+                            <img src="data/graphics/overview_p3_sample_ets26.png" alt="Hướng dẫn &amp; dạng câu hỏi thường (Câu 32–34, 38–40)" loading="lazy">
+                        </div>
+                    </figure>
+                    <figure class="overview-sample-card">
+                        <figcaption>Dạng câu hỏi kết hợp bảng biểu / hình ảnh (Câu 62–64)</figcaption>
+                        <div class="overview-sample-img-wrap">
+                            <img src="data/graphics/overview_p3_graphic_ets26.png" alt="Dạng câu hỏi kết hợp bảng biểu / hình ảnh (Câu 62–64)" loading="lazy">
+                        </div>
+                    </figure>
+                </div>
             `;
             return;
         }
@@ -12047,6 +12065,24 @@ document.addEventListener("DOMContentLoaded", () => {
                         <h4>Tận Dụng Thời Gian Chờ</h4>
                         <p>Trong khi băng đọc câu hỏi, hãy tranh thủ đánh dấu đáp án và <strong>đọc trước bộ câu hỏi tiếp theo</strong> để dự đoán nội dung bài nói sắp nghe.</p>
                     </div>
+                </div>
+                <div class="rules-header">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="var(--accent-ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    <span>ĐỀ THI THỰC TẾ MẪU (ETS 2026 – TEST 1)</span>
+                </div>
+                <div class="overview-samples-grid">
+                    <figure class="overview-sample-card">
+                        <figcaption>Hướng dẫn &amp; dạng câu hỏi thường (Câu 71–73, 77–79)</figcaption>
+                        <div class="overview-sample-img-wrap">
+                            <img src="data/graphics/overview_p4_sample_ets26.png" alt="Hướng dẫn &amp; dạng câu hỏi thường (Câu 71–73, 77–79)" loading="lazy">
+                        </div>
+                    </figure>
+                    <figure class="overview-sample-card">
+                        <figcaption>Dạng câu hỏi kết hợp bảng biểu / hình ảnh (Câu 95–97)</figcaption>
+                        <div class="overview-sample-img-wrap">
+                            <img src="data/graphics/overview_p4_graphic_ets26.png" alt="Dạng câu hỏi kết hợp bảng biểu / hình ảnh (Câu 95–97)" loading="lazy">
+                        </div>
+                    </figure>
                 </div>
             `;
             return;
