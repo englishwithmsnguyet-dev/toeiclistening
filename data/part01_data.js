@@ -1591,7 +1591,7 @@ window.part01Data = [
         "practice": {
           "options": [
             "Some travelers are seated in a waiting area.",
-            "Some workers are setting up partition.",
+            "Some workers are setting up partitions.",
             "One of the women is handing out tickets.",
             "One of the men is approaching a counter."
           ],
@@ -1665,7 +1665,7 @@ window.part01Data = [
             "They're looking into a copy machine.",
             "They're posting notices on a board.",
             "They're putting some papers in a file.",
-            "They're moving equipment out of the room."
+            "They're moving equipment out of a room."
           ],
           "answer": "A",
           "vocab": [
@@ -2158,7 +2158,7 @@ window.part01Data = [
           "options": [
             "<span style=\"color: #0070C0;\"></span><span style=\"color: #0070C0;\">Some customers </span><span style=\"color: #FF0000;\">are leaving </span><span style=\"color: #0070C0;\">a shop.</span>",
             "<span style=\"color: #0070C0;\"></span><span style=\"color: #0070C0;\">A seating area </span><span style=\"color: #FF0000;\">is decorated </span><span style=\"color: #0070C0;\">with plants.</span>",
-            "<span style=\"color: #0070C0;\"></span><span style=\"color: #0070C0;\">A worker </span><span style=\"color: #FF0000;\">is fixing </span><span style=\"color: #0070C0;\">some light fixtures.</span>",
+            "<span style=\"color: #0070C0;\"></span><span style=\"color: #0070C0;\">A worker </span><span style=\"color: #FF0000;\">is repairing </span><span style=\"color: #0070C0;\">some light fixtures.</span>",
             "<span style=\"color: #0070C0;\"></span><span style=\"color: #0070C0;\">A bench </span><span style=\"color: #FF0000;\">is being moved </span><span style=\"color: #0070C0;\">into a corner.</span>"
           ],
           "answer": "B",
@@ -6260,7 +6260,7 @@ window.part01Data = [
               "A": "He's standing on a rug.",
               "B": "He's turning a doorknob.",
               "C": "He's climbing a ladder.",
-              "D": "He's painting a wall. 1."
+              "D": "He's painting a wall."
             },
             "answer": "C",
             "vocabulary": [
@@ -6321,7 +6321,7 @@ window.part01Data = [
                 "vi": "bức tường"
               }
             ],
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong><br><br><b>Transcript:</b><br>(A) He's standing on a rug.<br><i>(A) Anh ấy đang đứng trên một tấm thảm.</i><br>(B) He's turning a doorknob.<br><i>(B) Anh ấy đang xoay tay nắm cửa.</i><br>(C) He's climbing a ladder.<br><i>(C) Anh ấy đang leo lên một cái thang.</i><br>(D) He's painting a wall. 1.<br><i>(D) Anh ấy đang sơn một bức tường.</i><br>",
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ C</strong><br><br><b>Transcript:</b><br>(A) He's standing on a rug.<br><i>(A) Anh ấy đang đứng trên một tấm thảm.</i><br>(B) He's turning a doorknob.<br><i>(B) Anh ấy đang xoay tay nắm cửa.</i><br>(C) He's climbing a ladder.<br><i>(C) Anh ấy đang leo lên một cái thang.</i><br>(D) He's painting a wall.<br><i>(D) Anh ấy đang sơn một bức tường.</i><br>",
             "vietnamese_choices": {
               "A": "Anh ấy đang đứng trên một tấm thảm.",
               "B": "Anh ấy đang xoay tay nắm cửa.",
@@ -6736,10 +6736,10 @@ window.part01Data = [
             "slide_index": 56,
             "question": "Look at the picture and choose the statement that best describes it.",
             "choices": {
-              "A": "She is opening an umbrella over a dining area.",
-              "B": "She is standing on the patio near the house.",
-              "C": "She is taking a tool out of a storage cupboard.",
-              "D": "She is picking up some cushions off the ground."
+              "A": "She's opening an umbrella over a dining area.",
+              "B": "She's standing on a patio near a house.",
+              "C": "She's taking a tool out of a storage cupboard.",
+              "D": "She's picking up some cushions off the ground."
             },
             "answer": "B",
             "vocabulary": [
@@ -6800,12 +6800,12 @@ window.part01Data = [
                 "vi": "cái nệm"
               }
             ],
-            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong><br><br><b>Transcript:</b><br>(A) She is opening an umbrella over a dining area.<br><i>(A) Họ đang cào vài chiếc lá.</i><br>(B) She is standing on the patio near the house.<br><i>(B) Cô ấy đang xúc đất vào một cái túi.</i><br>(C) She is taking a tool out of a storage cupboard.<br><i>(C) Họ đang làm việc trong vườn.</i><br>(D) She is picking up some cushions off the ground.<br><i>(D) Họ đang tưới hoa.</i><br>",
+            "explanation": "<strong style='color: var(--success);'>ĐÁP ÁN ĐÚNG LÀ B</strong><br><br><b>Transcript:</b><br>(A) She's opening an umbrella over a dining area.<br><i>(A) Cô ấy đang mở một chiếc ô phía trên khu vực ăn uống.</i><br>(B) She's standing on a patio near a house.<br><i>(B) Cô ấy đang đứng trên sân hiên gần ngôi nhà.</i><br>(C) She's taking a tool out of a storage cupboard.<br><i>(C) Cô ấy đang lấy một dụng cụ ra khỏi tủ chứa đồ.</i><br>(D) She's picking up some cushions off the ground.<br><i>(D) Cô ấy đang nhặt một vài chiếc đệm từ dưới đất lên.</i><br>",
             "vietnamese_choices": {
-              "A": "Họ đang cào vài chiếc lá.",
-              "B": "Cô ấy đang xúc đất vào một cái túi.",
-              "C": "Họ đang làm việc trong vườn.",
-              "D": "Họ đang tưới hoa."
+              "A": "Cô ấy đang mở một chiếc ô phía trên khu vực ăn uống.",
+              "B": "Cô ấy đang đứng trên sân hiên gần ngôi nhà.",
+              "C": "Cô ấy đang lấy một dụng cụ ra khỏi tủ chứa đồ.",
+              "D": "Cô ấy đang nhặt một vài chiếc đệm từ dưới đất lên."
             }
           }
         ]
