@@ -475,12 +475,12 @@ body.light-mode .sidebar-submenu {
 .submenu-item.group-item {
     padding-left: 28px;
     font-size: 0.82rem;
-    border-left: 1px solid var(--border);
+    border-left: none;
     margin-left: 14px;
 }
 
 body.light-mode .submenu-item.group-item {
-    border-left: 1px solid var(--border);
+    border-left: none;
 }
 
 .sidebar-group-header {
@@ -4254,7 +4254,7 @@ body.light-mode .sidebar-group-header {
     font-weight: 500 !important;
     padding: 8px 12px;
     border-radius: 8px;
-    border-left: 2px solid transparent;
+    border: 1px solid transparent;
 }
 .submenu-item:hover {
     padding-left: 14px;
@@ -4264,7 +4264,7 @@ body.light-mode .sidebar-group-header {
 body.light-mode .submenu-item.active {
     color: var(--accent-ink) !important;
     background: var(--accent-soft);
-    border-left: 2px solid var(--accent);
+    border: 1px solid var(--border-hover);
 }
 .submenu-item.group-item {
     margin-left: 10px;
@@ -4870,7 +4870,8 @@ body.light-mode .nav-item.active {
 body.light-mode .submenu-item.active {
     color: var(--accent-ink) !important;
     background: var(--accent-soft) !important;
-    border-left: 2px solid var(--accent) !important;
+    border: 1px solid var(--border-hover) !important;
+    border-left: 1px solid var(--border-hover) !important;
 }
 #openBackupModalBtn {
     background: var(--accent-soft) !important;

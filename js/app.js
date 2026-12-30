@@ -809,42 +809,42 @@ document.addEventListener("DOMContentLoaded", () => {
             type: "group",
             title: "1. Câu hỏi bối cảnh",
             items: [
-                { id: "dang_01_topic", title: "1. Chủ đề" },
-                { id: "dang_01_location", title: "2. Địa điểm" },
-                { id: "dang_01_identity", title: "3. Nghề nghiệp" }
+                { id: "dang_01_topic", title: "1.1. Chủ đề" },
+                { id: "dang_01_location", title: "1.2. Địa điểm" },
+                { id: "dang_01_identity", title: "1.3. Nghề nghiệp" }
             ]
         },
         {
             type: "group",
             title: "2. Câu hỏi thông tin chi tiết",
             items: [
-                { id: "dang_02_problem", title: "1. Vấn đề" },
-                { id: "dang_02_why", title: "2. Lý do / Mục đích" },
-                { id: "dang_02_what_say", title: "3. Thông tin đề cập" },
-                { id: "dang_02_what_according", title: "4. According to..." }
+                { id: "dang_02_problem", title: "2.1. Vấn đề" },
+                { id: "dang_02_why", title: "2.2. Lý do / Mục đích" },
+                { id: "dang_02_what_say", title: "2.3. Thông tin đề cập" },
+                { id: "dang_02_what_according", title: "2.4. According to..." }
             ]
         },
         {
             type: "group",
             title: "3. Chức năng giao tiếp",
             items: [
-                { id: "dang_02_what_request", title: "1. Yêu cầu" },
-                { id: "dang_02_what_suggest", title: "2. Gợi ý / Đề xuất" }
+                { id: "dang_02_what_request", title: "3.1. Yêu cầu" },
+                { id: "dang_02_what_suggest", title: "3.2. Gợi ý / Đề xuất" }
             ]
         },
         {
             type: "group",
             title: "4. Câu hỏi suy luận",
             items: [
-                { id: "dang_02_what_do_next", title: "1. Hành động tiếp theo" },
-                { id: "dang_02_what_imply", title: "2. Ngụ ý" }
+                { id: "dang_02_what_do_next", title: "4.1. Hành động tiếp theo" },
+                { id: "dang_02_what_imply", title: "4.2. Ngụ ý" }
             ]
         },
         {
             type: "group",
             title: "5. Kết hợp hình ảnh",
             items: [
-                { id: "dang_visual_questions", title: "1. Luyện tập" }
+                { id: "dang_visual_questions", title: "5.1. Luyện tập" }
             ]
         }
     ];
@@ -2125,13 +2125,13 @@ document.addEventListener("DOMContentLoaded", () => {
         if (foundNode) {
             displayTitle = foundNode.title;
         } else if (section.type === "topic" || section.type === "test") {
-            parentText = "Luyện tập ETS 2026";
+            parentText = "Luyện tập ETS 2024";
             displayTitle = section.title;
         }
         
         breadParent.textContent = parentText;
         breadCurrent.textContent = displayTitle;
-        panelTitle.textContent = displayTitle;
+        panelTitle.textContent = section.title;
         
         const hasTheory = section.theory && section.theory.length > 0;
         const theoryTabBtn = document.getElementById("sec-btn-theory");
@@ -8139,7 +8139,7 @@ document.addEventListener("DOMContentLoaded", () => {
         part1Panel.innerHTML = `
             <div class="panel-header" style="padding-bottom: ${showTabs ? '0' : '20px'};">
                 <div class="breadcrumbs">
-                    <span>PART 01: PHOTOGRAPHS</span> &nbsp;/&nbsp; <span>${sectionData.type === 'test' ? 'LUYỆN TẬP ETS 2026' : (sectionData.id === 'overview' ? 'TỔNG QUAN' : 'DẠNG CÂU HỎI')}</span>
+                    <span>PART 01: PHOTOGRAPHS</span> &nbsp;/&nbsp; <span>${sectionData.type === 'test' ? 'LUYỆN TẬP ETS 2024' : (sectionData.id === 'overview' ? 'TỔNG QUAN' : 'DẠNG CÂU HỎI')}</span>
                     ${targetTab === 'trabai' ? ' &nbsp;/&nbsp; <span style="color: #f59e0b; font-weight: 700;">TRẢ BÀI TỪ VỰNG</span>' : (targetTab === 'dictation' ? ' &nbsp;/&nbsp; <span style="color: var(--accent-ink); font-weight: 700;">NGHE CHÉP CHÍNH TẢ</span>' : '')}
                 </div>
                 <h3 id="panel-title-p1">${sectionData.title}</h3>
@@ -11384,13 +11384,13 @@ document.addEventListener("DOMContentLoaded", () => {
         if (foundNode) {
             displayTitle = foundNode.title;
         } else if (section.type === "topic" || section.type === "test") {
-            parentText = "Luyện tập ETS 2026";
+            parentText = "Luyện tập ETS 2024";
             displayTitle = section.title;
         }
         
         breadParentP4.textContent = parentText;
         breadCurrentP4.textContent = displayTitle;
-        panelTitleP4.textContent = displayTitle;
+        panelTitleP4.textContent = section.title;
         
         const hasTheory = section.theory && section.theory.length > 0;
         const theoryTabBtn = document.getElementById("sec-btn-theory-p4");
