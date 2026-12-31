@@ -13,7 +13,7 @@
 
     
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=2.4.2">
+    <link rel="stylesheet" href="css/style.css?v=2.4.3">
     <link rel="stylesheet" href="flower_garden.css">
 </head>
 <body class="dark-mode">
@@ -34,7 +34,7 @@
             <div class="sidebar-header">
                 <a href="https://www.facebook.com/nguyetpham28" target="_blank" rel="noopener noreferrer" class="sidebar-brand-box" title="Ghé thăm Facebook: English with Miss Nguyet">
                     <div class="sidebar-avatar-wrap" style="position: relative; flex-shrink: 0;">
-                        <img src="miss_nguyet.jpg" alt="Miss Nguyet" style="width: 44px; height: 44px; border-radius: 50% !important; object-fit: cover; object-position: center 20%; border: 2px solid #6366f1; box-shadow: 0 0 10px rgba(99, 102, 241, 0.4); display: block;">
+                        <img src="miss_nguyet.jpg" alt="Miss Nguyet" style="width: 44px; height: 44px; border-radius: 50% !important; object-fit: cover; object-position: center 20%; border: 2px solid var(--accent); box-shadow: 0 2px 10px rgba(22, 75, 66, 0.22); display: block;">
                         <span style="position: absolute; bottom: 1px; right: 1px; width: 10px; height: 10px; border-radius: 50% !important; background: #10b981; border: 2px solid #fff;"></span>
                     </div>
                     <div class="sidebar-brand-text" style="display: flex; flex-direction: column; text-align: left; overflow: hidden;">
@@ -44,28 +44,38 @@
                 </a>
                 <button class="toggle-sidebar-btn" id="toggleSidebarBtn" style="flex-shrink: 0; display: flex; align-items: center; justify-content: center;">
                     <span id="toggleIcon" style="display: flex; align-items: center; justify-content: center; width: 16px; height: 16px;">
-                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17-5-5 5-5M18 17l-5-5 5-5"/></svg>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17-5-5 5-5M18 17l-5-5 5-5"/></svg>
                     </span>
                 </button>
             </div>
             
             <!-- Student Profile -->
-            <div class="sidebar-profile" id="sidebarProfileBox" style="display: none; padding: 12px 20px; border-bottom: 1px solid var(--border); background: rgba(255, 255, 255, 0.01); align-items: center; gap: 0px;">
-                <div class="profile-avatar" id="profileAvatar" style="display: none !important;">H</div>
+            <div class="sidebar-profile" id="sidebarProfileBox" style="display: none; padding: 14px 18px; border-bottom: 1px solid var(--border); align-items: center; gap: 12px;">
+                <div class="profile-avatar" id="profileAvatar">H</div>
                 <div style="display: flex; flex-direction: column; overflow: hidden; flex-grow: 1;">
-                    <span id="sidebarStudentRole" style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; line-height: 1.2;">Học viên</span>
-                    <span id="sidebarStudentName" style="font-weight: 600; font-size: 0.9rem; color: var(--text-main); text-overflow: ellipsis; overflow: hidden; white-space: nowrap; line-height: 1.3;">Nguyễn Văn A</span>
+                    <span id="sidebarStudentRole" style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; line-height: 1.25;">Học viên</span>
+                    <span id="sidebarStudentName" style="font-weight: 700; font-size: 0.92rem; color: var(--text-main); text-overflow: ellipsis; overflow: hidden; white-space: nowrap; line-height: 1.3;">Nguyễn Văn A</span>
                 </div>
-                <button id="changeNameBtn" title="Đổi tên học viên" style="background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 0.95rem; display: flex; align-items: center; justify-content: center; padding: 4px; transition: all 0.2s; flex-shrink: 0;">
-                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="m20.17 5.17-5 5L13 11l.83-2.17 5-5a1 1 0 1 1 1.34 1.34Z"/></svg>
+                <button id="changeNameBtn" title="Đổi tên học viên" style="background: none; border: none; color: var(--text-muted); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 6px; border-radius: 8px; transition: all 0.2s; flex-shrink: 0;">
+                    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="m20.17 5.17-5 5L13 11l.83-2.17 5-5a1 1 0 1 1 1.34 1.34Z"/></svg>
                 </button>
+            </div>
+
+            <!-- Backup & Route Progress Pill -->
+            <div class="sidebar-backup-wrap">
+                <button id="openBackupModalBtn" type="button" class="sidebar-backup-pill" onclick="openListeningBackupModal()" title="Sao lưu & Phục hồi tiến độ">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.9A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M12 12v9"/><path d="m16 16-4-4-4 4"/></svg>
+                    <span class="sidebar-backup-text">Sao lưu tiến độ</span>
+                    <span id="progress-percentage" class="sidebar-backup-badge">0%</span>
+                </button>
+                <div class="sidebar-mini-progress"><div id="progress-bar-fill" class="sidebar-mini-progress-fill" style="width: 0%;"></div></div>
             </div>
             
             <!-- Sidebar Navigation Menu -->
             <nav class="sidebar-nav">
                 <div class="nav-item active" id="navHomeBtn">
                     <span class="nav-item-icon">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" stroke="none"><path d="M12 3.17 3 10.67V20a1 1 0 0 0 1 1h5.5v-6h5v6H20a1 1 0 0 0 1-1v-9.33l-9-7.5Z"/></svg>
                     </span>
                     <span class="nav-item-text">TRANG CHỦ</span>
                 </div>
@@ -73,166 +83,125 @@
                 <!-- Bật/Tắt Đèn (Light/Dark Mode Theme Toggle) -->
                 <div class="nav-item" id="themeToggleBtn">
                     <span class="nav-item-icon" id="themeIcon">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
                     </span>
                     <span class="nav-item-text" id="themeText">TẮT ĐÈN</span>
                 </div>
                 
-                <!-- Route Progress Tracker -->
-                <div class="progress-container" style="padding: 10px 18px 20px 18px; border-bottom: 1px solid var(--border);">
-                    <div class="progress-info" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                        <span class="progress-text" style="font-size: 0.75rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em;">Lộ trình</span>
-                        <span id="progress-percentage" class="progress-percentage" style="font-size: 0.85rem; font-weight: 800; color: var(--color-cyan);">0%</span>
+                <div class="sidebar-part-card">
+                    <div class="nav-item sidebar-part-header" id="navPart1Btn">
+                        <span class="part-num-badge">01</span>
+                        <span class="nav-item-text">PART 01</span>
+                        <span class="part-chevron-wrap" id="part1ExpandIcon">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </span>
                     </div>
-                    <div class="progress-bar-bg" style="height: 6px; background: rgba(255, 255, 255, 0.05); overflow: hidden;">
-                        <div id="progress-bar-fill" class="progress-bar-fill" style="width: 0%; height: 100%; background: linear-gradient(90deg, var(--color-cyan) 0%, var(--color-purple) 100%); transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);"></div>
-                    </div>
-                </div>
-                
-                <div class="sidebar-nav-section-title">CHƯƠNG TRÌNH HỌC</div>
-                
-                <div class="nav-item" id="navPart1Btn">
-                    <span class="nav-item-icon">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
-                    </span>
-                    <span class="nav-item-text">PART 01: PHOTOGRAPHS</span>
-                    <span style="font-size: 0.7rem; color: var(--text-muted); margin-left: auto; display: flex; align-items: center;" id="part1ExpandIcon">
-                        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-                    </span>
-                </div>
-                
-                <!-- Collapsible Submenu Container for Part 1 -->
-                <div class="part1-collapsible-submenu sidebar-part-group" id="part1SubmenuContainer" style="display: none;">
-                    <button type="button" class="sidebar-sub-link" data-overview-part="1">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-                        <span>TỔNG QUAN</span>
-                    </button>
-                    <button type="button" class="sidebar-accordion-btn" data-target="part1-concepts-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                        <span>NỘI DUNG KIẾN THỨC</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="part1-concepts-nav-list" style="display: none;">
-                        <!-- Dynamic submenu items will be inserted here -->
-                    </div>
-                    <button type="button" class="sidebar-accordion-btn" data-target="part1-topics-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                        <span>LUYỆN TẬP</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="part1-topics-nav-list" style="display: none;">
-                        <!-- Dynamic submenu items will be inserted here -->
+                    <div class="part1-collapsible-submenu sidebar-part-group" id="part1SubmenuContainer" style="display: none;">
+                        <button type="button" class="sidebar-sub-link" data-overview-part="1">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                            <span>TỔNG QUAN</span>
+                        </button>
+                        <button type="button" class="sidebar-accordion-btn" data-target="part1-concepts-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            <span>NỘI DUNG KIẾN THỨC</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="part1-concepts-nav-list" style="display: none;"></div>
+                        <button type="button" class="sidebar-accordion-btn" data-target="part1-topics-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                            <span>LUYỆN TẬP</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="part1-topics-nav-list" style="display: none;"></div>
                     </div>
                 </div>
                 
-                <div class="nav-item" id="navPart2Btn">
-                    <span class="nav-item-icon">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
-                    </span>
-                    <span class="nav-item-text">PART 02: QUESTIONS-RESPONSES</span>
-                    <span style="font-size: 0.7rem; color: var(--text-muted); margin-left: auto; display: flex; align-items: center;" id="part2ExpandIcon">
-                        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-                    </span>
-                </div>
-                
-                <!-- Collapsible Submenu Container for Part 2 -->
-                <div class="part2-collapsible-submenu sidebar-part-group" id="part2SubmenuContainer" style="display: none;">
-                    <button type="button" class="sidebar-sub-link" data-overview-part="2">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-                        <span>TỔNG QUAN</span>
-                    </button>
-                    <button type="button" class="sidebar-accordion-btn" data-target="part2-concepts-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                        <span>NỘI DUNG KIẾN THỨC</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="part2-concepts-nav-list" style="display: none;">
-                        <!-- Dynamic submenu items will be inserted here -->
+                <div class="sidebar-part-card">
+                    <div class="nav-item sidebar-part-header" id="navPart2Btn">
+                        <span class="part-num-badge">02</span>
+                        <span class="nav-item-text">PART 02</span>
+                        <span class="part-chevron-wrap" id="part2ExpandIcon">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </span>
                     </div>
-                    <button type="button" class="sidebar-accordion-btn" data-target="part2-practice-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                        <span>LUYỆN TẬP</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="part2-practice-nav-list" style="display: none;">
-                        <!-- Dynamic practice test items (TEST 01 - TEST 10) inserted here -->
+                    <div class="part2-collapsible-submenu sidebar-part-group" id="part2SubmenuContainer" style="display: none;">
+                        <button type="button" class="sidebar-sub-link" data-overview-part="2">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                            <span>TỔNG QUAN</span>
+                        </button>
+                        <button type="button" class="sidebar-accordion-btn" data-target="part2-concepts-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            <span>NỘI DUNG KIẾN THỨC</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="part2-concepts-nav-list" style="display: none;"></div>
+                        <button type="button" class="sidebar-accordion-btn" data-target="part2-practice-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                            <span>LUYỆN TẬP</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="part2-practice-nav-list" style="display: none;"></div>
                     </div>
                 </div>
                 
-                <div class="nav-item" id="navPart3Btn">
-                    <span class="nav-item-icon">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-                    </span>
-                    <span class="nav-item-text">PART 03: SHORT CONVERSATIONS</span>
-                    <span style="font-size: 0.7rem; color: var(--text-muted); margin-left: auto; display: flex; align-items: center;" id="part3ExpandIcon">
-                        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-                    </span>
-                </div>
-                
-                <!-- Collapsible Submenu Container for Part 3 -->
-                <div class="part3-collapsible-submenu sidebar-part-group" id="part3SubmenuContainer" style="display: none;">
-                    <button type="button" class="sidebar-sub-link" data-overview-part="3">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-                        <span>TỔNG QUAN</span>
-                    </button>
-                    <button type="button" class="sidebar-accordion-btn" data-target="concepts-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                        <span>NỘI DUNG KIẾN THỨC</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="concepts-nav-list" style="display: none;">
-                        <!-- Dynamic submenu items will be inserted here -->
+                <div class="sidebar-part-card">
+                    <div class="nav-item sidebar-part-header" id="navPart3Btn">
+                        <span class="part-num-badge">03</span>
+                        <span class="nav-item-text">PART 03</span>
+                        <span class="part-chevron-wrap" id="part3ExpandIcon">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </span>
                     </div>
-                    <button type="button" class="sidebar-accordion-btn" data-target="topics-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                        <span>LUYỆN TẬP</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="topics-nav-list" style="display: none;">
-                        <!-- Dynamic submenu items will be inserted here -->
+                    <div class="part3-collapsible-submenu sidebar-part-group" id="part3SubmenuContainer" style="display: none;">
+                        <button type="button" class="sidebar-sub-link" data-overview-part="3">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                            <span>TỔNG QUAN</span>
+                        </button>
+                        <button type="button" class="sidebar-accordion-btn" data-target="concepts-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            <span>NỘI DUNG KIẾN THỨC</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="concepts-nav-list" style="display: none;"></div>
+                        <button type="button" class="sidebar-accordion-btn" data-target="topics-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                            <span>LUYỆN TẬP</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="topics-nav-list" style="display: none;"></div>
                     </div>
                 </div>
                 
-                <div class="nav-item" id="navPart4Btn">
-                    <span class="nav-item-icon">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                    </span>
-                    <span class="nav-item-text">PART 04: SHORT TALKS</span>
-                    <span style="font-size: 0.7rem; color: var(--text-muted); margin-left: auto; display: flex; align-items: center;" id="part4ExpandIcon">
-                        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-                    </span>
-                </div>
-                
-                <!-- Collapsible Submenu Container for Part 4 -->
-                <div class="part4-collapsible-submenu sidebar-part-group" id="part4SubmenuContainer" style="display: none;">
-                    <button type="button" class="sidebar-sub-link" data-overview-part="4">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-                        <span>TỔNG QUAN</span>
-                    </button>
-                    <button type="button" class="sidebar-accordion-btn" data-target="part4-concepts-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                        <span>NỘI DUNG KIẾN THỨC</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="part4-concepts-nav-list" style="display: none;">
-                        <!-- Dynamic submenu items will be inserted here -->
+                <div class="sidebar-part-card">
+                    <div class="nav-item sidebar-part-header" id="navPart4Btn">
+                        <span class="part-num-badge">04</span>
+                        <span class="nav-item-text">PART 04</span>
+                        <span class="part-chevron-wrap" id="part4ExpandIcon">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </span>
                     </div>
-                    <button type="button" class="sidebar-accordion-btn" data-target="part4-topics-nav-list">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                        <span>LUYỆN TẬP</span>
-                        <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
-                    <div class="sidebar-submenu sidebar-accordion-body" id="part4-topics-nav-list" style="display: none;">
-                        <!-- Dynamic submenu items will be inserted here -->
+                    <div class="part4-collapsible-submenu sidebar-part-group" id="part4SubmenuContainer" style="display: none;">
+                        <button type="button" class="sidebar-sub-link" data-overview-part="4">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                            <span>TỔNG QUAN</span>
+                        </button>
+                        <button type="button" class="sidebar-accordion-btn" data-target="part4-concepts-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            <span>NỘI DUNG KIẾN THỨC</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="part4-concepts-nav-list" style="display: none;"></div>
+                        <button type="button" class="sidebar-accordion-btn" data-target="part4-topics-nav-list">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                            <span>LUYỆN TẬP</span>
+                            <svg class="acc-chevron" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                        <div class="sidebar-submenu sidebar-accordion-body" id="part4-topics-nav-list" style="display: none;"></div>
                     </div>
                 </div>
             </nav>
-            <div style="padding: 12px 18px 15px; border-top: 1px solid var(--border); margin-top: auto; display: flex; flex-direction: column; gap: 8px;">
-                <button id="openBackupModalBtn" type="button" onclick="openListeningBackupModal()" style="width: 100%; padding: 9px 10px; background: rgba(99, 102, 241, 0.14); color: var(--text-main); border: 1px solid rgba(99, 102, 241, 0.35); border-radius: 8px; cursor: pointer; font-size: 0.84rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 7px; transition: all 0.2s;">
-                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                    <span>Sao lưu tiến độ</span>
-                </button>
-                <button id="resetProgressBtn" style="width: 100%; padding: 8px; background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); border-radius: 8px; cursor: pointer; font-size: 0.84rem; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.2s;" onmouseover="this.style.background='rgba(239, 68, 68, 0.15)'" onmouseout="this.style.background='rgba(239, 68, 68, 0.1)'">
+            <div style="padding: 10px 18px 14px; border-top: 1px solid var(--border); margin-top: auto;">
+                <button id="resetProgressBtn" style="width: 100%; padding: 8px; background: rgba(239, 68, 68, 0.08); color: #dc2626; border: 1px solid rgba(239, 68, 68, 0.2); border-radius: 10px; cursor: pointer; font-size: 0.82rem; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 7px; transition: all 0.2s;" onmouseover="this.style.background='rgba(239, 68, 68, 0.14)'" onmouseout="this.style.background='rgba(239, 68, 68, 0.08)'">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
                     Xóa lịch sử làm bài
                 </button>
@@ -762,7 +731,7 @@
     <script src="data/part03_timestamps.js?v=1.0.0"></script>
     <script src="data/part04_timestamps.js?v=1.1.0"></script>
     <script src="js/clickable_transcript.js?v=1.0.0"></script>
-    <script src="js/app.js?v=1.5.6_p4upgrade"></script>
+    <script src="js/app.js?v=1.5.7_sidebar"></script>
     <!-- Flower Garden for TOEIC -->
     <script src="flower_definitions.js"></script>
     <script src="flower_garden.js"></script>

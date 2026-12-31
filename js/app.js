@@ -1205,42 +1205,54 @@ document.addEventListener("DOMContentLoaded", () => {
     
     function togglePart1Submenu(expand) {
         if (!part1SubmenuContainer) return;
+        const card = part1SubmenuContainer.closest(".sidebar-part-card");
         if (expand) {
             part1SubmenuContainer.style.display = "block";
-            if (part1ExpandIcon) part1ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>`;
+            if (card) card.classList.add("is-open");
+            if (part1ExpandIcon) part1ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
         } else {
             part1SubmenuContainer.style.display = "none";
-            if (part1ExpandIcon) part1ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
+            if (card) card.classList.remove("is-open");
+            if (part1ExpandIcon) part1ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>`;
         }
     }
     function togglePart2Submenu(expand) {
         if (!part2SubmenuContainer) return;
+        const card = part2SubmenuContainer.closest(".sidebar-part-card");
         if (expand) {
             part2SubmenuContainer.style.display = "block";
-            if (part2ExpandIcon) part2ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>`;
+            if (card) card.classList.add("is-open");
+            if (part2ExpandIcon) part2ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
         } else {
             part2SubmenuContainer.style.display = "none";
-            if (part2ExpandIcon) part2ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
+            if (card) card.classList.remove("is-open");
+            if (part2ExpandIcon) part2ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>`;
         }
     }
 
     function togglePart3Submenu(expand) {
+        const card = part3SubmenuContainer ? part3SubmenuContainer.closest(".sidebar-part-card") : null;
         if (expand) {
             part3SubmenuContainer.style.display = "block";
-            part3ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>`;
+            if (card) card.classList.add("is-open");
+            part3ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
         } else {
             part3SubmenuContainer.style.display = "none";
-            part3ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
+            if (card) card.classList.remove("is-open");
+            part3ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>`;
         }
     }
 
     function togglePart4Submenu(expand) {
+        const card = part4SubmenuContainer ? part4SubmenuContainer.closest(".sidebar-part-card") : null;
         if (expand) {
             part4SubmenuContainer.style.display = "block";
-            part4ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>`;
+            if (card) card.classList.add("is-open");
+            part4ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
         } else {
             part4SubmenuContainer.style.display = "none";
-            part4ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`;
+            if (card) card.classList.remove("is-open");
+            part4ExpandIcon.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>`;
         }
     }
 
