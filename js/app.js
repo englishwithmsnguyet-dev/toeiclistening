@@ -649,15 +649,15 @@ document.addEventListener("DOMContentLoaded", () => {
         // Sidebar Navigation titles
         const p2NavText = document.querySelector("#navPart2Btn .nav-item-text");
         if (p2NavText) {
-            p2NavText.textContent = p2Locked ? "PART 02: QUESTIONS-RESPONSES 🔒" : "PART 02: QUESTIONS-RESPONSES";
+            p2NavText.textContent = p2Locked ? "PART 02 🔒" : "PART 02";
         }
         const p3NavText = document.querySelector("#navPart3Btn .nav-item-text");
         if (p3NavText) {
-            p3NavText.textContent = p3Locked ? "PART 03: SHORT CONVERSATIONS 🔒" : "PART 03: SHORT CONVERSATIONS";
+            p3NavText.textContent = p3Locked ? "PART 03 🔒" : "PART 03";
         }
         const p4NavText = document.querySelector("#navPart4Btn .nav-item-text");
         if (p4NavText) {
-            p4NavText.textContent = p4Locked ? "PART 04: SHORT TALKS 🔒" : "PART 04: SHORT TALKS";
+            p4NavText.textContent = p4Locked ? "PART 04 🔒" : "PART 04";
         }
     }
     window.refreshAccessUI = refreshAccessUI;

@@ -5936,10 +5936,11 @@ body:not(.light-mode) .sidebar-nav > .nav-item.active {
 
 /* Rounded bordered Part Cards (01..04) */
 .sidebar-part-card {
+    flex-shrink: 0;
     border: 1px solid var(--border);
     border-radius: 16px;
     background: var(--bg-card);
-    overflow: hidden;
+    overflow: visible;
     margin-bottom: 8px;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -5948,14 +5949,17 @@ body:not(.light-mode) .sidebar-nav > .nav-item.active {
     border-color: var(--border-hover);
     box-shadow: 0 3px 12px rgba(17, 42, 38, 0.05);
 }
-.sidebar-part-header.nav-item {
+.sidebar-part-header.nav-item,
+.sidebar-part-header.nav-item.active,
+body.light-mode .sidebar-part-header.nav-item.active {
     display: flex !important;
     align-items: center !important;
     gap: 12px !important;
     padding: 12px 14px !important;
     margin: 0 !important;
-    border-radius: 0 !important;
+    border-radius: 15px !important;
     border: none !important;
+    border-left: none !important;
     background: transparent !important;
     box-shadow: none !important;
     color: var(--text-main) !important;
@@ -5965,8 +5969,12 @@ body:not(.light-mode) .sidebar-nav > .nav-item.active {
 .sidebar-part-header.nav-item:hover {
     background: var(--accent-soft) !important;
 }
-.sidebar-part-card.is-open .sidebar-part-header.nav-item {
+.sidebar-part-card.is-open .sidebar-part-header.nav-item,
+.sidebar-part-card.is-open .sidebar-part-header.nav-item.active {
+    border-radius: 15px 15px 0 0 !important;
     border-bottom: 1px solid var(--border) !important;
+    border-left: none !important;
+    background: var(--accent-soft) !important;
 }
 .sidebar-part-header .nav-item-text {
     font-size: 0.96rem !important;
@@ -6036,6 +6044,34 @@ body:not(.light-mode) .sidebar-part-card .sidebar-accordion-btn.open {
     margin: 4px 0 6px 8px !important;
     padding-left: 8px !important;
     border-left: 1px solid var(--border) !important;
+}
+.sidebar-part-card .submenu-item,
+body.light-mode .sidebar-part-card .submenu-item {
+    border: none !important;
+    border-left: none !important;
+    border-radius: 10px !important;
+    padding: 9px 12px !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+.sidebar-part-card .submenu-item:hover {
+    background: var(--accent-soft) !important;
+    color: var(--accent-strong) !important;
+}
+body:not(.light-mode) .sidebar-part-card .submenu-item:hover {
+    color: var(--accent-ink) !important;
+}
+.sidebar-part-card .submenu-item.active,
+body.light-mode .sidebar-part-card .submenu-item.active {
+    background: var(--accent-soft) !important;
+    color: var(--accent-strong) !important;
+    border: none !important;
+    border-left: none !important;
+    box-shadow: none !important;
+    font-weight: 800 !important;
+}
+body:not(.light-mode) .sidebar-part-card .submenu-item.active {
+    color: var(--accent-ink) !important;
 }
 .sidebar.collapsed .sidebar-backup-wrap,
 .sidebar.collapsed .sidebar-part-card .nav-item-text,
