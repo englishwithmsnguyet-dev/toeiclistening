@@ -912,10 +912,19 @@ document.addEventListener("DOMContentLoaded", () => {
             items: [
                 { id: "topic_01", title: "1. Tin nhắn điện thoại" },
                 { id: "topic_02", title: "2. Thông báo" },
-                { id: "topic_03", title: "3. Quảng cáo" },
-                { id: "topic_04", title: "4. Buổi phát thanh" },
-                { id: "topic_05", title: "5. Bài diễn thuyết" },
-                { id: "topic_06", title: "6. Trích đoạn cuộc họp" }
+                { id: "topic_03", title: "3. Quảng cáo & Tuyển dụng" },
+                { id: "topic_04", title: "4. Phát thanh, Podcast & Video" },
+                { id: "topic_05", title: "5. Diễn thuyết & Đào tạo" },
+                { id: "topic_06", title: "6. Trích đoạn cuộc họp" },
+                { id: "topic_07", title: "7. Tham quan có hướng dẫn" }
+            ]
+        },
+        {
+            type: "group",
+            title: "CHIẾN THUẬT CÂU HỎI ĐẶC TRƯNG",
+            items: [
+                { id: "strat_imply", title: "1. Câu hỏi Ngụ ý (~3 câu/đề)" },
+                { id: "strat_graphic", title: "2. Câu hỏi Hình ảnh (~2 câu/đề)" }
             ]
         }
     ];
@@ -5216,6 +5225,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 const audioDiv = document.createElement("div");
                 setWrapper.appendChild(audioDiv);
                 createAudioPlayer(set.audio, audioDiv);
+
+                if (set.image) {
+                    const imgDiv = document.createElement("div");
+                    imgDiv.style.textAlign = "center";
+                    imgDiv.style.marginTop = "16px";
+                    imgDiv.style.marginBottom = "20px";
+                    const imgSrc = set.image.startsWith("http") || set.image.startsWith("data/") || set.image.startsWith("media/")
+                        ? set.image
+                        : `data/graphics/part04/${set.image}`;
+                    imgDiv.innerHTML = `<img src="${imgSrc}" alt="Graphic for Example ${set.set_index}" style="max-width: 100%; max-height: 450px; border-radius: 8px; border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />`;
+                    setWrapper.appendChild(imgDiv);
+                }
                 
                 const qListDiv = document.createElement("div");
                 setWrapper.appendChild(qListDiv);
@@ -12371,6 +12392,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 const audioDiv = document.createElement("div");
                 setWrapper.appendChild(audioDiv);
                 createAudioPlayer(set.audio, audioDiv);
+
+                if (set.image) {
+                    const imgDiv = document.createElement("div");
+                    imgDiv.style.textAlign = "center";
+                    imgDiv.style.marginTop = "16px";
+                    imgDiv.style.marginBottom = "20px";
+                    const imgSrc = set.image.startsWith("http") || set.image.startsWith("data/") || set.image.startsWith("media/")
+                        ? set.image
+                        : `data/graphics/part04/${set.image}`;
+                    imgDiv.innerHTML = `<img src="${imgSrc}" alt="Graphic for Example ${set.set_index}" style="max-width: 100%; max-height: 450px; border-radius: 8px; border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />`;
+                    setWrapper.appendChild(imgDiv);
+                }
                 
                 const qListDiv = document.createElement("div");
                 setWrapper.appendChild(qListDiv);
