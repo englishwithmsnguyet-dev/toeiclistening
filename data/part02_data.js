@@ -113,9 +113,7 @@ window.part02Data = [
         "slide_index": 11,
         "text": [
           "<span style=\"color: #7c3aed; font-weight: 700; font-style: italic\">1.2. Câu trả lời là tên của một chức vụ</span>",
-          "Trong đáp án trả lời thường chứ một từ hoặc cụm từ mang nghĩa là <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">một chức vụ/vị trí làm việc </span>trong công ty, cơ quan, hay một tổ chức.",
-          "<span style=\"color: #dc2626; font-weight: 700\">MỘT SỐ TỪ VỰNG </span>",
-          "<span style=\"color: #dc2626; font-weight: 700\">VỀ CHỨC VỤ PHỔ BIẾN </span>"
+          "Trong đáp án trả lời thường chứa một từ hoặc cụm từ mang nghĩa là <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">một chức vụ/vị trí làm việc </span>trong công ty, cơ quan, hay một tổ chức."
         ]
       },
       {
@@ -1502,7 +1500,7 @@ window.part02Data = [
         "slide_index": 158,
         "text": [
           "<span style=\"color: #7c3aed; font-weight: 700; font-style: italic\">6.4. Câu trả lời về giá cả (How much)</span>",
-          "Câu hỏi bắt đầu bằng <span style=\"color: #dc2626; font-weight: 700\">How much </span>được dùng để hỏi về <span style=\"color: #dc2626; font-weight: 700\">giá cả của một món đồ hoặc dịch vụ</span>. Những đáp án chính xác thường chứ các đơn vị tiền tệ như <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">euro</span>, <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">dollar</span>, <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">pound</span><span style=\"color: #dc2626\"> </span>hoặc cũng có thể là <span style=\"font-weight: 700; font-style: italic\">I don’t know</span>, <span style=\"font-weight: 700; font-style: italic\">I’m not sure</span>, …"
+          "Câu hỏi bắt đầu bằng <span style=\"color: #dc2626; font-weight: 700\">How much </span>được dùng để hỏi về <span style=\"color: #dc2626; font-weight: 700\">giá cả của một món đồ hoặc dịch vụ</span>. Những đáp án chính xác thường chứa các đơn vị tiền tệ như <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">euro</span>, <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">dollar</span>, <span style=\"color: #0284c7; font-weight: 700; font-style: italic\">pound</span><span style=\"color: #dc2626\"> </span>hoặc cũng có thể là <span style=\"font-weight: 700; font-style: italic\">I don’t know</span>, <span style=\"font-weight: 700; font-style: italic\">I’m not sure</span>, …"
         ]
       },
       {
